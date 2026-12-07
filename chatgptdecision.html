@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to Use ChatGPT — A Decision Tree</title>
-<meta name="description" content="Chat, Work, Codex, Cloud, Remote, or just walk over to the other computer? An interactive field manual. Allow 30 seconds to three business days.">
+<meta name="description" content="Chat, Work, Codex, dots, Cloud, Remote, or just walk over to the other computer? An interactive field manual. Allow 30 seconds to three business days.">
 <meta property="og:title" content="How to Use ChatGPT • The Unofficial Decision Tree">
 <meta property="og:description" content="You have one simple task. Please select the computer on which you would like to complicate it.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://www.scottbeeson.com/chatgptdecision.html">
@@ -44,18 +44,44 @@ h2{font:normal 34px/1.13 Georgia,serif;letter-spacing:-.03em}.question p{font-si
 .note{max-width:680px;margin:24px auto 0;text-align:center;font:italic 18px/1.45 Georgia;background:var(--paper)}
 .path{margin-top:26px;font:14px/1.65 var(--mono)}.path button{text-decoration:underline;text-decoration-style:dotted;color:var(--blue);text-underline-offset:3px}.path b{color:var(--red)}
 .index{padding:32px 0}.index>p{margin:10px 0 24px}.index h3{font:normal 25px Georgia;margin:30px 0 12px}
-.maprow{display:grid;grid-template-columns:1fr 1.6fr;gap:20px;padding:18px 0;border-top:1px solid var(--line);align-items:center}
-.maprow>button{text-align:left;font-weight:bold}.maprow button:hover{text-decoration:underline}.branch{display:flex;flex-direction:column;align-items:flex-start;gap:9px;border-left:2px solid;padding-left:20px}
-.branch a{position:relative;text-decoration:none;font-size:15px}.branch a:hover{text-decoration:underline}.branch a:before{content:'';position:absolute;width:15px;border-top:1px solid var(--ink);left:-20px;top:.7em}
-.branch b{color:var(--red);font:700 13px var(--mono)}.maprow p{font-size:15px}
 table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--ink);color:white;font:700 14px var(--mono)}td a{font-weight:bold}
 aside{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:30px 0;font-size:14px}aside p{margin-top:6px}aside .tiny{color:var(--red)}
 footer{border-top:3px double;padding:18px 0 34px;flex-wrap:wrap;letter-spacing:.7px}footer a{text-decoration:underline}
 @media(max-width:850px){.hero{grid-template-columns:1.3fr 1fr}.hero p{font-size:16px}.choice{padding:12px}.choice strong{font-size:16px}.choices{gap:12px}.panel{padding:18px 16px 26px}nav button{padding:12px}.choices:after{left:calc((100% + 12px) / (2 * var(--n)) - 6px);right:calc((100% + 12px) / (2 * var(--n)) - 6px)}}
-@media(max-width:720px){header,nav,footer,.tiny,.bar,.tag{font-size:11px;letter-spacing:.5px}.hero{display:block;position:relative;padding:23px 0 20px}.hero h1{font-size:clamp(42px,10vw,62px);line-height:1.02;margin:14px 0}.hero i{display:block}figure{position:absolute;right:-2%;width:44%;top:42px}figure svg{max-height:clamp(89px,22vw,143px)}.hero p{max-width:none}header{padding:13px 0}.logo{gap:7px}.extra{display:none}nav button{flex:1;padding:11px 2px;gap:5px;white-space:nowrap}nav svg{width:14px}.panel{padding:15px 12px 22px}.question{margin:20px 4px 0 7px;padding:18px}h2{font-size:26px}.question p{font-size:15px}.bar span{gap:10px}.choices{display:flex;flex-direction:column;gap:13px;padding:22px 2px 0 24px}.choices:after,.choices:before{display:none}.choice{display:block;padding:13px 30px 13px 13px}.choice em{display:block;margin-top:3px;font-size:14px}.choice:before{height:calc(100% + 17px);width:23px;top:auto;bottom:50%;left:-22px;border-bottom:2px solid var(--ink)}.choice:first-child:before{height:calc(50% + 24px)}.key{display:inline;font-size:11px;margin-right:6px}.key b{position:absolute;right:9px;top:13px}.maprow,aside{grid-template-columns:1fr;gap:15px}td,th{font-size:14px;padding:10px 5px}.index{padding-top:22px}footer{font-size:10px}}
+@media(max-width:720px){header,nav,footer,.tiny,.bar,.tag{font-size:11px;letter-spacing:.5px}.hero{display:block;position:relative;padding:23px 0 20px}.hero h1{font-size:clamp(42px,10vw,62px);line-height:1.02;margin:14px 0}.hero i{display:block}figure{position:absolute;right:-2%;width:44%;top:42px}figure svg{max-height:clamp(89px,22vw,143px)}.hero p{max-width:none}header{padding:13px 0}.logo{gap:7px}.extra{display:none}nav button{flex:1;padding:11px 2px;gap:5px;white-space:nowrap}nav svg{width:14px}.panel{padding:15px 12px 22px}.question{margin:20px 4px 0 7px;padding:18px}h2{font-size:26px}.question p{font-size:15px}.bar span{gap:10px}.choices{display:flex;flex-direction:column;gap:13px;padding:22px 2px 0 24px}.choices:after,.choices:before{display:none}.choice{display:block;padding:13px 30px 13px 13px}.choice em{display:block;margin-top:3px;font-size:14px}.choice:before{height:calc(100% + 17px);width:23px;top:auto;bottom:50%;left:-22px;border-bottom:2px solid var(--ink)}.choice:first-child:before{height:calc(50% + 24px)}.key{display:inline;font-size:11px;margin-right:6px}.key b{position:absolute;right:9px;top:13px}aside{grid-template-columns:1fr;gap:15px}td,th{font-size:14px;padding:10px 5px}.index{padding-top:22px}footer{font-size:10px}}
 @media(max-width:390px){nav svg{display:none}.hero h1{font-size:38px}.bar{gap:6px}.logo b{font-size:15px}figure{top:48px}}
 @media print{nav,figure,.bar,footer{display:none}.maprow,tr,.question,.choice{break-inside:avoid}.question{color:#102f53;background:white}.question p{color:inherit}.hero{display:block}h1{font-size:38px}}
-</style></head><body><main>
+
+.rescue{display:block;margin:23px auto 0;padding:9px 16px;color:var(--red);border:1px dashed;background:#fffaf0;font-weight:bold;font-size:16px}
+.rescue:hover{background:#ffe3cc}.paper{background:var(--paper)}
+.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:11px 0;font:700 13px var(--mono)}
+.tools button,.legend button{padding:7px 10px;border:1px solid var(--ink);background:#fffdf6}
+.tools button:hover,.legend button:hover{background:#ffe5c9}
+.tools span:first-child{margin-right:auto}.tools output{min-width:43px;text-align:center}
+#atlas{position:relative;overflow:hidden;border:2px solid var(--ink);height:clamp(480px,74vh,940px);background:radial-gradient(#bdc8ca .9px,transparent 1px) 0 0/16px 16px,#efefe5;cursor:grab;touch-action:none;user-select:none}
+#atlas:active{cursor:grabbing}#canvas{position:absolute;top:0;left:0;transform-origin:0 0}
+.wire{fill:none;stroke:#34547f;stroke-width:2.4;opacity:.66;marker-end:url(#navy)}
+.wire.known{stroke:#af401e;stroke-width:4;opacity:1;marker-end:url(#orange)}
+.wire.hot{stroke:#b53b13;stroke-width:5;opacity:1;marker-end:url(#orange)}
+#canvas.tracing .wire:not(.hot):not(.known){opacity:.1}
+#canvas.tracing .region:not(.focus):not(.near){opacity:.42}
+.region{position:absolute;width:264px;text-align:center}
+.vertex{position:relative;display:flex;align-items:center;justify-content:center;width:264px;height:148px;padding:0 48px;color:white;font:700 17px/1.14 Arial;background:var(--blue);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.vertex span{display:block;max-width:154px;text-wrap:balance}
+.vertex.long{font-size:15px}.vertex.end{height:90px;margin:0 0 58px;padding:8px 20px;background:#155e52;clip-path:none;border:3px solid #102f53;border-radius:10px}.vertex.end span{max-width:230px}
+.vertex.warn{background:#96371f}.vertex.root{background:#102f53;border-radius:55px;clip-path:none;height:95px;margin-bottom:53px;padding:12px}
+.region.focus .vertex,.region .vertex:hover,.region .vertex:focus-visible{background:#ff7136;color:#102f53}
+.region:before{content:"";position:absolute;top:81px;bottom:16px;left:50%;border-left:2px solid var(--ink);z-index:-1}
+.region .route{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:1.8px solid #526881;background:#fffdf5;position:relative;font:700 14px/1.06 Arial;height:39px;margin-top:5px;padding:2px 7px;gap:5px}
+.route b{color:var(--red);font:700 14px var(--mono);white-space:nowrap}
+.route:hover,.route.lit,.route.used{background:#ffdbc1;border-color:#bc3c16}
+.idtag{font:700 14px var(--mono);position:absolute;top:2px;left:0;color:var(--blue);background:var(--paper)}
+.legend{display:flex;align-items:center;gap:16px;justify-content:space-between;font-size:14px;padding:11px 0}
+.legend button{font:700 13px var(--mono);flex-shrink:0}.legend strong{color:var(--red)}
+#mapbox.big{position:fixed;inset:0;z-index:20;background:var(--paper);padding:0 12px;display:flex;flex-direction:column}
+.big #atlas{flex:1;min-height:0}body:has(.big){overflow:hidden}
+@media(max-width:720px){.tools{gap:5px;font-size:12px}.tools span:first-child{width:100%}.tools button{padding:6px 7px}.legend{align-items:start;flex-direction:column;gap:6px;font-size:13px}.rescue{font-size:15px;margin-top:17px}.tools output{min-width:36px}#atlas{height:65svh;min-height:380px}footer{line-height:1.6}}
+.choices[style="--n:1"]{max-width:480px;margin:auto}.choices[style="--n:1"] .choice{align-items:center}.choices[style="--n:1"] .key{position:absolute;right:12px;width:auto;font-size:0}.choices[style="--n:1"] .choice strong{padding-right:17px}.region .vertex span{overflow-wrap:anywhere}.vertex.long span{max-width:148px}@media(max-width:720px){.choices[style="--n:1"] .key{position:static}}</style></head><body><main>
 <header><span class="logo"><b>?</b> User Operations</span><span>Field manual <span class="extra">/</span> № 404</span></header>
 <section class="hero"><div><div class="tag">Unofficial operator’s guide</div>
 <h1>How to use <i>ChatGPT</i></h1>
@@ -102,96 +128,208 @@ footer{border-top:3px double;padding:18px 0 34px;flex-wrap:wrap;letter-spacing:.
 <a class="extra" href="#bug">Appendix 4B ↗</a></nav>
 <div id="out" tabindex="-1" style="outline:none"><noscript>Please enable JavaScript. We have encountered our first dependency.</noscript></div>
 <aside><div><div class="tiny">Operator’s note</div><p>Independent satire. Features vary by app, plan, permissions and rollout. The Windows story and the project-only memory warning are real. The certification is imaginary.</p></div>
-<div><div class="tiny">Supporting paperwork</div><p><a href="https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex">ChatGPT Work and Codex</a> · <a href="https://help.openai.com/en/articles/10169521-using-projects-in-chatgpt">Project memory</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Remote Control</a> · <a href="https://github.com/openai/codex/issues/53264">GitHub #53264</a> · <a href="#bug">Appendix 4B</a></p></div></aside>
-<footer><a href="#start">↑ Start over</a><span>Rev. 07 Dec 2026 · Uncontrolled when printed</span></footer>
+<div><div class="tiny">Supporting paperwork</div><p><a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot">Dots</a> · <a href="https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt">Finding chats</a> · <a href="https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app">Mobile</a> · <a href="https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex">ChatGPT Work and Codex</a> · <a href="https://help.openai.com/en/articles/10169521-using-projects-in-chatgpt">Project memory</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Remote Control</a> · <a href="https://github.com/openai/codex/issues/53264">GitHub #53264</a> · <a href="#bug">Appendix 4B</a></p></div></aside>
+<footer><span style="text-transform:none;letter-spacing:0">Made by ChatGPT as instructed by a meatsack named Scott</span><a href="#start">↑ Start over</a><span>Rev. 07 Dec 2026 · Uncontrolled when printed</span></footer>
 </main><script>
-const tree={}, groups=[];
-function section(name){groups.push([name,[]])}
-function add(id,title,body,choices=[],end=false){tree[id]={title,body,choices,end};groups.at(-1)[1].push(id)}
-function done(id,title,body){add(id,title,body,[['Yes, I’m done','finished'],['No, something happened','trouble']],true)}
-section('01 / Intake')
-add('start','What are you trying to do?','Choose the simplest description of your increasingly complex situation.',[
-['Ask a question','ask','I anticipate an answer.'],['Get work done','work','I’d like an actual thing at the end.'],['Do something technical','tech','I know exactly what I’m doing.'],['Understand the app','app','I used to know what I was doing.']])
-add('ask','What kind of answer?','An answer becomes a project the moment you say “while you’re at it.”',[
-['Just explain something','chat'],['Research it and make a report','work'],['Use something from another chat','recall'],['Actually, do it every Monday','when']])
-done('chat','Use Chat.','Open ChatGPT, select Chat and ask the question. If it answers in a table when you wanted one word, specify “one word.” Do not specify this in a table.')
-add('work','What do you need at the end?','“A sense of closure” is still in limited preview.',[
-['A file, report or analysis','where'],['A change in another app','apps'],['A task that runs later','when'],['A project I can find again','project']])
-add('tech','How technical are we talking?','Please declare all terminals, repositories and unnecessary detours.',[
-['Comment on a GitHub issue','github','The express lane.'],['Build or debug software','dev','Bring your own bug.'],['Run a command','machine','Location matters.'],['Troubleshoot ChatGPT','trouble','Welcome to IT.']])
-add('app','Which app did you open?','For convenience, several of them are called ChatGPT.',[
-['Web browser','web'],['Desktop app','desktop'],['Phone or tablet','mobile'],['Terminal or IDE','editor']])
-section('02 / Mode & machine')
-add('web','What brought you to the browser?','A browser tab is a perfectly respectable office.',[['A conversation','chat'],['Cloud Work','cloud'],['Codex Cloud','codexcloud'],['I need my local desktop','desktop']])
-add('desktop','Which part of the desktop app?','Chat and Work share a lobby. Codex has its own filing cabinet.',[['Chat','chat'],['Work','where'],['Codex','dev'],['I lost a conversation','history']])
-add('dev','Where do you want to develop?','The machine running the code is about to become relevant.',[['Here, in a local folder','localcode'],['On a remote computer','remote'],['In Codex Cloud','codexcloud'],['In my editor or terminal','editor']])
-add('editor','How attached are you to the mouse?','You may continue using the keyboard during this assessment.',[['Terminal','cli'],['Editor','ide'],['I only wanted to post a comment','github']])
-done('cli','Use the Codex CLI.','Install and sign in to the CLI on the machine where you want to work. Open the intended directory and run <code>codex</code>. Congratulations on selecting a folder before being asked.')
-done('ide','Use the Codex IDE extension.','Open the repository in a supported editor, sign in to the extension and give it a task. You can now watch someone else type in your editor.')
-done('localcode','Use Codex locally.','Open Codex in the desktop app and choose the working folder. Check the diff and run the tests. “It should work” is a mood.')
-done('codexcloud','Use Codex Cloud.','Select an available cloud coding environment with the right repository and setup. Review the changes and test results. Your laptop’s carefully accumulated configuration has stayed home.')
-add('where','Where is the stuff Work needs?','“On my computer” used to narrow this down considerably.',[['Uploaded or available online','cloud'],['In a connected app','apps'],['In a local file or desktop app','localwork'],['Inside a ChatGPT Project','project']])
-add('machine','Which computer should run it?','Please select the computer on which you would like to complicate things.',[['This one','localcode'],['A different one I control','remote'],['A cloud coding environment','codexcloud'],['Whichever has the GitHub CLI','github']])
-done('localwork','Try desktop Work with local access.','Select local execution where offered and grant access to the files or apps needed. Local describes where the work runs. Messages and task context may still be stored in the cloud.')
-add('cloud','Are you inside a ChatGPT Project?','Web and mobile Work run in the cloud. Desktop also offers cloud Work where available.',[['No','cloudwork'],['Yes, default memory','cloudwork'],['Yes, project-only memory','blocked'],['What’s a project?','project']])
-done('cloudwork','Use Work in the cloud.','Choose Work and provide the files or connected sources it needs. You can return to the cloud conversation on another supported device. Your local Downloads folder has not made the trip.')
-add('apps','Which service has the thing?','Check the connected apps and available actions in this conversation before provisioning a server.',[['GitHub','github'],['Google Drive or SharePoint','connector'],['Another connected app','connector'],['It’s a local program','localwork']])
-done('connector','Try the connected app.','Connect the service if available, identify the item and ask for the exact action. Read access does not guarantee write access. Confirm the result before declaring victory.')
-add('github','Does your GitHub connection support comments?','Check the available GitHub actions and your repository permissions.',[['Yes','posted'],['No, or I don’t know','browser'],['I’d prefer the scenic route','remote','Allow three business days.']])
-done('posted','Ask ChatGPT to post the comment.','Supply the issue link, the comment and explicit permission to post. Verify it on GitHub. The computer with the CLI can remain wherever it is, quietly depreciating.')
-done('browser','Open the issue on GitHub.','Sign in and post the comment in your browser if you have permission. In a stunning development, the website has a comment box.')
-section('03 / Projects, memory & missing persons')
-add('project','What do you mean by “project”?','Please choose the correct department before asking where your paperwork went.',[['A set of ChatGPT conversations','memory'],['A folder of source code','dev'],['A GitHub planning board','board'],['Something I started last week','history']])
-done('board','Open GitHub Projects.','Use the planning board on GitHub to track issues and pull requests. It is a third, perfectly innocent use of the word “project.”')
-add('memory','Should conversations stay in their lane?','Project-only memory limits conversational context to the project. Default memory can draw on broader context, subject to your settings and workspace.',[['Keep context isolated','isolated'],['Default memory is fine','cloudwork'],['I need exact recall','record']])
-add('isolated','Do you need cloud Work in this project?','You have successfully organized your work. Please indicate whether you intend to work on it.',[['Yes, obviously','blocked'],['No, just Chat','projectchat']])
-add('blocked','You have selected two individually reasonable things.','“Work in the cloud isn’t available in projects with project-only memory. Start a new project with default memory to use Work in the cloud.”',[['Keep the isolation','projectchat'],['Default memory is acceptable','switch'],['I’d like to speak to the diagram','complaint']])
-done('projectchat','Stay in the project and use Chat.','Keep project-only memory and work within the available Chat features. If cloud Work is essential, the warning still applies. The folder is organized, at least.')
-done('switch','Check the project’s memory settings.','Eligible unshared projects may allow a change to default memory. Otherwise, create a new default-memory project. Only proceed if broader context is acceptable for this material.')
-add('complaint','The diagram understands.','Unfortunately, the diagram has read-only access to product strategy.',[['Return to the project','projectchat'],['Read the warning again','blocked']])
-add('recall','How exact does “remember” need to be?','Choose a retention policy for the thing you just thought of.',[['General preferences','preferences'],['Only this project','memory'],['Word for word, indefinitely','record'],['Please forget this conversation','temporary']])
-done('preferences','Check Memory in Settings.','Use saved preferences or custom instructions where available. For anything that would cause an incident if paraphrased, keep a separate copy.')
-done('record','Write it down somewhere durable.','Save the actual text in a document, repository or system of record you control. Verify that you can reopen it. Historians call this “a file.”')
-done('temporary','Start a Temporary Chat next time.','Temporary Chat does not appear in history or create memories. It does not retroactively erase this conversation. Manage existing chats and saved memories separately.')
-add('history','Where did you last see the chat?','The first rule of looking for a conversation is to remember the conversation.',[['Chat or cloud Work','recents'],['Codex','codexhistory'],['On another computer','remote'],['It was temporary','lost']])
-done('recents','Check ChatGPT history.','Check the account, workspace, project, search and archived chats. Chat and Work appear together in Recents. Search for a distinctive phrase, ideally something more distinctive than “test.”')
-done('codexhistory','Check the Codex view.','Desktop Codex history is separate from ChatGPT history. Check the right host and project. The filing cabinet metaphor was legally binding.')
-done('lost','Temporary Chat has kept its promise.','You won’t find it in normal history. For the next irreplaceable idea, consider a less temporary arrangement.')
-section('04 / Remote access')
-add('remote','Is the other computer connected?','For Remote Control, the host supplies the files, shell and local context. Its continued existence is required.',[['Yes, it’s online and paired','session'],['No, it needs attention','pair'],['I meant a cloud task','codexcloud']])
+const graph={nodes:{},edges:[]},tree=graph.nodes
+
+function add(id,title,body,choices=[],unknown=null,end=false){
+ tree[id]={title,body,end,unknown}
+ if(unknown)choices.push([Array.isArray(unknown)?unknown[1]:'I don’t know',Array.isArray(unknown)?unknown[0]:unknown])
+ for(const [label,to,detail] of choices) graph.edges.push({from:id,to,label,detail})
+}
+function done(id,title,body,choices=[]){add(id,title,body,choices,null,true)}
+
+add('start','What are you trying to do?','No product knowledge required. That’s what the rest of the manual is for.',[
+['Ask a question','ask','I anticipate an answer.'],['Get something done','work','A file, a task, possibly code.'],['Use my dot','dot','Or find out what a dot is.'],['Find something','history','It was right here.'] ],['app','I don’t know. What are all these buttons?'])
+add('app','Which part of the app is causing concern?','You may identify it by its markings. No need to approach it.',[['Chat, Work, Codex, dot','modes'],['Projects and memory','project'],['My phone looks different','mobile'],['Something isn’t working','trouble']],['default','I don’t know. Just tell me where to start.'])
+done('default','Start with Chat.','Open a new Chat and describe the result you want in one sentence. If you need a longer task, try Work. If you want ongoing follow-up, try a dot. You are allowed to ask a question before selecting a career path.',[['Compare the options','modes'],['I’ve already asked it somewhere','history']])
+add('modes','How long should this relationship last?','Chat answers you. Work tackles a task. Codex works on software. A dot can keep following up. Yes, there is overlap. That’s why this website exists.',[['One conversation','chat'],['Until I have a deliverable','where'],['Until the code works','dev'],['Until I tell it to stop','dot']],['default','I don’t know. We just met.'])
+add('ask','How should the conversation work?','Select your preferred method of explaining yourself to a rectangle.',[['Type a question','chat'],['Talk out loud','voice'],['Pick up an old conversation','history'],['Remember this next time','recall']],'default')
+done('chat','Use Chat.','Choose Chat and ask. If you want a one-word answer, say “one word.” Resist the temptation to add “and explain why.”',[['I need a file, too','where'],['Keep it out of history','temporary']])
+done('voice','Voice or dictation?','The microphone can turn speech into a message you can edit. The Voice control starts a spoken conversation where available. To call your dot, open its conversation in the mobile app and tap the phone button. Same vocal cords, three departments.',[['Find my dot','dotsetup'],['My phone looks different','mobile']])
+add('work','What would you like back?','Please choose a deliverable. “The last twenty minutes” is currently unavailable.',[['A report, analysis or file','where'],['Help with code','dev'],['A reminder or ongoing help','when'],['An organized project','project']],'modes')
+
+add('dot','What’s the deal with dots?','A dot is a personal assistant that can keep working between conversations. It has its own cloud computer. This may be one more computer than you thought you owned.',[['Where do I get one?','dotsetup'],['Give it something to do','handoff'],['What has it been doing?','activity'],['Why is it doing that?','dotcontrol']],['compare','I don’t know if I need a dot, Work or a reminder.'])
+done('dotsetup','Look for a dot, not a punctuation mark.','On desktop, open <a href="https://chatgpt.com/dots" target="_blank" rel="noopener">chatgpt.com/dots ↗</a> or look for Dots in the desktop app. On mobile, try the Dot tab or Dots in the sidebar. Availability depends on your account, age, region and workspace.',[['It’s there','handoff'],['I don’t see it','missingfeature']])
+add('handoff','What are you delegating?','“Stay on top of this” is a classic management technique. You may get better results by specifying what “this” is.',[['Watch for changes','watch'],['Do something on my computer','dotlocal'],['Remind me at a specific time','schedule'],['Work with my apps','apps']],'compare')
+done('watch','Give your dot a standing assignment.','Try “Watch for changes to this event. Tell me if the date or location changes. Ask before adding anything to my calendar.” Share the source and agree on when to stop. You have just written a job description for a dot.',[['Check its progress','activity'],['Change the ground rules','dotcontrol']])
+done('dotlocal','Your dot started on its own computer.','Local access starts off. If you want to enable it, use the ChatGPT desktop app on the computer you mean. Local work can appear as separate Work or Codex tasks in the sidebar. The meeting has produced subcommittees.',[['Find those tasks','activity'],['What about Remote Control?','remote']])
+done('activity','Check your dot’s Activity.','Open the dot conversation. Select its avatar at the top, or its name or avatar on mobile. Open a task to see its timeline and any requests for you. If it started local work, check the separate sidebar thread too. Your assistant has a paper trail.',[['I don’t see my dot','dotsetup'],['Check a scheduled run','scheduled'],['It’s waiting for me','waiting']])
+done('dotcontrol','Change the assignment.','Tell your dot what to stop, when to ask and which updates matter. To pause a scheduled task, open it in Activity and look under … or Edit. To stop broader activity, use the dot’s pause control. There is a difference between canceling a meeting and putting the entire office on leave.',[['Check Activity','activity'],['Review app access','apps']])
+add('compare','What would make you happy tomorrow?','One report → Work. A reminder at nine → Scheduled. Someone keeping an eye on the situation → a dot. Your dot can also schedule things. Naturally.',[['A finished report','where'],['A notification at nine','schedule'],['An update if anything changes','watch']],['default','I don’t know. Let’s just talk.'])
+add('when','When should this happen?','Select a time zone before the software selects a character-building experience.',[['Now','where'],['Once or on a schedule','schedule'],['When something changes','watch'],['I already asked. Did it run?','status']],'compare')
+done('schedule','Schedule the task.','State the action, date or recurrence and time zone. Check that it appears in Scheduled and review notification settings. “Sure, I’ll remind you” is a lovely sentiment.',[['Find the schedule','scheduled'],['What about a dot?','dot']])
+done('scheduled','Open Scheduled in ChatGPT.','Check the task, its next run and notifications. For a task you gave your dot, check Activity and the dot conversation for updates. A notification and the thing it notified you about are two separate missing persons.',[['Check dot Activity','activity'],['Nothing is showing up','account']])
+
+add('history','What do you remember about it?','You do not need the title, the device, the date or the name of the product you were apparently using.',[['A word or phrase','recents'],['It made a file or image','files'],['I asked it to do something','status'],['I know which part of the app','place']],['noclue','I don’t know. That’s why I’m looking for it.'])
+add('noclue','Start with the places you can browse.','Check the account and workspace first. Open the sidebar (on mobile, Home → menu if you see Home). Scan recent chats, then Projects and Settings → Data controls → Archived chats. No search term required.',[['Something looks familiar','recents'],['The entire list looks wrong','account']],['sweep','I still don’t know. Keep looking.'])
+done('sweep','Check the other filing cabinets.','If you use a dot, open its conversation and Activity. If you use desktop Codex, check its separate history and the connected host. Check Scheduled for reminders and Projects → Locked chats if available. Skip anything you’ve never used. The diagram will accept this as evidence of a thorough search.',[['Still missing','missing'],['I found it','finished']])
+done('recents','Search the words inside the chat.','Use sidebar Search. On the web, press Ctrl+K or ⌘K. Try an unusual word you wrote, even if it never made the title. Choose All if filters are hiding results. Archived chats can turn up here too. The title “New chat” has finally been outmaneuvered.',[['No useful results','sweep'],['I can’t remember a word','noclue'],['Found it','finished']])
+done('files','Search for the output.','Try the filename or a word from the conversation in sidebar Search. Check Files or Images if available, and try All if a filter is on. If you downloaded it, check the device’s downloads too. A file and the conversation that created it can lead separate lives.',[['I don’t know the name','noclue'],['Nothing came up','sweep']])
+add('place','Which place rings a bell?','An answer here is entirely optional. We have recently discovered that people lose things.',[['Chat or Work','recents'],['My dot','activity'],['Codex or a remote computer','codexhistory'],['A project','findproject']],['noclue','I don’t know after all.'])
+done('account','Check the account and workspace.','Open your profile and verify the sign-in and selected workspace. Personal and work histories can be separate. Switch if needed, then reopen the sidebar. You may be standing in the correct building on the wrong floor.',[['Still missing','sweep'],['It was a project','findproject']])
+done('missing','There are limits to the investigation.','Older chats can drop out of the short sidebar list, so try Search if a word comes back to you. Temporary Chats stay out of history. Deleted chats cannot be restored. If many ordinary chats vanished at once, check <a href="https://status.openai.com/" target="_blank" rel="noopener">service status ↗</a> and contact support if it persists.',[['I remember a phrase now','recents'],['I’ll start fresh','default']])
+done('findproject','Open Projects in the right workspace.','On mobile, try More → Projects if you have the four-circle icon. Otherwise look in the sidebar. You can also search by project name. The project may have moved two taps without leaving the room.',[['I don’t know the name','noclue'],['That was the wrong workspace','account']])
+done('codexhistory','Check the Codex view.','Desktop Codex has separate history from ChatGPT. Look under the relevant host and folder. If a dot started the task, check its Activity too. An AI assistant has successfully invented interoffice mail.',[['No idea which host','sweep'],['Remote chat won’t start','bug']])
+add('status','What were you expecting to happen?','We can look for the result without reconstructing the chain of command.',[['An update from my dot','activity'],['A scheduled reminder','scheduled'],['A file or image','files'],['Work on a computer','overnight']],['sweep','I don’t know who was handling it.'])
+
+add('project','What should this project do?','A project can hold chats, files and instructions. A similarly named folder in Codex has hired its own staff.',[['Keep related chats together','organize'],['Keep context separate','isolated'],['Let me use Work','cloud'],['Help me find a project','findproject']],'memory')
+done('organize','Create a ChatGPT Project.','Open Projects, create one, add your reference files and instructions, and start the related chats inside it. An existing eligible chat can be moved from its menu. You may now have several conversations called “Final.”',[['Choose a memory setting','memory'],['Find it on my phone','findproject']])
+add('memory','Do you want context from outside the project?','Project-only memory keeps conversation context within the project. Default memory can use broader context depending on your settings and workspace.',[['Yes, that’s fine','organize'],['Keep it separate','isolated'],['I see a cloud Work warning','blocked']],['inspect','I don’t know which setting I have.'])
+done('inspect','Look in the project settings.','Open the project’s menu and check its memory setting. Shared projects use project-only memory. If you see the project-only warning in cloud Work, the app has also chosen to inform you by refusing service.',[['There’s the warning','blocked'],['Keep the current settings','projectchat']])
+add('isolated','Do you need cloud Work inside it?','You have successfully organized your work. Please indicate whether you intend to work on it.',[['Yes, obviously','blocked'],['Chat is enough','projectchat']],['inspect','I don’t know. Leave the settings alone.'])
+add('blocked','You have selected two individually reasonable things.','“Work in the cloud isn’t available in projects with project-only memory. Start a new project with default memory to use Work in the cloud.”',[['Keep the isolation','projectchat'],['Default memory is acceptable','switch'],['Speak to the diagram','complaint']],['inspect','I don’t know what this setting is.'])
+done('projectchat','Keep project-only memory and use Chat.','Open the project and select Chat. If you need cloud Work, the warning still applies. The folder is beautifully organized, at least.')
+done('switch','Check whether you can change the setting.','Eligible unshared projects may let you switch to default memory. Otherwise, create a separate default-memory project if appropriate. Only do this if you’re comfortable with the broader context.')
+done('complaint','The diagram understands.','Unfortunately, the diagram has read-only access to product strategy.',[['Read the warning again','blocked'],['Leave my settings alone','projectchat']])
+add('recall','What should ChatGPT remember?','Please select the appropriate meaning of “remember.”',[['My general preferences','preferences'],['Only this project','memory'],['The exact original text','record'],['Actually, forget this','temporary']],['history','I don’t know. I want the conversation back.'])
+done('preferences','Check Memory in Settings.','Use memory for preferences and custom instructions for explicit guidance where available. Check the current project’s memory mode if your usual context seems to have disappeared.',[['Check the project','inspect']])
+done('record','Save a copy of the original.','Keep the exact wording in a document you can reopen. Attach it when needed. ChatGPT memory is better suited to “likes short answers” than paragraph 14, subsection C.')
+done('temporary','Start a Temporary Chat for the next one.','Temporary Chat stays out of normal history and doesn’t create memories. It won’t retroactively erase a previous conversation. Manage existing chats and saved memories separately.')
+
+add('where','What does the task need access to?','Choose the closest answer. Nobody is going to ask you where the cloud is.',[['Things I can upload','cloud'],['Another app','apps'],['My desktop or folders','localwork'],['My project','project']],['simplework','I don’t know. I just want a result.'])
+done('simplework','Start with Work and a clear request.','Describe the output and attach what you have. Web and mobile Work run in the cloud. If the task needs a local app, try desktop Work with local access where offered. No need to diagram your network.',[['I see a memory warning','blocked'],['I need my computer','localwork']])
+add('cloud','Do you see a project-only memory warning?','If so, this is one of the few occasions when reading the error message will save time.',[['Yes','blocked'],['No','cloudwork']],['simplework','I don’t know. I haven’t started yet.'])
+done('cloudwork','Use Work in the cloud.','Choose Work and supply the needed sources. You can return to the cloud chat on another supported device. Your local Downloads folder has not made the trip.',[['Find a previous run','status']])
+done('apps','Review the connected apps.','Look in the app or plugin settings for the service and the actions it supports. For a dot on mobile, check its profile → Customize → Plugins. Review access before connecting. Knowing that a calendar exists and being allowed to edit it are different qualifications.')
+done('localwork','Try desktop Work with local access.','Use local execution where available and grant the access needed for the task. Local tells you where the work runs. Messages and task context may still be stored in the cloud.',[['I meant a different computer','remote']])
+add('mobile','What vanished from your phone?','If you see Home and More, you have the newer layout. Otherwise, start with the sidebar. Both owners’ manuals are current.',[['Chat history','history'],['Projects','findproject'],['My dot','dotsetup'],['Work on a computer','remote']],['phone','I don’t know. Everything moved.'])
+done('phone','House for chats. Four circles for tools.','In the new layout, open Home and tap the menu for chats. Tap More for Projects and Images. Press and hold Projects to pin it. In the classic layout, start in the sidebar. The furniture has been rearranged while you were in the room.',[['Still missing a feature','missingfeature']])
+done('missingfeature','Check which account and app you’re in.','Confirm the account and workspace, update the app, and compare with the web version. Some controls depend on plan, rollout, device or admin settings. A screenshot of somebody else’s account is a poor treasure map.')
+add('dev','Where should Codex work?','On desktop, Codex has its own view and history. You can also use a configured cloud environment or a connected host.',[['On this computer','localcode'],['On another computer','remote'],['In Codex Cloud','codexcloud'],['I’m looking for a coding chat','codexhistory']],['codehelp','I don’t know. Do I even need Codex?'])
+done('codehelp','Start with the code you can see.','For an explanation, paste a small example into Chat. To edit or test files in a folder, open that folder in desktop Codex. Nobody needs to provision a cloud environment to ask what a semicolon did.',[['Use an existing folder','localcode'],['Ask a question','chat']])
+done('localcode','Open the folder in desktop Codex.','Select the local folder, describe the change and review the result. Choosing a ChatGPT Project with the same name is a moving tribute to optimism.')
+done('codexcloud','Choose a Codex Cloud environment.','Use a configured environment with the right repository and setup. Review the changes and test results. Cloud Work and Codex Cloud share a weather forecast, not necessarily a filesystem.')
+
+add('remote','Is the other computer connected?','For Remote Control, the host supplies the files, shell and local context. Its continued existence is required.',[['Yes, it’s online and paired','session'],['No, it needs attention','pair'],['I meant a cloud task','codexcloud']],'codehelp')
 done('pair','Set up Remote Control on the host.','Enable Remote Control where supported, follow the pairing instructions and keep the host available. If it’s off, you may need to travel to the computer to enable the technology that eliminates travel.')
-add('session','What are you opening remotely?','Results below reflect a real Windows-to-Windows field test. Your particular adventure may vary.',[['An existing conversation','continue'],['A new chat in an established project','established'],['A new chat with No project','newchat']])
+add('session','What are you opening remotely?','Results below reflect a real Windows-to-Windows field test. Your particular adventure may vary.',[['An existing conversation','continue'],['A new chat in an established project','established'],['A new chat with No project','newchat']],'codexhistory')
 done('continue','Continue the existing thread.','Select the connected host and open the thread. In the reported Windows case, even a projectless thread worked once it had been created directly on the host.')
 done('established','Choose the existing remote project.','Select the host and its established project before starting the chat. This worked in the reported case. The word “existing” is doing a surprising amount of work.')
-add('newchat','Did the message send?','A short test message is sufficient. Traditionally, “test.”',[['Yes','success'],['Unable to resolve projectless chat folder','bug']])
+add('newchat','Did the message send?','A short test message is sufficient. Traditionally, “test.”',[['Yes','success'],['Unable to resolve projectless chat folder','bug']],'continue')
 done('success','Carry on.','Your installation has declined to reproduce the problem. Please resist the urge to reply “works for me” without including your version.')
-section('04B / The Windows incident')
+
 add('bug','Unable to resolve projectless chat folder','Appendix 4B · A reconstruction of a reported Windows Remote Control failure. Choose a workaround or relive the incident in real time.',[['Take the workaround','workaround'],['Check the folder setting','reset'],['Read the bug report','issue']])
 add('reset','Find the Reset button.','Open General → Folder for chats outside projects. In the reported case, the setting was already at its default.',[['There is no Reset button','change'],['Skip to the useful part','workaround']])
 add('change','The Reset button appeared.','All it took was changing the setting that was already correct. This is a reenactment. You can leave your actual settings alone.',[['Click Reset','again'],['Reconsider my life choices','issue']])
-add('again','Unable to resolve projectless chat folder','You have successfully restored the original error to its factory condition.',[['Check GitHub','issue'],['Walk over to the host','workaround'],['Perhaps a second reset','reset']])
-add('issue','Someone else has already had your morning.','<a href="https://github.com/openai/codex/issues/53264" target="_blank" rel="noopener">GitHub issue #53264 ↗</a> includes evidence of a PowerShell parsing failure in a Windows path resolver. That’s a lead, not a diagnosis of every machine.',[['Add a comment','github'],['Work around it','workaround'],['I needed the remote just to comment','irony']])
-done('irony','Take a moment.','In the reported case, the GitHub connector was available in the original conversation. The remote session was only needed to report why the remote session wasn’t working. You may now close the ticket you opened with yourself.')
-done('workaround','Create the chat directly on the host.','Then reopen it from the other computer and continue remotely. An established remote project also worked in this case. You have achieved remote access by being there in person.')
-section('05 / Mobile & unattended operation')
-add('mobile','What are you doing on your phone?','Select the task you remembered 30 seconds after leaving your desk.',[['Chat or cloud Work','web'],['Steer a connected computer','remote'],['Continue a cloud coding task','codexcloud'],['Check what happened overnight','overnight']])
-add('when','When should this happen?','Please be specific. “At some point” has been the default human setting for centuries.',[['Now','where'],['Once, later','schedule'],['Every Monday, forever','schedule'],['While I sleep','overnight']])
-done('schedule','Set up a scheduled task.','Where supported, specify the action, date or recurrence and time zone. Verify that it appears in your scheduled tasks and check notifications. “Sure, I’ll remind you” is not a job ID.')
-add('overnight','Where is the work running?','Sleep is recommended for the operator. The host should consult its power settings.',[['In the cloud','approval'],['Locally or on a remote host','awake'],['I closed the laptop','lid']])
-add('awake','Is the host awake and available?','A sleeping computer is a poor choice of night-shift employee.',[['Yes','approval'],['No','pair']])
-add('lid','Was that laptop doing the work?','The lid is a surprisingly powerful systems administration tool.',[['Yes','awake'],['No, it was a cloud task','approval'],['No, another host was','remote']])
-add('approval','Does the task need your approval?','Supported cloud tasks can continue after you leave. They still have to stop for decisions that require you.',[['Yes, at 12:01 a.m.','waiting'],['No','review'],['I have no idea','history']])
-done('waiting','Good morning.','Review the pending action and decide whether to approve it. The system has spent eight hours respecting your authority.')
-done('review','Check the actual result.','Open the output, check the logs or verify the change in the destination app. A green checkmark is a lovely color choice.')
-section('06 / Final inspection')
-add('trouble','What went wrong?','Please select the error you were trying to fix before you encountered this one.',[['Remote folder error','bug'],['Cloud Work rejected my project','blocked'],['My conversation disappeared','history'],['I’ve forgotten the original task','forgot']])
-add('forgot','Would a custom dashboard help?','It could track every project, every conversation and every dashboard currently under development.',[['Yes, I’ll build one','dashboard'],['No, help me find the chat','history'],['Start from the beginning','start']])
-add('dashboard','Excellent. You now have two projects.','The dashboard needs a repository, a deployment target and somewhere to record the requirements. Perhaps a second dashboard.',[['Start coding','dev'],['Open a project','project'],['Build a second dashboard','dashboard']])
-add('finished','Did you discover a bug along the way?','Final inspection. Please retain your original objective for comparison.',[['Yes','github'],['No','close'],['I made a decision tree about it','meta']])
-add('close','You may close the application.','No further action is required. This sentence has been left intentionally short.',[],true)
-add('meta','You are here.','A one-line GitHub comment has become an interactive website explaining how to post a one-line GitHub comment.',[],true)
+add('again','Unable to resolve projectless chat folder','You have successfully restored the original error to its factory condition.',[['Read the report','issue'],['Walk over to the host','workaround'],['Perhaps a second reset','reset']])
+
+done('issue','Someone else has already had your morning.','<a href="https://github.com/openai/codex/issues/53264" target="_blank" rel="noopener">Issue #53264 ↗</a> documents a Windows remote chat failure. One investigation found a PowerShell parsing error. That does not establish the cause on every machine.',[['Use the workaround','workaround']])
+done('workaround','Create the chat directly on the host.','Then reopen it remotely. Starting a chat in an established remote project also worked in the reported case. You have achieved remote access by being there in person.')
+add('overnight','What does the task say now?','Before checking power settings, check the conversation. The computer may have a question of its own.',[['It needs approval','waiting'],['It says it finished','review'],['It lost the remote host','pair'],['It’s in my dot’s Activity','activity']],['sweep','I don’t know. I can’t find the task.'])
+done('waiting','Review the pending request.','Check what action needs confirmation and decide whether to allow it. If this happened one minute after bedtime, the system has spent eight hours respecting your authority.')
+done('review','Open the actual output.','Check the file or the destination app. A green checkmark is a lovely color choice.',[['Where did the file go?','files'],['Found it','finished']])
+add('trouble','What went wrong?','Select the first thing that broke, if you can still remember that far back.',[['Remote folder error','bug'],['Work rejected my project','blocked'],['My conversation disappeared','history'],['A button is missing','missingfeature']],['default','I don’t know anymore.'])
+done('finished','You may close the application.','You found what you were looking for. No additional accounts, folders, assistants or cloud computers are required. This concludes the practical exam.')
+
 const quick=[
-['Ask a question','Chat','chat'],['Produce a report or file','Work','where'],['Run something on this PC','Local Codex','localcode'],['Use local files or apps','Desktop Work','localwork'],['Work from a phone','Mobile options','mobile'],['Run code elsewhere','Remote or cloud?','machine'],['Post a GitHub comment','GitHub connection','github'],['Keep project context isolated','Project-only memory','isolated'],['Use cloud Work with that isolation','Read the rejection letter','blocked'],['Open a new projectless remote chat on Windows','Appendix 4B','bug'],['Recover a conversation','History','history'],['Remember something exactly','A file','record'],['Run something later','Scheduled tasks','when'],['Build a better interface','Begin the cycle','dashboard'],['Finally finish','Final inspection','finished']]
+['Which mode do I need?','Compare modes','modes'],['I have no idea where my chat went','Start looking','noclue'],['What is a dot?','Meet your dot','dot'],['Is my dot waiting for me?','Activity','activity'],['I need help over time','Dot, Work or Scheduled?','compare'],['Where did my reminder go?','Scheduled','scheduled'],['My phone looks different','Mobile layout','phone'],['Find a file or image','Search','files'],['Talk instead of type','Voice options','voice'],['Keep conversations together','Projects','project'],['Choose what ChatGPT remembers','Memory','recall'],['Cloud Work rejected my project','The warning','blocked'],['Use files on this computer','Local Work','localwork'],['Choose a coding environment','Codex','dev'],['Continue on a different computer','Remote Control','remote'],['New remote chat won’t start','Appendix 4B','bug'],['A button is missing','Feature availability','missingfeature']]
+const layout=[
+'. . . . start . . . . .',
+'. ask . work . dot . history . app',
+'chat voice recall where when handoff dotsetup place noclue modes',
+'temporary preferences record simplework schedule watch activity recents account mobile',
+'organize memory project cloud compare dotcontrol scheduled files sweep phone',
+'isolated inspect blocked cloudwork apps dotlocal status findproject missing missingfeature',
+'projectchat complaint switch localwork dev remote overnight codexhistory finished default',
+'. . codehelp localcode codexcloud session pair waiting review trouble',
+'. . . continue established newchat success bug . .',
+'. . . . . . workaround reset issue .',
+'. . . . . . . change again .'
+]
+
+const pos={}
+layout.forEach((row,r)=>row.split(' ').forEach((id,c)=>{if(id!=='.')pos[id]=[c,r]}))
+const routes=id=>graph.edges.filter(e=>e.from===id)
+let mapResize=null,expandMap=false
+function atlas(){
+ const dx=390,dy=475,W=dx*10,H=dy*11
+ out.innerHTML='<section id="mapbox" class="'+(expandMap?'big':'')+'"><div class="tools"><span>'+ids.length+' stops · '+graph.edges.length+' arrows · one simple app</span><button id="minus" aria-label="Zoom out">−</button><output id="zoom"></output><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit all</button><button id="here">My stop</button><button id="big">'+(expandMap?'Shrink':'Expand')+'</button></div><div id="atlas" tabindex="0" aria-label="One connected decision tree. Drag to pan or use the arrow keys. Use plus and minus to zoom."><div id="canvas"></div></div><div class="legend"><div><strong id="selected"></strong> · Drag to pan. Pick a shape to trace its arrows or an answer to follow it.</div><button id="play">Walk from here →</button></div></section>'
+ const el=document.getElementById('atlas'),stage=document.getElementById('canvas'),z=document.getElementById('zoom')
+ const at=id=>[pos[id][0]*dx+dx/2+(id==='start'?dx/2:0),pos[id][1]*dy+56]
+ const used=new Set(path.map(([id,i])=>routes(id)[i]))
+ let lines=[],cards=''
+ ids.forEach(id=>{
+  const [x,y]=at(id),n=tree[id],r=routes(id)
+  cards+='<div class="region" data-region="'+id+'" style="left:'+(x-132)+'px;top:'+y+'px"><button class="vertex '+(n.end?'end ':'')+(n.title.length>39?'long ':'')+(id==='start'?'root ':'')+(['blocked','bug','again'].includes(id)?'warn':'')+'" data-node="'+id+'"><span>'+n.title+'</span></button><span class="idtag">'+num(id)+'</span>'
+  r.forEach((edge,i)=>{
+   const to=edge.to,[tx,ty]=at(to),k=graph.edges.indexOf(edge),sy=y+172.5+i*44,side=tx<x?-1:1,
+   lane=x+side*(146+i*11),inlet=ty-15-((k*7)%10)*6,exit=y+390+((k*11)%9)*7,
+   targetLane=tx-side*(144+((k*13)%9)*5)
+   let d='M'+(x+132*side)+' '+sy+' H'+lane
+   if(ty>y&&ty-y<=dy)d+=' V'+inlet+' H'+tx
+   else if(ty===y)d+=' V'+inlet+' H'+tx
+   else d+=' V'+exit+' H'+targetLane+' V'+inlet+' H'+tx
+   d+=' V'+(ty-3)
+   lines.push('<path class="wire '+(used.has(edge)?'known':'')+'" data-edge="'+k+'" d="'+d+'"><title>'+edge.label+' → '+tree[to].title+'</title></path>')
+   cards+='<button class="route '+(used.has(edge)?'used':'')+'" data-edge="'+k+'"><span>'+edge.label+'</span><b>→ '+num(to)+'</b></button>'
+  })
+  cards+='</div>'
+ })
+ stage.style.width=W+'px';stage.style.height=H+'px'
+ stage.innerHTML='<svg aria-hidden="true" width="'+W+'" height="'+H+'" style="position:absolute;inset:0;pointer-events:none"><defs>'+['navy','orange'].map((id,i)=>'<marker id="'+id+'" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 0 7Z" fill="'+(i?'#b53b13':'#34547f')+'"/></marker>').join('')+'</defs>'+lines.join('')+'</svg>'+cards
+ let scale=1,x=0,y=0,focused=current,pointers=new Map(),moved=false,mode='',startX,startY
+ function draw(){
+  x=Math.max(55-W*scale,Math.min(el.clientWidth-55,x));y=Math.max(55-H*scale,Math.min(el.clientHeight-55,y))
+  stage.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')';z.textContent=Math.round(scale*100)+'%'
+ }
+ function fit(){mode='fit';scale=Math.min((el.clientWidth-18)/W,(el.clientHeight-18)/H);x=(el.clientWidth-scale*W)/2;y=(el.clientHeight-scale*H)/2;trace();draw()}
+ function center(id,s=1){mode='center';scale=Math.min(s,(el.clientWidth-22)/264);const [a,b]=at(id);x=el.clientWidth/2-a*scale;y=Math.min(56,(el.clientHeight-370*scale)/2)-b*scale;draw()}
+ function zoom(f,a=el.clientWidth/2,b=el.clientHeight/2){
+  mode='';let next=Math.min(2,Math.max(.05,scale*f));x=a-(a-x)*next/scale;y=b-(b-y)*next/scale;scale=next;draw()
+ }
+ function trace(id,k){
+  let near=new Set()
+  stage.classList.toggle('tracing',!!id)
+  stage.querySelectorAll('path.wire').forEach(p=>{
+   let j=+p.dataset.edge,e=graph.edges[j],yes=k===undefined?e.from===id:k===j
+   p.classList.toggle('hot',yes);if(yes){near.add(e.to);p.parentNode.append(p)}
+  })
+  stage.querySelectorAll('.region').forEach(c=>{c.classList.toggle('focus',c.dataset.region===focused);c.classList.toggle('near',near.has(c.dataset.region))})
+  stage.querySelectorAll('.route').forEach(c=>c.classList.toggle('lit',+c.dataset.edge===k))
+  document.getElementById('selected').textContent=num(focused)+' / '+tree[focused].title
+ }
+ function select(id,route){focused=current=id;path=route;history.replaceState({route,from:id},'','#map');trace(id);center(id)}
+ function markTrail(){
+  const walked=new Set(path.map(([id,i])=>graph.edges.indexOf(routes(id)[i])))
+  stage.querySelectorAll('[data-edge]').forEach(a=>a.classList.toggle(a.tagName==='path'?'known':'used',walked.has(+a.dataset.edge)))
+ }
+ el.addEventListener('pointerdown',e=>{if(e.button!==0)return;if(!pointers.size){moved=false;startX=e.clientX;startY=e.clientY}pointers.set(e.pointerId,[e.clientX,e.clientY])})
+ const distance=()=>{let [a,b]=[...pointers.values()];return Math.hypot(a[0]-b[0],a[1]-b[1])}
+ el.addEventListener('pointermove',e=>{
+  let a=pointers.get(e.pointerId);if(!a)return
+  if(!moved&&pointers.size===1&&Math.hypot(e.clientX-startX,e.clientY-startY)<5)return
+  moved=true;mode='';el.setPointerCapture(e.pointerId)
+  let old=pointers.size===2?distance():0
+  pointers.set(e.pointerId,[e.clientX,e.clientY])
+  if(old){let [u,v]=[...pointers.values()],r=el.getBoundingClientRect();zoom(distance()/old,(u[0]+v[0])/2-r.left,(u[1]+v[1])/2-r.top)}
+  else{x+=e.clientX-a[0];y+=e.clientY-a[1];draw()}
+ })
+ for(let name of ['pointerup','pointercancel','lostpointercapture'])el.addEventListener(name,e=>pointers.delete(e.pointerId))
+ el.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();let b=el.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.008),e.clientX-b.left,e.clientY-b.top)},{passive:false})
+ el.onkeydown=e=>{let a={ArrowLeft:[100,0],ArrowRight:[-100,0],ArrowUp:[0,100],ArrowDown:[0,-100]}[e.key];if(a){e.preventDefault();mode='';x+=a[0];y+=a[1];draw()}if(e.key==='+'||e.key==='=')zoom(1.4);if(e.key==='-')zoom(1/1.4)}
+ el.onclick=e=>{
+  if(moved&&e.detail)return
+  let b=e.target.closest('button')
+  if(!b){trace();return}
+  if(b.dataset.node){select(b.dataset.node,b.dataset.node===current?path:[]);markTrail()}
+  else{let edge=graph.edges[+b.dataset.edge];select(edge.to,[...(current===edge.from?path:[]),[edge.from,routes(edge.from).indexOf(edge)]]);markTrail()}
+ }
+ stage.onmouseover=e=>{if(pointers.size||scale<.38||!matchMedia('(hover:hover)').matches)return;let b=e.target.closest('button');if(b)trace(b.closest('.region').dataset.region,b.dataset.edge===undefined?undefined:+b.dataset.edge)}
+ stage.onmouseout=e=>{if(e.target.closest('button')&&!pointers.size)trace()}
+ el.onfocusin=e=>{if(e.target!==el&&!pointers.size&&e.target.matches(':focus-visible')){let id=e.target.closest('.region').dataset.region;center(id);trace(id)}}
+ document.getElementById('plus').onclick=()=>zoom(1.5)
+ document.getElementById('minus').onclick=()=>zoom(1/1.5)
+ document.getElementById('fit').onclick=fit
+ document.getElementById('here').onclick=()=>{center(focused);trace(focused)}
+ document.getElementById('play').onclick=()=>go(focused,path)
+ document.getElementById('big').onclick=()=>{expandMap=!expandMap;document.getElementById('mapbox').classList.toggle('big',expandMap);document.getElementById('big').textContent=expandMap?'Shrink':'Expand';resize()}
+ function resize(){if(mode==='fit')fit();else if(mode==='overview'){scale=el.clientWidth/(el.clientWidth<640?1260:W);x=(el.clientWidth-W*scale)/2;y=14;draw()}else if(mode==='center')center(focused,scale);else draw()}
+ mapResize=new ResizeObserver(resize);mapResize.observe(el)
+ trace()
+ if(current==='start'&&!path.length){mode='overview';scale=el.clientWidth/(el.clientWidth<640?1260:W);x=(el.clientWidth-W*scale)/2;y=14;draw()}else{center(current);trace(current)}
+}
 const out=document.querySelector('#out'),nav=document.querySelector('nav'),ids=Object.keys(tree),num=id=>String(ids.indexOf(id)+1).padStart(2,'0')
 let path=[],view='guide',current='start'
 const link=(id,label)=>'<a href="#'+id+'">'+label+'</a>'
@@ -205,19 +343,14 @@ function render(move){
  current=ids.includes(hash)?hash:(view==='guide'?'start':(history.state?.from||'start'))
  path=history.state?.route||[]
  nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
- if(view==='map'){
- out.innerHTML='<section class="index"><h2>The entire chain of command</h2><p>'+ids.length+' stops. Click any question to play it, or follow an answer to its numbered destination. Loops are a feature of the subject matter.</p>'+groups.map(([title,list])=>'<h3>'+title+'</h3>'+list.map(id=>{
- let n=tree[id]
- return '<div class="maprow" id="at-'+id+'"><button data-jump="'+id+'"><span class="key">'+num(id)+(n.end?' / Result':'')+'</span>'+n.title+'</button><div>'+(n.end?'<p>'+n.body+'</p>':'')+'<div class="branch">'+n.choices.map(([label,to])=>'<a href="#at-'+to+'">'+label+' <b>→ '+num(to)+'</b></a>').join('')+'</div></div></div>'
- }).join('')).join('')+'<p>'+link('start','↑ Return to intake')+'</p></section>'
- }else if(view==='quick'){
+ if(mapResize){mapResize.disconnect();mapResize=null}expandMap=false; if(view==='map'){atlas()}else if(view==='quick'){
  out.innerHTML='<section class="index"><h2>For people who have things to do.</h2><p>Choose a destination to skip the interview.</p><table><thead><tr><th>I want to…</th><th>Start here</th></tr></thead><tbody>'+quick.map(([ask,answer,id])=>'<tr><td>'+ask+'</td><td>'+link(id,answer)+'</td></tr>').join('')+'</tbody></table></section>'
  }else{
- let n=tree[current],count=path.length+1
+ let n=tree[current],count=path.length+1,all=routes(current),opts=n.unknown?all.slice(0,-1):all
  out.innerHTML='<section class="panel"><div class="bar"><b>'+(current==='start'?'Begin here':n.end?'Recommendation':current==='bug'?'Appendix 4B':'Step '+String(count).padStart(2,'0'))+'</b><span><button id="back" '+(path.length?'':'disabled')+'>← Back</button><button id="restart">↺ Restart</button></span></div><div class="question '+(n.end?'result':'')+'"><h2>'+n.title+'</h2><p>'+n.body+'</p></div>'+
- (n.choices.length?'<div class="choices" style="--n:'+n.choices.length+'">'+n.choices.map(([title,id,detail],i)=>'<button class="choice" data-choice="'+i+'"><span class="key">'+('ABCD'[i])+' <b>→</b></span><strong>'+title+'</strong>'+(detail?'<em>'+detail+'</em>':'')+'</button>').join('')+'</div>':'<p class="note">'+link('start','Make another perfectly reasonable request →')+'</p>')+
- (n.end&&n.choices.length?'<p class="note">Did that accomplish the original objective?</p>':'')+'</section>'+
- (path.length?'<div class="path"><b>Paper trail</b> '+path.map(([id,i],j)=>'<button data-back="'+j+'">'+tree[id].choices[i][0]+'</button>').join(' → ')+'</div>':'')
+ (opts.length?'<div class="choices" style="--n:'+opts.length+'">'+opts.map(({label:title,to:id,detail},i)=>'<button class="choice" data-choice="'+i+'"><span class="key">'+('ABCD'[i])+' <b>→</b></span><strong>'+title+'</strong>'+(detail?'<em>'+detail+'</em>':'')+'</button>').join('')+'</div>':'<p class="note">'+link('start','Make another perfectly reasonable request →')+'</p>')+
+ (n.unknown?'<button class="rescue" data-choice="'+opts.length+'">? &nbsp;'+all.at(-1).label+'</button>':'')+'</section>'+
+ (path.length?'<div class="path"><b>Paper trail</b> '+path.map(([id,i],j)=>'<button data-back="'+j+'">'+routes(id)[i].label+'</button>').join(' → ')+'</div>':'')
  }
  if(move){out.focus({preventScroll:true});if(nav.getBoundingClientRect().top<0||out.getBoundingClientRect().bottom>innerHeight-16)nav.scrollIntoView({block:'start'})}
 }
@@ -225,13 +358,13 @@ document.addEventListener('click',e=>{
  let a=e.target.closest('a,button');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
  let d=a.dataset
  if(d.view)go(d.view==='guide'?current:d.view,path)
- else if(d.jump)go(d.jump)
- else if(d.choice!==undefined)go(tree[current].choices[d.choice][1],[...path,[current,+d.choice]])
+ else if(a.id==='play'||a.closest('#atlas'))return
+ else if(d.choice!==undefined)go(routes(current)[d.choice].to,[...path,[current,+d.choice]])
  else if(a.id==='restart')go('start')
  else if(a.id==='back'||d.back!==undefined){let j=d.back===undefined?path.length-1:+d.back;if(j>=0)go(path[j][0],path.slice(0,j))}
- else if(a.hash?.startsWith('#at-')){e.preventDefault();let row=document.getElementById(a.hash.slice(1));row.querySelector('button').focus({preventScroll:true});row.scrollIntoView({block:'center'});row.animate?.([{background:'#ffc996'},{background:'transparent'}],1000)}
+
  else if(a.getAttribute('href')?.startsWith('#')){e.preventDefault();go(a.hash.slice(1))}
 })
-window.addEventListener('popstate',()=>render(false))
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&expandMap)document.getElementById('big').click()});window.addEventListener('popstate',()=>render(false))
 render(false)
 </script></body></html>

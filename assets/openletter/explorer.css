@@ -5,7 +5,7 @@
 .concept-intro h2{font-size:clamp(36px,4.3vw,60px)}
 .concept-intro h2 em{color:var(--lime)}
 .explorer-wrap{width:min(1480px,calc(100% - 64px));margin-inline:auto}
-.concept-meta{color:#ccdacb;font-size:.75rem;line-height:1.7;margin-bottom:14px;max-width:80ch}
+.concept-meta{color:#ccdacb;font-size:.75rem;line-height:1.7;margin-bottom:14px}
 .concept-label{border:1px solid #8aa084;padding:4px 10px;border-radius:4px}
 .explorer-caption{font-size:.8125rem;color:#ccdacb;margin-top:18px;text-align:center}
 .no-script{background:#edf1e7;color:#26392d;padding:30px;border-radius:12px}

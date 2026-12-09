@@ -7,7 +7,7 @@
   <meta name="description" content="An open letter to OpenAI: bring Projects, Spaces, specialized hubs, and assistants together so ongoing work has one durable home. By Scott Beeson.">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Give ongoing work one home.">
-  <meta property="og:description" content="Let me delegate, come back, and pick up where we left off. An open letter to OpenAI by Scott Beeson.">
+  <meta property="og:description" content="One entry point. Visual project homes. Everything organized around what you’re doing. An open letter to OpenAI by Scott Beeson.">
   <meta property="og:url" content="https://www.scottbeeson.com/openlettertoopenai.html">
   <meta property="og:image" content="https://www.scottbeeson.com/assets/openletter/social.png">
   <meta property="og:image:width" content="1200">
@@ -15,14 +15,16 @@
   <meta property="og:image:alt" content="Give ongoing work one home. An open letter to OpenAI by Scott Beeson.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Give ongoing work one home.">
-  <meta name="twitter:description" content="An open letter to OpenAI by Scott Beeson. Delegate. Come back. Pick up where we left off.">
+  <meta name="twitter:description" content="An open letter to OpenAI by Scott Beeson. One entry point. Visual project homes. Everything in its place.">
   <meta name="twitter:image" content="https://www.scottbeeson.com/assets/openletter/social.png">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="canonical" href="https://www.scottbeeson.com/openlettertoopenai.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/openletter/letter.css">
+  <link rel="stylesheet" href="/assets/openletter/explorer.css">
   <script src="/assets/openletter/letter.js" defer></script>
+  <script src="/assets/openletter/explorer.js" defer></script>
   <title>Give ongoing work one home. — An open letter to OpenAI · Scott Beeson</title>
 </head>
 <body>
@@ -36,7 +38,7 @@
       <div class="hero-copy">
         <p class="eyebrow">An open letter to OpenAI <span class="edition">/ December 2026</span></p>
         <h1 id="page-title">Give ongoing<br>work <em>one home.</em></h1>
-        <p class="hero-deck">Let me hand work to my assistant,<br class="desktop-break"> come back, and pick up where we left off.</p>
+        <p class="hero-deck">One place to start.<br>Everything I’m working on, in view.</p>
         <a class="text-link" href="#concept">Explore the idea <span class="link-mark" aria-hidden="true">+</span></a>
       </div>
       <figure class="home-diagram">
@@ -62,65 +64,45 @@
       <div class="section-note"><span class="eyebrow">The experience I want</span><span class="note-rule" aria-hidden="true"></span></div>
       <div class="letter-copy">
         <h2 id="letter-heading">Dear OpenAI,</h2>
-        <p>I use ChatGPT to build things, work through decisions, and keep projects moving. I want my assistant to take coordination off my plate: know where we left off, what needs my attention, and what it can do next.</p>
-        <p>Today, too much of that coordination falls back on me. I have to choose a surface, track down conversations, carry context between them, and find the work my assistant started. Every time I return, I spend effort getting oriented again.</p>
-        <p class="letter-emphasis">I want to open the work<br>and keep going.</p>
-        <p>Bring together Projects’ organized conversations and scoped memory, Spaces’ visual layouts and inline discussion, and specialized hubs for areas like health and finances. Let my assistant work inside that same home, using the context and connections I authorize.</p>
+        <p>I use ChatGPT for work, personal projects, decisions, and creative ideas. I want one place to start, a clear way to organize it all, and a visual home for anything I’m working on.</p>
+        <p>Today I have to think about which product, mode, or surface to use before I can get on with the task. Conversations live in one place, visual work in another, and specialized tools somewhere else. I keep having to assemble the experience myself.</p>
+        <p class="letter-emphasis">Let me choose what I’m doing.<br>The tools should follow.</p>
+        <p>Bring Projects’ conversations and scoped memory together with Spaces’ visual dashboards and inline discussion, plus hubs’ specialized capabilities. Let me organize projects and one-off chats in my own folders. Attach files, a working folder, or a connection when they’re useful. Keep it all in the same interface.</p>
       </div>
     </section>
 
     <section class="concept-section" id="concept" aria-labelledby="concept-title">
-      <div class="wrap">
-        <div class="concept-heading"><div><p class="eyebrow">Imagine the handoff</p><h2 id="concept-title">Same work.<br><em>Right where I left it.</em></h2></div><p>One ordinary decision.<br>A shared place to move it forward.</p></div>
-        <div class="concept-meta"><span class="concept-label">Interactive concept</span><span>Fictional data · Proposed experience</span></div>
-        <noscript><p class="no-script">This is the first step of the concept. With JavaScript enabled, you can also return to the project and try a follow-up in the same conversation.</p></noscript>
-        <div class="journey-tabs" role="tablist" aria-label="Explore the proposed workflow" hidden>
-          <button id="tab-delegate" role="tab" aria-selected="true" aria-controls="journey-panel" tabindex="0" data-step="0">Delegate</button>
-          <button id="tab-return" role="tab" aria-selected="false" aria-controls="journey-panel" tabindex="-1" data-step="1">Come back</button>
-          <button id="tab-continue" role="tab" aria-selected="false" aria-controls="journey-panel" tabindex="-1" data-step="2">Take over</button>
+      <div class="wrap concept-intro"><div><p class="eyebrow">A more connected ChatGPT</p><h2 id="concept-title">One front door.<br><em>A home for every kind of work.</em></h2></div><p>Pick a project. Open a page. Follow a conversation.<br>Explore it all through one familiar interface.</p></div>
+      <div class="explorer-wrap">
+        <div class="concept-meta"><span class="concept-label">Explorable concept</span><span>Fictional examples · Navigation only · No live connections</span></div>
+        <noscript><div class="no-script"><strong>A visual home for every project.</strong><p>The concept brings personal and work folders, project dashboards, related conversations, sources, and optional file access into one app. Enable JavaScript to explore the twelve example projects.</p></div></noscript>
+        <div id="explorer" class="explorer" hidden>
+          <div class="app-toolbar"><div class="app-wordmark"><span aria-hidden="true">✳</span> ChatGPT <span class="proposed-label">Concept</span></div><div class="app-toolbar-actions"><button type="button" id="tips-toggle" aria-pressed="true">Tips on</button><button type="button" id="expand-explorer">Expand</button></div></div>
+          <div class="tour-bubble" id="tour-bubble"><span class="tip-spark" aria-hidden="true">✦</span><div><strong id="tip-title">Your things, in your places.</strong><p id="tip-copy">Choose any project on the left. Personal, work, and everything between share the same front door.</p></div><button type="button" id="next-tip">Next tip</button><button type="button" id="hide-tip" aria-label="Hide tutorial tips">×</button></div>
+          <div class="app-layout"><aside class="app-sidebar" aria-label="Example projects and chats"><div class="sidebar-primary"><button type="button" class="dot-nav" data-route="dot"><span class="dot-avatar" aria-hidden="true">✳</span><span>Your Dot<small>Right here with everything else</small></span></button><button type="button" class="new-nav" data-route="new"><span aria-hidden="true">＋</span> New</button></div><nav id="project-navigation" aria-label="Organized projects"></nav><div class="sidebar-caption">Your folders. Your arrangement.</div></aside><div class="app-main"><div class="app-location"><button type="button" id="mobile-projects" aria-expanded="false">Projects</button><div id="app-breadcrumb"></div><button type="button" id="project-settings" aria-label="Project context and settings">Context &amp; access</button></div><div id="app-content" tabindex="-1"></div></div></div>
+          <div class="app-statusbar"><span id="location-status">Personal / Car Search</span><span>Illustrative content</span></div>
         </div>
-        <div class="concept-stage" id="journey-panel" role="tabpanel" aria-labelledby="tab-delegate" tabindex="0">
-          <div class="story-panel">
-            <p class="scene-time" id="scene-time">Monday, 9:00 AM</p>
-            <h3 id="scene-title">“Help me find<br>our next car.”</h3>
-            <p id="scene-copy">I give my assistant a task. It uses our saved priorities and starts a focused conversation in the right project.</p>
-            <div class="continuity-note"><span class="continuity-icon" aria-hidden="true">⌂</span><div><strong>One home throughout</strong><span>Choosing our next car</span></div></div>
-            <button class="scene-action" id="scene-action" type="button" hidden>Delegate the research</button>
-          </div>
-          <div class="workspace">
-            <div class="workspace-top"><span class="workspace-logo" aria-hidden="true">⌂</span><span>My projects <span class="breadcrumb-slash">/</span> <strong>Choosing our next car</strong></span><span class="private-label">Private</span></div>
-            <div class="workspace-heading"><div><p class="workspace-kicker">A decision we’re working on</p><h4>Choosing our next car</h4></div><span class="project-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="m8 22 4-9h16l4 9m-24 0h24v8H8zm4 8v3m16-3v3M12 25h3m10 0h3"/></svg></span></div>
-            <div class="workspace-body">
-              <div class="context-bar"><span class="tiny-label">Our priorities</span><p>Room for the family <span>·</span> Lower running costs <span>·</span> Comfortable on long drives</p></div>
-              <div id="workspace-content">
-                <div class="demo-message user-message"><span class="message-name">You</span><p>Find three options that fit our priorities. Keep the comparison in this project.</p></div>
-                <div class="task-receipt"><span class="receipt-icon" aria-hidden="true">✓</span><div><strong>Research has a home.</strong><p>New conversation: <b>Finding the shortlist</b></p><span>Context: this project · Capability: web research</span></div></div>
-                <div class="project-bottom"><span>Saved conversations</span><span>Our priorities <b>·</b> Finding the shortlist</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="concept-caption"><p id="concept-caption">The task, context, and conversation start together.</p><button id="replay" type="button" hidden>Start again</button></div>
-        <p id="demo-status" class="sr-only" role="status" aria-live="polite"></p>
+        <p class="explorer-caption">Twelve different projects. The same navigation. Click the cards, conversations, sources, and project settings.</p>
+        <p id="explorer-status" class="sr-only" role="status" aria-live="polite"></p>
       </div>
     </section>
 
     <section class="requests-section wrap" aria-labelledby="requests-title">
-      <div class="requests-intro"><p class="eyebrow">What would make the difference</p><h2 id="requests-title">A place I can<br><em>trust to come back to.</em></h2></div>
+      <div class="requests-intro"><p class="eyebrow">What would make the difference</p><h2 id="requests-title">Everything has a place.<br><em>I know where to look.</em></h2></div>
       <div class="request-list">
-        <article><span class="request-icon" aria-hidden="true">⌂</span><div><h3>Bring the pieces together.</h3><p>Conversations, context, visual work, and connected tools belong with the goal they serve. Make the current state easy to see.</p></div></article>
-        <article><span class="request-icon" aria-hidden="true">✳</span><div><h3>Let my assistant work there.</h3><p>Continue a task in its existing conversation. Start a new task in the same project. Make its progress and anything waiting on me visible.</p></div></article>
-        <article><span class="request-icon" aria-hidden="true">↳</span><div><h3>Make the handoff effortless.</h3><p>Let me inspect, question, and continue the work in place. Keep permissions clear and revocable, with privacy and memory boundaries intact.</p></div></article>
+        <article><span class="request-icon" aria-hidden="true">⌂</span><div><h3>One place to start.</h3><p>New opens a chat immediately. Choose a project when the work needs a home. Capabilities follow the context and connections I add.</p></div></article>
+        <article><span class="request-icon" aria-hidden="true">▦</span><div><h3>Make the work visual.</h3><p>Give each project a useful dashboard: comparisons, plans, documents, charts, designs, or a working app, with conversations right beside them.</p></div></article>
+        <article><span class="request-icon" aria-hidden="true">☷</span><div><h3>Let me organize it my way.</h3><p>My folders can hold projects and individual chats. Keep project instructions, memory scope, and permissions clear wherever I go.</p></div></article>
       </div>
     </section>
 
     <section class="closing-section wrap" aria-labelledby="closing-title">
       <div class="closing-mark" aria-hidden="true">sb.</div>
-      <div class="closing-copy"><p class="eyebrow">The opportunity</p><h2 id="closing-title">The more confidently I can<br>come back, <em>the more I can delegate.</em></h2><p>Please give someone ownership of this whole experience, from starting a project to returning to work my assistant has done. I’d welcome the chance to demonstrate the workflow and help test it.</p><p class="signature">Scott Beeson</p><p class="signature-caption">A user who wants to keep building.</p><div class="closing-actions"><button class="share-button" type="button" data-share hidden>Share this letter</button><a href="https://github.com/openai/codex/issues/52881#issuecomment-7529143410">Join the conversation</a></div></div>
+      <div class="closing-copy"><p class="eyebrow">The opportunity</p><h2 id="closing-title">Open ChatGPT.<br><em>Find my world. Get on with it.</em></h2><p>Please bring these pieces together around the way people actually work. A consistent entry point, flexible organization, and visual project homes would make the whole experience easier to understand and use. I’d welcome the chance to help test it.</p><p class="signature">Scott Beeson</p><p class="signature-caption">A user who wants to keep building.</p><div class="closing-actions"><button class="share-button" type="button" data-share hidden>Share this letter</button><a href="#concept">Explore the concept</a></div></div>
     </section>
-    <div class="references wrap"><details><summary>Background &amp; supporting examples</summary><div class="reference-body"><p>This letter proposes a connected experience. These earlier discussions explain how I got here.</p><ul><li><a href="/chatgptdecision.html">The decision tree I made to navigate ChatGPT’s ways of working</a></li><li><a href="https://github.com/openai/codex/issues/52881#issuecomment-7529143410">My request for assistant-to-project handoffs</a></li><li><a href="https://chatgpt.com/share/6b19597d-b438-83e9-adb1-676ba3b53303">The conversation behind this letter</a></li><li>Specific examples: <a href="https://github.com/openai/codex/issues/66465">project placement</a> and <a href="https://github.com/openai/codex/issues/66506">Space navigation</a></li></ul></div></details></div>
   </main>
   <footer class="footer wrap"><a href="/">scottbeeson.com</a><p>Independent proposal. Not affiliated with OpenAI.</p><a href="#top">Back to top</a></footer>
+  <dialog id="explorer-expanded" aria-label="Expanded workspace concept"></dialog>
   <dialog id="share-dialog" aria-labelledby="share-title">
     <div class="dialog-top"><span class="eyebrow">Keep the conversation going</span><button type="button" id="close-share" aria-label="Close share dialog">×</button></div>
     <h2 id="share-title">Share the idea.</h2><p>Give ongoing work one home.</p>

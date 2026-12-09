@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
-const url = process.env.LETTER_URL || 'http://127.0.0.1:8796/openlettertoopenai.html';
+const url = process.env.LETTER_URL || 'http://127.0.0.1:8796/dearopenai/';
 const output = process.env.QA_OUTPUT;
 
 (async () => {
@@ -14,7 +14,15 @@ const output = process.env.QA_OUTPUT;
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+    assert.equal((await page.goto(new URL('/dearopenai',url).href)).status(),200);
+    assert.equal(new URL(page.url()).pathname,'/dearopenai/');
+    await page.goto(new URL('/openlettertoopenai.html?source=legacy#gap-cloud',url).href);
+    await page.waitForURL(current => current.pathname==='/dearopenai/' && current.search==='?source=legacy' && current.hash==='#gap-cloud');
+    assert.equal(await page.locator('#gap-cloud').isVisible(),true);
     await page.goto(url);
+    assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://www.scottbeeson.com/dearopenai/');
+    assert.equal(await page.locator('meta[property="og:url"]').getAttribute('content'),'https://www.scottbeeson.com/dearopenai/');
+    assert.equal(await page.locator('.hero .text-link').count(),0);
     assert.deepEqual(await page.locator('.home-diagram .node text').allTextContents(), ['Projects', 'Spaces', 'Dots', 'Codex', 'Hubs', 'Widgets', 'Visualizations']);
     assert.match(await page.locator('#page-title').textContent(), /Bring the pieces/);
     assert.equal((await page.locator('#disconnects-title').innerText()).replace(/\s+/g, ' '), 'Same app. Different capabilities.');
@@ -27,6 +35,11 @@ const output = process.env.QA_OUTPUT;
     }
     for (const width of [1440, 1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 1100 });
+      const problemLink=page.getByRole('navigation',{name:'Page navigation'}).getByRole('link',{name:'The problem',exact:true});
+      assert.equal(await problemLink.isVisible(),true);
+      await problemLink.click();
+      assert.equal(new URL(page.url()).hash,'#disconnects');
+      assert.equal(await page.locator('.masthead nav').evaluate(el=>el.scrollWidth<=el.clientWidth),true);
       for (const id of ids) {
         await page.locator(`[data-gap="${id}"]`).click();
         assert.equal(await page.locator('.gap-panel:not([hidden])').count(), 1);
@@ -52,8 +65,8 @@ const output = process.env.QA_OUTPUT;
         }
       }
       await page.locator('[data-gap="widgets"]').click();
-      if(width===1440){ await shot('.hero', 'desktop-hero'); await shot('#disconnects', 'desktop-gaps'); }
-      if(width===390){ await shot('.home-diagram', 'mobile-diagram'); await shot('#disconnects', 'mobile-gaps'); }
+      if(width===1440){ await shot('.masthead', 'desktop-menu'); await shot('.hero', 'desktop-hero'); await shot('#disconnects', 'desktop-gaps'); }
+      if(width===390){ await shot('.masthead', 'mobile-menu'); await shot('.home-diagram', 'mobile-diagram'); await shot('#disconnects', 'mobile-gaps'); }
     }
     await page.setViewportSize({width:1440,height:1100});
     await page.locator('[data-gap="pages"]').focus();
@@ -79,7 +92,8 @@ const output = process.env.QA_OUTPUT;
     assert.equal(await page.locator('.gap-source-content').evaluateAll(lists=>lists.every(list=>list.getBoundingClientRect().height>0)),true,'Sources remain readable in print');
     const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
     const plain=await noJS.newPage();
-    await plain.goto(url);
+    await plain.goto(new URL('/openlettertoopenai.html',url).href);
+    await plain.waitForURL(current => current.pathname==='/dearopenai/');
     assert.equal(await plain.locator('.gap-panel').evaluateAll(panels=>panels.every(panel=>!panel.hidden)),true);
     await plain.locator('[data-gap="history"]').click();
     assert.equal(new URL(plain.url()).hash,'#gap-history');
@@ -99,7 +113,7 @@ const output = process.env.QA_OUTPUT;
     assert.equal(await plain.locator('#gap-history .gap-sources li a').first().isVisible(),true);
     assert.equal(await plain.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
     assert.deepEqual(errors,[]);
-    console.log('Ten capability gaps and their source disclosures at 1440/1024/768/390/320px; safe external links; mobile return navigation; keyboard focus; deep links; concept link; no horizontal overflow; reduced motion; all panels and sources in print and without JavaScript; no browser errors. Passed.');
+    console.log('Short URL, legacy redirect with query/hash, canonical metadata and visible Problem navigation; ten capability gaps and source disclosures at 1440/1024/768/390/320px; safe external links; mobile return navigation; keyboard focus; deep links; concept link; no horizontal overflow; reduced motion; print and no-JavaScript reading/redirect; no browser errors. Passed.');
     await noJS.close();
     await context.close();
   } finally { await browser.close(); }

@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
-const url = process.env.LETTER_URL || 'http://127.0.0.1:8796/openlettertoopenai.html';
+const url = process.env.LETTER_URL || 'http://127.0.0.1:8796/dearopenai/';
 const output = process.env.QA_OUTPUT;
 
 (async () => {

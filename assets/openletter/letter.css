@@ -33,9 +33,6 @@ em{font-weight:400;color:var(--green)}
 .hero h1 em{position:relative}
 .hero h1 em:after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:var(--green);transform:rotate(-2deg);opacity:.35}
 .hero-deck{font-size:1.15rem;line-height:1.65;color:var(--muted);margin-top:34px;max-width:36ch}
-.text-link{display:inline-flex;gap:32px;align-items:center;margin-top:30px;font-size:.875rem;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line);padding-block:8px;min-height:44px}
-.text-link:hover{border-color:var(--green)}
-.link-mark{font-size:1.4rem;font-weight:400}
 .home-diagram{align-self:center;padding:8px 0 0 12px;transform:rotate(-3deg)}
 .home-diagram svg{display:block;width:100%;overflow:visible}
 .orbit{fill:none;stroke:#d6ddd0;stroke-width:1}
@@ -120,18 +117,16 @@ dialog input{width:100%;padding:12px;border:1px solid #afbca4;background:#fff;co
 .requests-section{gap:50px}}
 @media(max-width:760px){html{scroll-padding-top:20px}
 .wrap{width:calc(100% - 40px)}
-.masthead{padding-block:15px}
+.masthead{padding-block:15px;flex-wrap:wrap;gap:8px}
 .byline{gap:10px}
 .byline>span:last-child{font-size:.8rem}
-.masthead nav{gap:20px}
+.masthead nav{width:100%;justify-content:space-between;gap:20px}
 .masthead nav a,.share-link{font-size:.8rem}
-.masthead nav a:first-child{display:none}
 .hero{grid-template-columns:1fr;gap:24px;padding-block:48px 38px}
 .edition{display:inline;margin-top:0}
 .hero .eyebrow{font-size:.75rem;margin-bottom:26px}
 .hero h1{font-size:clamp(54px,10.8vw,80px);letter-spacing:-.065em;line-height:1.05}
 .hero-deck{font-size:1rem;margin-top:26px}
-.text-link{margin-top:18px}
 .home-diagram{max-width:340px;width:90%;justify-self:center;padding:0;margin-top:8px}
 .letter-section{grid-template-columns:1fr;gap:30px;padding-block:42px 54px}
 .section-note{padding:0;flex-direction:row;align-items:center;justify-content:space-between;gap:24px}
@@ -175,7 +170,7 @@ dialog{padding:20px}}
 @media print{html{scroll-behavior:auto}
 body{background:#fff;color:#000}
 .wrap{width:100%}
-.masthead nav,.text-link,.share-link,.closing-actions,.footer,dialog{display:none!important}
+.masthead nav,.share-link,.closing-actions,.footer,dialog{display:none!important}
 .hero{padding:35px 0;min-height:0}
 .hero h1{font-size:55px}
 .hero-deck{font-size:16px}

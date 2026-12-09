@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f7f2">
-  <meta name="description" content="An open letter to OpenAI: bring Projects, Spaces, specialized hubs, and assistants together so ongoing work has one durable home. By Scott Beeson.">
+  <meta name="description" content="An open letter to OpenAI: bring Projects, Spaces, Dots, Codex, rich chats, and specialized hubs into one connected experience. By Scott Beeson.">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Give ongoing work one home.">
   <meta property="og:description" content="One entry point. Visual project homes. Everything organized around what you’re doing. An open letter to OpenAI by Scott Beeson.">
@@ -22,9 +22,11 @@
   <link rel="canonical" href="https://www.scottbeeson.com/openlettertoopenai.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/openletter/letter.css">
+  <link rel="stylesheet" href="/assets/openletter/disconnects.css">
   <link rel="stylesheet" href="/assets/openletter/explorer.css">
   <link rel="stylesheet" href="/assets/openletter/spaces.css">
   <script src="/assets/openletter/letter.js" defer></script>
+  <script src="/assets/openletter/disconnects.js" defer></script>
   <script src="/assets/openletter/project-spaces.js" defer></script>
   <script src="/assets/openletter/explorer.js" defer></script>
   <title>Give ongoing work one home. — An open letter to OpenAI · Scott Beeson</title>
@@ -46,19 +48,21 @@
       <figure class="home-diagram">
         <svg viewBox="0 0 460 440" role="img" aria-labelledby="diagram-title diagram-desc">
           <title id="diagram-title">The pieces, connected.</title>
-          <desc id="diagram-desc">Projects, Spaces, hubs, and assistants connect to one home for ongoing work.</desc>
+          <desc id="diagram-desc">Projects, Spaces, Dots, Codex, hubs, and rich chats with widgets and interactive results connect to one home for ongoing work.</desc>
           <defs><pattern id="dot-grid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#a9b4a8" opacity=".42"/></pattern></defs>
           <rect x="0" y="0" width="460" height="440" fill="url(#dot-grid)"/>
           <circle cx="230" cy="215" r="159" class="orbit"/><circle cx="230" cy="215" r="112" class="orbit inner-orbit"/>
-          <g class="connectors"><path d="M115 96C115 175 230 120 230 190"/><path d="M360 142C360 215 288 176 257 211"/><path d="M333 345C333 259 257 293 245 242"/><path d="M86 297C86 229 184 281 205 231"/></g>
-          <g class="node"><rect x="40" y="70" width="144" height="54" rx="12"/><path d="M60 92h13m-13 6h17m-17 6h11"/><text x="90" y="103">Projects</text></g>
-          <g class="node"><rect x="292" y="115" width="140" height="54" rx="12"/><rect class="node-icon" x="310" y="133" width="17" height="17" rx="2"/><path d="M310 139h17m-11 0v11"/><text x="339" y="148">Spaces</text></g>
-          <g class="node"><rect x="268" y="318" width="134" height="54" rx="12"/><circle class="node-icon" cx="295" cy="345" r="9"/><path d="M286 345h18m-9-9v18"/><text x="316" y="351">Hubs</text></g>
-          <g class="node"><rect x="13" y="270" width="156" height="54" rx="12"/><path d="m36 285 3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><text x="61" y="303">Assistants</text></g>
+          <g class="connectors"><path d="M101 105C101 165 209 132 219 188"/><path d="M365 105C365 166 257 132 242 188"/><path d="M130 215C159 215 171 215 203 215"/><path d="M328 215C300 215 283 215 257 215"/><path d="M112 345C112 275 209 297 218 242"/><path d="M359 345C359 277 257 297 243 242"/></g>
+          <g class="node"><rect x="30" y="78" width="144" height="54" rx="12"/><path d="M50 100h13m-13 6h17m-17 6h11"/><text x="80" y="111">Projects</text></g>
+          <g class="node"><rect x="290" y="78" width="140" height="54" rx="12"/><rect class="node-icon" x="308" y="96" width="17" height="17" rx="2"/><path d="M308 102h17m-11 0v11"/><text x="337" y="111">Spaces</text></g>
+          <g class="node"><rect x="6" y="188" width="125" height="54" rx="12"/><path d="m31 202 3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><text x="56" y="221">Dots</text></g>
+          <g class="node"><rect x="328" y="188" width="126" height="54" rx="12"/><path d="m349 207-6 8 6 8m9-16 6 8-6 8"/><text x="374" y="221">Codex</text></g>
+          <g class="node"><rect x="46" y="318" width="132" height="54" rx="12"/><circle class="node-icon" cx="72" cy="345" r="9"/><path d="M63 345h18m-9-9v18"/><text x="94" y="351">Hubs</text></g>
+          <g class="node"><rect x="270" y="318" width="176" height="54" rx="12"/><path d="M289 336h20v15h-12l-6 5v-5h-2zm5 5h5v5h-5m9-5h2m-2 5h2"/><text x="321" y="351">Rich chats</text></g>
           <g class="home-core"><rect x="193" y="178" width="74" height="74" rx="22"/><path d="m212 214 18-16 18 16m-31-4v24h26v-24m-18 24v-13h10v13"/></g>
           <circle cx="230" cy="215" r="47" class="home-ring"/>
         </svg>
-        <figcaption>The pieces are here.<br><span>Bring the experience together.</span></figcaption>
+        <figcaption>The pieces are here.<br><span>Bring the experience together.</span><small>Rich chats: widgets &amp; interactive results</small></figcaption>
       </figure>
     </section>
 
@@ -71,6 +75,53 @@
         <p class="letter-emphasis">Let me choose what I’m doing.<br>The tools should follow.</p>
         <p>Bring Projects’ conversations and scoped memory together with Spaces’ visual dashboards and inline discussion, plus hubs’ specialized capabilities. Let me organize projects and one-off chats in my own folders. Attach files, a working folder, or a connection when they’re useful. Keep it all in the same interface.</p>
       </div>
+    </section>
+
+    <section class="disconnects-section wrap" id="disconnects" aria-labelledby="disconnects-title">
+      <div class="disconnects-intro"><div><p class="eyebrow">Where the experience breaks apart</p><h2 id="disconnects-title">One task.<br><em>Too many boundaries.</em></h2></div><p>I can find the capabilities. The friction is carrying the same work between them.<span class="disconnects-scope">The gaps I encounter · December 2026</span></p></div>
+      <div class="gap-board" id="gap-board">
+        <nav class="gap-nav" aria-label="Explore the disconnects">
+          <a href="#gap-widgets" data-gap="widgets" aria-controls="gap-widgets"><span class="gap-nav-label"><span>01</span> Visuals</span><span class="gap-nav-route">Dots <span aria-hidden="true">↛</span> Rich chats</span></a>
+          <a href="#gap-cloud" data-gap="cloud" aria-controls="gap-cloud"><span class="gap-nav-label"><span>02</span> Memory boundaries</span><span class="gap-nav-route">Project-only memory <span aria-hidden="true">↛</span> Cloud</span></a>
+          <a href="#gap-context" data-gap="context" aria-controls="gap-context"><span class="gap-nav-label"><span>03</span> Project context</span><span class="gap-nav-route">Dots <span aria-hidden="true">↛</span> Projects</span></a>
+          <a href="#gap-pages" data-gap="pages" aria-controls="gap-pages"><span class="gap-nav-label"><span>04</span> A place for the work</span><span class="gap-nav-route">Projects <span aria-hidden="true">↛</span> Spaces</span></a>
+          <a href="#gap-history" data-gap="history" aria-controls="gap-history"><span class="gap-nav-label"><span>05</span> Conversation history</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Codex</span></a>
+          <a href="#gap-tools" data-gap="tools" aria-controls="gap-tools"><span class="gap-nav-label"><span>06</span> Finding the right tools</span><span class="gap-nav-route">My project <span aria-hidden="true">↛</span> Hubs</span></a>
+        </nav>
+        <div class="gap-panels">
+          <article class="gap-panel" id="gap-widgets" aria-labelledby="gap-widgets-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Dots and rich chats"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">✳</span><strong>Dots</strong><small>The assistant I return to</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Visuals stop here</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">▦</span><strong>Rich chats</strong><small>Widgets + interactive results</small></div></div>
+            <div class="gap-story"><span class="gap-number">01 / Visuals</span><h3 id="gap-widgets-title">My Dot should be able<br>to show me.</h3><p>In my Dot conversations, I can’t get the widgets and interactive results I use elsewhere in ChatGPT. I have to leave the conversation to get the experience I want.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>The same rich results, right in the conversation with my Dot.</p></div></div>
+          </article>
+          <article class="gap-panel" id="gap-cloud" aria-labelledby="gap-cloud-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between project-only memory and cloud work"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⌑</span><strong>Project-only memory</strong><small>A clear context boundary</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Choice becomes a limit</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☁</span><strong>Cloud work</strong><small>Work beyond this computer</small></div></div>
+            <div class="gap-story"><span class="gap-number">02 / Memory boundaries</span><h3 id="gap-cloud-title">Keep the boundary.<br>Let the work continue.</h3><p>With project-only memory, I can’t use the cloud workflow I need. Choosing where context belongs shouldn’t decide where I can work.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Cloud capabilities that respect the project’s memory scope and permissions.</p></div></div>
+          </article>
+          <article class="gap-panel" id="gap-context" aria-labelledby="gap-context-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Dots and project context"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">✳</span><strong>Dots</strong><small>Help with the ongoing work</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Context needs a handoff</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☷</span><strong>Projects</strong><small>Instructions, chats + sources</small></div></div>
+            <div class="gap-story"><span class="gap-number">03 / Project context</span><h3 id="gap-context-title">The assistant and the work<br>belong together.</h3><p>My Dot doesn’t join the project as the same workspace, with its instructions, sources, and memory boundary. I’m left managing the handoff.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Let my Dot work inside the project context I choose, with its boundaries intact.</p></div></div>
+          </article>
+          <article class="gap-panel" id="gap-pages" aria-labelledby="gap-pages-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Projects and Spaces"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☷</span><strong>Projects</strong><small>Conversations + context</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Two places to maintain</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">▤</span><strong>Spaces</strong><small>Pages + living documents</small></div></div>
+            <div class="gap-story"><span class="gap-number">04 / A place for the work</span><h3 id="gap-pages-title">Why does one project<br>need two homes?</h3><p>I organize the conversations in a Project, then build the visual body of work in a Space. They still feel like separate places I have to keep connected.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Pages, visuals, conversations, and sources as parts of the same project.</p></div></div>
+          </article>
+          <article class="gap-panel" id="gap-history" aria-labelledby="gap-history-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Work and Codex conversation history"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>Plans, research + deliverables</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>History splits here</small></div><div class="gap-endpoint"><span class="gap-node-icon code-symbol" aria-hidden="true">&lt;/&gt;</span><strong>Codex</strong><small>Build, test + refine</small></div></div>
+            <div class="gap-story"><span class="gap-number">05 / Conversation history</span><h3 id="gap-history-title">Changing tools shouldn’t<br>split the story.</h3><p>Work and Codex keep separate conversation histories. My project might move from research to a working app, but I still have to bridge the context between those experiences.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>One project’s story, with the tools needed for each part of the work.</p></div></div>
+          </article>
+          <article class="gap-panel" id="gap-tools" aria-labelledby="gap-tools-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between a project and specialized hubs"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⌂</span><strong>My project</strong><small>The thing I’m trying to do</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Another starting point</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⊕</span><strong>Hubs</strong><small>Specialized capabilities</small></div></div>
+            <div class="gap-story"><span class="gap-number">06 / Finding the right tools</span><h3 id="gap-tools-title">Bring the capability<br>to the work.</h3><p>I still have to work out which hub or surface has the capability I need. The product map becomes another thing to learn before I can get on with the task.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Useful capabilities available from the project, with its context already there.</p></div></div>
+          </article>
+        </div>
+      </div>
+      <div class="disconnects-bottom"><p>The experience I want: <strong>the work stays together as the tools change.</strong></p><a href="#concept">Explore what that could look like <span aria-hidden="true">↓</span></a></div>
     </section>
 
     <section class="concept-section" id="concept" aria-labelledby="concept-title">

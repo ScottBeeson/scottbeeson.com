@@ -193,12 +193,64 @@ const output = process.env.QA_OUTPUT;
     const dot = await page.locator('.dot-nav').boundingBox();
     assert.ok(dot.y >= sidebarTop.y && dot.y < sidebarTop.y+100);
     await page.locator('[data-share]').first().click();
-    for(let i=0;i<6;i++){await page.keyboard.press('Tab');assert.equal(await page.evaluate(()=>document.getElementById('share-dialog').contains(document.activeElement)),true);}
+    const shareTargets = [
+      ['Reddit', 'www.reddit.com', '/submit', 'url'],
+      ['Facebook', 'www.facebook.com', '/sharer/sharer.php', 'u'],
+      ['X', 'x.com', '/intent/tweet', 'url'],
+      ['LinkedIn', 'www.linkedin.com', '/sharing/share-offsite/', 'url'],
+      ['Bluesky', 'bsky.app', '/intent/compose', 'text'],
+      ['WhatsApp', 'wa.me', '/', 'text'],
+    ];
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+    assert.equal(await page.locator('.share-destination').count(), shareTargets.length);
+    for (const [name, host, pathname, parameter] of shareTargets) {
+      const link = page.getByRole('link', {name:`Share on ${name} (opens in a new tab)`,exact:true});
+      const destination = new URL(await link.getAttribute('href'));
+      assert.equal(destination.hostname, host);
+      assert.equal(destination.pathname, pathname);
+      const payload = destination.searchParams.get(parameter);
+      if (parameter === 'text') assert.ok(payload.includes(canonical));
+      else assert.equal(payload, canonical);
+      assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
+      // Inspect the actual new-tab navigation without posting or signing in.
+      await context.route(destination.href, route => route.fulfill({status:200,body:'Share destination test'}));
+      const popupReady = context.waitForEvent('page');
+      await link.click();
+      const popup = await popupReady;
+      await popup.waitForLoadState();
+      assert.equal(popup.url(), destination.href);
+      await popup.close();
+      await context.unroute(destination.href);
+    }
+    await context.grantPermissions(['clipboard-read','clipboard-write'],{origin:new URL(url).origin});
+    await page.locator('#copy-link').click();
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),canonical);
+    assert.equal(await page.locator('#copy-link').textContent(),'Copied');
+    const email = new URL(await page.locator('.share-options a').getAttribute('href'));
+    assert.equal(email.protocol,'mailto:');
+    assert.ok(email.searchParams.get('body').includes(canonical));
+    await page.locator('#close-share').focus();
+    await page.keyboard.press('Shift+Tab');
+    assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('href').startsWith('mailto:')),true);
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(()=>document.activeElement.id),'close-share');
+    for (const width of [1440,390,320]) {
+      await page.setViewportSize({width,height:700});
+      assert.equal(await page.locator('#share-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth),true);
+      for (const link of await page.locator('.share-destination').all()) assert.equal(await link.isVisible(),true);
+      if (output) await page.locator('#share-dialog').screenshot({path:path.join(output,`share-${width}.png`)});
+    }
     await page.keyboard.press('Escape');
+    assert.equal(await page.locator('#share-dialog').isVisible(),false);
+    assert.equal(await page.locator('[data-share]').first().evaluate(el=>el===document.activeElement),true);
+    await page.locator('[data-share]').last().click();
+    assert.equal(await page.locator('#share-dialog').isVisible(),true);
+    assert.equal(await page.locator('#copy-link').textContent(),'Copy link');
+    await page.locator('#close-share').click();
     await page.emulateMedia({reducedMotion:'reduce'});
     assert.equal(await page.evaluate(()=>getComputedStyle(document.documentElement).scrollBehavior),'auto');
     assert.deepEqual(errors,[]);
-    results.push('Dot/New remain above the scrolling project list; sharing dialog and reduced motion passed; no browser or CSP errors.');
+    results.push('Dot/New remain above the scrolling project list; six social share destinations open correctly, copy and email payloads, keyboard focus, both share buttons, mobile dialog and reduced motion passed; no browser or CSP errors.');
     const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
     const staticPage=await noJS.newPage();
     await staticPage.goto(url);

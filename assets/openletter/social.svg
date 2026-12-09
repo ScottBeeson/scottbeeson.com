@@ -4,16 +4,16 @@
 <text x="64" y="65" fill="#25372f" font-family="Georgia,serif" font-size="34" font-style="italic">sb.</text>
 <text x="127" y="62" fill="#25372f" font-family="Arial,sans-serif" font-size="16">Scott Beeson</text>
 <text x="1136" y="62" text-anchor="end" fill="#41624e" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">AN OPEN LETTER TO OPENAI</text>
-<text x="64" y="249" fill="#25372f" font-family="Georgia,serif" font-size="89" letter-spacing="-5">Give ongoing</text>
-<text x="64" y="344" fill="#25372f" font-family="Georgia,serif" font-size="89" letter-spacing="-5">work <tspan fill="#41624e" font-style="italic">one home.</tspan></text>
-<path d="m260 367 410-7" stroke="#a1b299" stroke-width="2"/>
-<text x="67" y="425" fill="#5e6b62" font-family="Arial,sans-serif" font-size="22">One place to start. Everything in its place.</text>
+<text x="64" y="249" fill="#25372f" font-family="Georgia,serif" font-size="89" letter-spacing="-5">Bring the pieces</text>
+<text x="64" y="344" fill="#41624e" font-family="Georgia,serif" font-size="89" letter-spacing="-5" font-style="italic">together.</text>
+<path d="m66 367 315-7" stroke="#a1b299" stroke-width="2"/>
+<text x="67" y="425" fill="#5e6b62" font-family="Arial,sans-serif" font-size="22">Make ChatGPT feel like one product</text>
 <g transform="translate(780 142)">
 <circle cx="170" cy="170" r="145" fill="none" stroke="#d8ddd3"/>
 <circle cx="170" cy="170" r="100" fill="none" stroke="#d8ddd3" stroke-dasharray="3 8"/>
-<g stroke="#9cac8e" fill="none"><path d="M78 63C78 125 156 102 160 145M278 73C278 127 188 103 181 145M52 174C85 174 119 170 145 170M298 184C264 184 223 174 195 174M70 290C70 236 152 254 157 195M280 303C280 242 185 254 183 195"/></g>
-<g fill="#f7f7f2" stroke="#c7d0c0"><rect x="12" y="40" width="132" height="47" rx="9"/><rect x="221" y="50" width="115" height="47" rx="9"/><rect x="-10" y="150" width="118" height="47" rx="9"/><rect x="244" y="160" width="112" height="47" rx="9"/><rect x="12" y="266" width="115" height="47" rx="9"/><rect x="207" y="280" width="145" height="47" rx="9"/></g>
-<g fill="#25372f" font-family="Arial,sans-serif" font-size="17" text-anchor="middle"><text x="78" y="70">Projects</text><text x="278" y="80">Spaces</text><text x="49" y="180">Dots</text><text x="300" y="190">Codex</text><text x="70" y="296">Hubs</text><text x="280" y="310">Rich chats</text></g>
+<g stroke="#9cac8e" fill="none"><path d="M78 63C78 125 156 102 160 145M278 73C278 127 188 103 181 145M52 174C85 174 119 170 145 170M298 184C264 184 223 174 195 174M70 290C70 236 152 254 157 195M280 303C280 242 185 254 183 195M170 338V204"/></g>
+<g fill="#f7f7f2" stroke="#c7d0c0"><rect x="12" y="40" width="132" height="47" rx="9"/><rect x="221" y="50" width="115" height="47" rx="9"/><rect x="-10" y="150" width="118" height="47" rx="9"/><rect x="244" y="160" width="112" height="47" rx="9"/><rect x="12" y="266" width="115" height="47" rx="9"/><rect x="207" y="280" width="145" height="47" rx="9"/><rect x="80" y="338" width="180" height="47" rx="9"/></g>
+<g fill="#25372f" font-family="Arial,sans-serif" font-size="17" text-anchor="middle"><text x="78" y="70">Projects</text><text x="278" y="80">Spaces</text><text x="49" y="180">Dots</text><text x="300" y="190">Codex</text><text x="70" y="296">Hubs</text><text x="280" y="310">Widgets</text><text x="170" y="368">Visualizations</text></g>
 <rect x="134" y="134" width="72" height="72" rx="20" fill="#203a2f"/>
 <path d="m151 169 19-17 19 17m-33-4v25h28v-25m-19 25v-14h10v14" fill="none" stroke="#d5ed9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>

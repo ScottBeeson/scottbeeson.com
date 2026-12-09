@@ -47,8 +47,6 @@ em{font-weight:400;color:var(--green)}
 .home-core rect{fill:var(--dark);stroke:#b6c59d;stroke-width:1}
 .home-core path{fill:none;stroke:var(--lime);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .home-ring{stroke:#9eb680;stroke-width:1;fill:none;stroke-dasharray:5 9}
-.home-diagram figcaption{font:.8rem/1.65 var(--mono);text-align:center;transform:rotate(3deg);margin-top:-4px}
-.home-diagram figcaption span{color:var(--muted)}
 .letter-section{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2.1fr;gap:80px;padding-block:75px 96px}
 .section-note{display:flex;flex-direction:column;gap:22px;padding-top:10px}
 .note-rule{width:40px;border-top:1px solid var(--green)}
@@ -124,7 +122,6 @@ dialog input{width:100%;padding:12px;border:1px solid #afbca4;background:#fff;co
 .hero-deck{font-size:1rem;margin-top:26px}
 .text-link{margin-top:18px}
 .home-diagram{max-width:340px;width:90%;justify-self:center;padding:0;margin-top:8px}
-.home-diagram figcaption{margin-top:-12px;font-size:.75rem}
 .letter-section{grid-template-columns:1fr;gap:30px;padding-block:42px 54px}
 .section-note{padding:0;flex-direction:row;align-items:center;justify-content:space-between;gap:24px}
 .section-note .eyebrow{font-size:.75rem}

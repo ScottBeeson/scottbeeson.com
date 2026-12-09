@@ -15,8 +15,8 @@ const output = process.env.QA_OUTPUT;
     page.on('pageerror', error => errors.push(error.message));
     page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
     await page.goto(url);
-    assert.deepEqual(await page.locator('.home-diagram .node text').allTextContents(), ['Projects', 'Spaces', 'Dots', 'Codex', 'Hubs', 'Rich chats']);
-    assert.match(await page.locator('#page-title').textContent(), /Give ongoing/);
+    assert.deepEqual(await page.locator('.home-diagram .node text').allTextContents(), ['Projects', 'Spaces', 'Dots', 'Codex', 'Hubs', 'Widgets', 'Visualizations']);
+    assert.match(await page.locator('#page-title').textContent(), /Bring the pieces/);
     const ids = await page.locator('[data-gap]').evaluateAll(links => links.map(link => link.dataset.gap));
     assert.equal(ids.length, 6);
     async function shot(selector, name) {
@@ -63,7 +63,7 @@ const output = process.env.QA_OUTPUT;
     assert.equal(new URL(plain.url()).hash,'#gap-history');
     assert.equal(await plain.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
     assert.deepEqual(errors,[]);
-    console.log('Six labeled diagram nodes; all six gap selections at 1440/1024/768/390/320px; keyboard focus; deep links; concept link; no horizontal overflow; reduced motion; all panels in print and without JavaScript; no browser errors. Passed.');
+    console.log('Seven labeled diagram nodes; all six gap selections at 1440/1024/768/390/320px; keyboard focus; deep links; concept link; no horizontal overflow; reduced motion; all panels in print and without JavaScript; no browser errors. Passed.');
     await noJS.close();
     await context.close();
   } finally { await browser.close(); }

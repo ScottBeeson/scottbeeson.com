@@ -1,4 +1,3 @@
-.home-diagram figcaption small{display:block;font:10px/1.6 var(--sans);letter-spacing:.01em;color:#798573;margin-top:13px}
 .disconnects-section{padding-block:0 80px}
 .disconnects-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;border-top:1px solid var(--line);padding-top:60px;margin-bottom:32px}
 .disconnects-intro .eyebrow{color:#7d6355;margin-bottom:20px}

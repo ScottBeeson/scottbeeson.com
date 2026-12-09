@@ -18,7 +18,7 @@ const output = process.env.QA_OUTPUT;
     page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
     assert.equal((await page.goto(url)).status(), 200);
     assert.equal(await page.locator('.references, #journey-panel').count(), 0);
-    assert.equal(await page.locator('a[href*="github.com"]').count(), 0);
+    assert.equal(await page.locator('#explorer a[href*="github.com"]').count(), 0);
     const projects = await page.locator('#project-navigation [data-project]').evaluateAll(nodes => nodes.map(node => ({ id: node.dataset.project, name: node.querySelector('span:nth-child(2)').textContent })));
     assert.equal(projects.length, 12);
     async function navigate(id) {

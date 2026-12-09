@@ -78,46 +78,201 @@
     </section>
 
     <section class="disconnects-section wrap" id="disconnects" aria-labelledby="disconnects-title">
-      <div class="disconnects-intro"><p class="eyebrow">Where the experience breaks apart</p><h2 id="disconnects-title">One task.<br><em>Too many boundaries.</em></h2></div>
+      <div class="disconnects-intro"><p class="eyebrow">Where the experience breaks apart</p><h2 id="disconnects-title">Same app.<br><em>Different capabilities.</em></h2></div>
       <div class="gap-board" id="gap-board">
-        <nav class="gap-nav" aria-label="Explore the disconnects">
+        <nav class="gap-nav" id="gap-navigation" aria-label="Explore the capability gaps" tabindex="-1">
           <a href="#gap-widgets" data-gap="widgets" aria-controls="gap-widgets"><span class="gap-nav-label"><span>01</span> Visuals</span><span class="gap-nav-route">Dots <span aria-hidden="true">↛</span> Widgets &amp; visualizations</span></a>
           <a href="#gap-cloud" data-gap="cloud" aria-controls="gap-cloud"><span class="gap-nav-label"><span>02</span> Memory boundaries</span><span class="gap-nav-route">Project-only memory <span aria-hidden="true">↛</span> Cloud</span></a>
           <a href="#gap-context" data-gap="context" aria-controls="gap-context"><span class="gap-nav-label"><span>03</span> Project context</span><span class="gap-nav-route">Dots <span aria-hidden="true">↛</span> Projects</span></a>
           <a href="#gap-pages" data-gap="pages" aria-controls="gap-pages"><span class="gap-nav-label"><span>04</span> A place for the work</span><span class="gap-nav-route">Projects <span aria-hidden="true">↛</span> Spaces</span></a>
           <a href="#gap-history" data-gap="history" aria-controls="gap-history"><span class="gap-nav-label"><span>05</span> Conversation history</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Codex</span></a>
           <a href="#gap-tools" data-gap="tools" aria-controls="gap-tools"><span class="gap-nav-label"><span>06</span> Finding the right tools</span><span class="gap-nav-route">My project <span aria-hidden="true">↛</span> Hubs</span></a>
+          <a href="#gap-audio" data-gap="audio" aria-controls="gap-audio"><span class="gap-nav-label"><span>07</span> Audio transcription</span><span class="gap-nav-route">Work &amp; Codex <span aria-hidden="true">↛</span> Audio transcription</span></a>
+          <a href="#gap-library" data-gap="library" aria-controls="gap-library"><span class="gap-nav-label"><span>08</span> Saved files</span><span class="gap-nav-route">Live voice <span aria-hidden="true">↛</span> Library files</span></a>
+          <a href="#gap-reservations" data-gap="reservations" aria-controls="gap-reservations"><span class="gap-nav-label"><span>09</span> Restaurant reservations</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Reservation search</span></a>
+          <a href="#gap-reviews" data-gap="reviews" aria-controls="gap-reviews"><span class="gap-nav-label"><span>10</span> Pull-request review</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Pull-request pane</span></a>
         </nav>
         <div class="gap-panels">
           <article class="gap-panel" id="gap-widgets" aria-labelledby="gap-widgets-title" tabindex="-1">
             <div class="gap-route" aria-label="The disconnect between Dots and widgets and visualizations"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">✳</span><strong>Dots</strong><small>The assistant I return to</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Visuals stop here</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">▦</span><strong>Widgets &amp; visualizations</strong><small>Interactive experiences in chat</small></div></div>
             <div class="gap-story"><span class="gap-number">01 / Visuals</span><h3 id="gap-widgets-title">My Dot should be able<br>to show me.</h3><p>In my Dot conversations, I can’t get the widgets and interactive results I use elsewhere in ChatGPT. I have to leave the conversation to get the experience I want.</p></div>
             <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>The same rich results, right in the conversation with my Dot.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/dots-optional-professional-workspace-mode/1425981" target="_blank" rel="noopener noreferrer">Give Dots native diagrams and interactive visuals <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/dots-should-have-first-class-scoped-access-to-chatgpt-features-including-write-access-feedback/1406118" target="_blank" rel="noopener noreferrer">Give Dots the same interactive UI and scoped tools <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">GitHub · related rendering report</span><a href="https://github.com/openai/codex/issues/50448" target="_blank" rel="noopener noreferrer">A Dot’s chart appears as a blank rectangle <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://learn.chatgpt.com/docs/visualizations" target="_blank" rel="noopener noreferrer">Where visualizations are available <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-cloud" aria-labelledby="gap-cloud-title" tabindex="-1">
             <div class="gap-route" aria-label="The disconnect between project-only memory and cloud work"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⌑</span><strong>Project-only memory</strong><small>A clear context boundary</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Choice becomes a limit</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☁</span><strong>Cloud work</strong><small>Work beyond this computer</small></div></div>
             <div class="gap-story"><span class="gap-number">02 / Memory boundaries</span><h3 id="gap-cloud-title">Keep the boundary.<br>Let the work continue.</h3><p>With project-only memory, I can’t use the cloud workflow I need. Choosing where context belongs shouldn’t decide where I can work.</p></div>
             <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Cloud capabilities that respect the project’s memory scope and permissions.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI Community · reported limitation</span><a href="https://community.openai.com/t/clarification-bug-report-chatgpt-work-unavailable-in-projects-using-project-only-memory/1389730" target="_blank" rel="noopener noreferrer">Work is unavailable in projects with project-only memory <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">GitHub · reported limitation</span><a href="https://github.com/openai/codex/issues/43088" target="_blank" rel="noopener noreferrer">Project-only memory blocks Work Cloud and Local <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener noreferrer">Project memory and Work availability <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Atlas Cloud · independent guide</span><a href="https://www.atlascloud.ai/blog/tips/chatgpt-work" target="_blank" rel="noopener noreferrer">Why Work can be unavailable for a project <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-context" aria-labelledby="gap-context-title" tabindex="-1">
             <div class="gap-route" aria-label="The disconnect between Dots and project context"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">✳</span><strong>Dots</strong><small>Help with the ongoing work</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Context needs a handoff</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☷</span><strong>Projects</strong><small>Instructions, chats + sources</small></div></div>
             <div class="gap-story"><span class="gap-number">03 / Project context</span><h3 id="gap-context-title">The assistant and the work<br>belong together.</h3><p>My Dot doesn’t join the project as the same workspace, with its instructions, sources, and memory boundary. I’m left managing the handoff.</p></div>
             <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Let my Dot work inside the project context I choose, with its boundaries intact.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">6 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/dots-should-have-first-class-scoped-access-to-chatgpt-features-including-write-access-feedback/1406118" target="_blank" rel="noopener noreferrer">Let Dots work directly with project resources <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/let-dots-delegate-prepared-tasks-to-local-project-sessions/1404008" target="_blank" rel="noopener noreferrer">Let Dots hand prepared tasks to local projects <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · handoff report</span><a href="https://community.openai.com/t/dot-cannot-continue-an-existing-local-codex-thread-cloudthreadnotfounderror-blocks-project-coordination/1406288" target="_blank" rel="noopener noreferrer">A Dot cannot continue an existing local Codex chat <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · organization report</span><a href="https://community.openai.com/t/dot-created-sessions-are-missing-from-desktop-search-and-only-temporarily-appear-in-recent/1409199" target="_blank" rel="noopener noreferrer">Dot-created chats lack the move-to-project option <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">GitHub · handoff report</span><a href="https://github.com/openai/codex/issues/61670" target="_blank" rel="noopener noreferrer">A Dot can read project chats but cannot relay messages <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Reddit · related discussion</span><a href="https://www.reddit.com/r/ChatGPT/comments/1yf5ucg/how_are_you_all_keeping_organized_dots_projects/" target="_blank" rel="noopener noreferrer">Organizing Dots, Projects, Chat, Work and Codex <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-pages" aria-labelledby="gap-pages-title" tabindex="-1">
             <div class="gap-route" aria-label="The disconnect between Projects and Spaces"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☷</span><strong>Projects</strong><small>Conversations + context</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Two places to maintain</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">▤</span><strong>Spaces</strong><small>Pages + living documents</small></div></div>
             <div class="gap-story"><span class="gap-number">04 / A place for the work</span><h3 id="gap-pages-title">Why does one project<br>need two homes?</h3><p>I organize the conversations in a Project, then build the visual body of work in a Space. They still feel like separate places I have to keep connected.</p></div>
             <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Pages, visuals, conversations, and sources as parts of the same project.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">5 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/spaces-projects-and-december-usage-changes-business-continuity-and-transparency/1422088" target="_blank" rel="noopener noreferrer">Connect Spaces with the ongoing work in Projects <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/feature-request-turn-chatgpt-projects-into-persistent-ai-workspaces-chats-sources-outputs/1419826" target="_blank" rel="noopener noreferrer">Keep chats, sources and outputs in one project <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Reddit · reported experience</span><a href="https://www.reddit.com/r/ChatGPTPro/comments/1xta2rf/what_is_the_use_case_for_chatgpt_spaces/" target="_blank" rel="noopener noreferrer">A project cannot use the team’s files in a Space <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt" target="_blank" rel="noopener noreferrer">Space and Projects remain separate features <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">endue · independent guide</span><a href="https://endue.ai/blog/chatgpt-space-how-it-works/" target="_blank" rel="noopener noreferrer">How Space relates to Projects, pages and files <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-history" aria-labelledby="gap-history-title" tabindex="-1">
             <div class="gap-route" aria-label="The disconnect between Work and Codex conversation history"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>Plans, research + deliverables</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>History splits here</small></div><div class="gap-endpoint"><span class="gap-node-icon code-symbol" aria-hidden="true">&lt;/&gt;</span><strong>Codex</strong><small>Build, test + refine</small></div></div>
             <div class="gap-story"><span class="gap-number">05 / Conversation history</span><h3 id="gap-history-title">Changing tools shouldn’t<br>split the story.</h3><p>Work and Codex keep separate conversation histories. My project might move from research to a working app, but I still have to bridge the context between those experiences.</p></div>
             <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>One project’s story, with the tools needed for each part of the work.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">6 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/the-unified-chatgpt-app-needs-shared-project-state-between-work-and-codex/1386585" target="_blank" rel="noopener noreferrer">Give Work and Codex shared project state <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · feature request</span><a href="https://community.openai.com/t/chat-references-of-codex-inside-chatgpt/1386329" target="_blank" rel="noopener noreferrer">Let ChatGPT reference Codex conversations <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">GitHub · feature request</span><a href="https://github.com/openai/codex/issues/35197" target="_blank" rel="noopener noreferrer">Unify Chat, Work, Projects and repositories <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">GitHub · related context report</span><a href="https://github.com/openai/codex/issues/33942" target="_blank" rel="noopener noreferrer">Chat cannot reference Work tasks in the same project <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">GitHub · related product feedback</span><a href="https://github.com/openai/codex/issues/57695" target="_blank" rel="noopener noreferrer">Continuous projects, fragmented conversation history <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://learn.chatgpt.com/docs/projects#use-local-projects-for-folders-and-codebases" target="_blank" rel="noopener noreferrer">Separate Work and Codex conversation histories <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-tools" aria-labelledby="gap-tools-title" tabindex="-1">
             <div class="gap-route" aria-label="The disconnect between a project and specialized hubs"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⌂</span><strong>My project</strong><small>The thing I’m trying to do</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Another starting point</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⊕</span><strong>Hubs</strong><small>Specialized capabilities</small></div></div>
             <div class="gap-story"><span class="gap-number">06 / Finding the right tools</span><h3 id="gap-tools-title">Bring the capability<br>to the work.</h3><p>I still have to work out which hub or surface has the capability I need. The product map becomes another thing to learn before I can get on with the task.</p></div>
             <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Useful capabilities available from the project, with its context already there.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">3 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">GitHub · related product feedback</span><a href="https://github.com/openai/codex/issues/57695" target="_blank" rel="noopener noreferrer">Finding capabilities across Chat and Codex <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Reddit · related discussion</span><a href="https://www.reddit.com/r/ChatGPT/comments/1yf5ucg/how_are_you_all_keeping_organized_dots_projects/" target="_blank" rel="noopener noreferrer">Which starting point belongs to which kind of work? <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://learn.chatgpt.com/docs/use-chatgpt" target="_blank" rel="noopener noreferrer">The different entry points and desktop capabilities <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
+          </article>
+          <article class="gap-panel" id="gap-audio" aria-labelledby="gap-audio-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Work &amp; Codex and Audio transcription"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work &amp; Codex</strong><small>Research, plan + build</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>A different mode</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">♫</span><strong>Audio transcription</strong><small>Built into supported Chat models</small></div></div>
+            <div class="gap-story"><span class="gap-number">07 / Audio transcription</span><h3 id="gap-audio-title">The recording shouldn’t<br>need a different mode.</h3><p>Chat can transcribe uploaded recordings with GPT‑6 Instant on eligible accounts. Built-in uploaded-audio transcription isn’t available in Work or Codex—even when I can attach the file.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Transcribe the recording where I’m already doing the work.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt" target="_blank" rel="noopener noreferrer">Uploaded-audio transcription: Chat, Work and Codex <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · reported limitation</span><a href="https://community.openai.com/t/chatgpt-plus-loss-of-audio-transcription-capabilities-across-model-upgrades-temporary-regression-or-new-policy/1423614" target="_blank" rel="noopener noreferrer">Audio transcription changes across models and modes <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI Community · related audio report</span><a href="https://community.openai.com/t/possible-regression-in-chatgpt-plus-audio-understanding-transcription-unavailable-and-loss-of-prosodic-analysis/1409791" target="_blank" rel="noopener noreferrer">Recordings attach, but transcription is unavailable <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Reddit · related audio report</span><a href="https://www.reddit.com/r/ChatGPT/comments/1wz8em3/chatgpt_plus_account_lost_a_large_voiceover/" target="_blank" rel="noopener noreferrer">A voice-over workflow loses access to uploaded audio <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
+          </article>
+          <article class="gap-panel" id="gap-library" aria-labelledby="gap-library-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Live voice and Library files"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Live voice</strong><small>The conversation, spoken</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Files out of reach</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">▤</span><strong>Library files</strong><small>Files already saved in ChatGPT</small></div></div>
+            <div class="gap-story"><span class="gap-number">08 / Saved files</span><h3 id="gap-library-title">Talking shouldn’t put<br>my files out of reach.</h3><p>I can add saved Library files to a regular chat, but Live voice can’t find or add them. Attaching a supported file manually is a workaround, not the same access.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Use the same saved files whether I type or speak.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">3 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://help.openai.com/en/articles/20001274-chatgpt-voice" target="_blank" rel="noopener noreferrer">Live cannot find or add Library files <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI release notes</span><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">Adding saved Library files to a regular chat <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Mindloop Experience · independent guide</span><a href="https://mindloopexperience.com/chatgpt-voice-gpt-live-switch/" target="_blank" rel="noopener noreferrer">The Library limitation in Live voice <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
+          </article>
+          <article class="gap-panel" id="gap-reservations" aria-labelledby="gap-reservations-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Work and Reservation search"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>Where the planning happens</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Results change</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">◷</span><strong>Reservation search</strong><small>Built into supported Chat models</small></div></div>
+            <div class="gap-story"><span class="gap-number">09 / Restaurant reservations</span><h3 id="gap-reservations-title">Planning dinner shouldn’t<br>mean changing modes.</h3><p>Chat has built-in restaurant reservation search on supported consumer plans and models. Work doesn’t include those results; it needs another route, such as a browser.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Bring the same reservation results into the conversation where I’m making the plans.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt" target="_blank" rel="noopener noreferrer">Reservation search is excluded from Work <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Designs24hr · independent guide</span><a href="https://www.designs24hr.com/chatgpt-restaurant-reservations/" target="_blank" rel="noopener noreferrer">Supported plans, models and reservation surfaces <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Choosely · independent coverage</span><a href="https://choosely.ai/ai-radar/ai-leaves-chat-ai-tool-changes-august-2026" target="_blank" rel="noopener noreferrer">Restaurant reservations and the Work exclusion <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">OpenAI documentation · alternative route</span><a href="https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt" target="_blank" rel="noopener noreferrer">Work can use a browser to check availability <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
+          </article>
+          <article class="gap-panel" id="gap-reviews" aria-labelledby="gap-reviews-title" tabindex="-1">
+            <div class="gap-route" aria-label="The disconnect between Work and Pull-request pane"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>The work I’m already doing</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>The pane disappears</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">⑂</span><strong>Pull-request pane</strong><small>Available in Codex when enabled</small></div></div>
+            <div class="gap-story"><span class="gap-number">10 / Pull-request review</span><h3 id="gap-reviews-title">The review tools shouldn’t<br>depend on the mode.</h3><p>Codex has a pull-request pane when enabled. Work doesn’t. Work can help review code, but the built-in place to inspect the pull request disappears when I change modes.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Keep the relevant review interface available alongside the work.</p></div></div>
+            <details class="gap-sources">
+              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">2 links</span></summary>
+              <div class="gap-source-content">
+                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
+                <ul>
+                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://learn.chatgpt.com/docs/use-chatgpt" target="_blank" rel="noopener noreferrer">The pull-request pane in Work versus Codex <span aria-hidden="true">↗</span></a></li>
+                <li><span class="gap-source-kind">Atlas Cloud · independent comparison</span><a href="https://www.atlascloud.ai/blog/tips/chatgpt-work" target="_blank" rel="noopener noreferrer">The desktop interfaces offer different review tools <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </details>
+            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
         </div>
       </div>

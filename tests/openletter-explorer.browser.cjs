@@ -51,13 +51,17 @@ const output = process.env.QA_OUTPUT;
     for (const project of projects) {
       await navigate(project.id);
       assert.equal(await page.locator('#screen-title').textContent(), project.name);
-      const cards = await page.locator('.project-card').count();
+      const cards = await page.locator('.wiki-open-page').count();
       assert.equal(cards, 3);
+      assert.equal(await page.locator('.space-document .wiki-table').count(), 3);
+      assert.equal(await page.locator('.space-rail .wiki-page-link').count(), 3);
       await noOverflow(project.name);
       for (let i=0; i<cards; i++) {
-        await page.locator(`.project-card[data-card="${i}"]`).click();
+        await page.locator(`.wiki-open-page[data-card="${i}"]`).click();
         assert.equal(await page.locator('.artifact-surface').isVisible(), true);
         assert.equal(await page.locator('.page-conversation').isVisible(), true);
+        assert.equal(await page.locator('.wiki-detail .wiki-table tbody tr').count() >= 3, true);
+        assert.equal(await page.locator('.wiki-linked-material .wiki-page-link').count(), 3);
         await page.locator('.artifact-location [data-view="overview"]').click();
       }
       await page.locator('[data-view="conversations"]').click();
@@ -79,6 +83,26 @@ const output = process.env.QA_OUTPUT;
       assert.equal(await page.locator('.instruction-quote').isVisible(), true);
     }
     results.push(`All 12 dashboards: all 36 pages, inline conversations, conversation-to-page links, all ${sourceCount} source previews and project settings passed.`);
+    await navigate('car');
+    await page.locator('[data-section="2"]').click();
+    assert.equal(await page.evaluate(()=>document.activeElement.id),'space-section-2');
+    assert.equal(await page.evaluate(()=>{
+      const section=document.getElementById('space-section-2').getBoundingClientRect();
+      const viewport=document.getElementById('app-content').getBoundingClientRect();
+      return section.top>=viewport.top && section.top+60<viewport.bottom;
+    }),true);
+    await page.locator('#space-section-2 .wiki-note [data-chat]').click();
+    assert.equal(await page.locator('.chat-heading h4').textContent(),'Questions for the dealer');
+    await navigate('car');
+    await page.locator('.space-rail [data-card="1"]').click();
+    await page.locator('.wiki-linked-material [data-card="2"]').click();
+    assert.equal(await page.locator('.wiki-detail>h4').textContent(),'Questions for a test drive');
+    await page.locator('.wiki-source-link').click();
+    assert.equal(await page.locator('.sources-grid').isVisible(),true);
+    await navigate('car');
+    await page.locator('.wiki-rail-source').first().click();
+    assert.equal(await page.locator('.source-note').isVisible(),true);
+    results.push('Wiki contents navigation, section focus, note discussions, connected pages, and direct source links passed.');
     await navigate('car');
     await page.locator('#project-settings').click();
     await page.locator('[data-toggle-folder]').click();
@@ -114,7 +138,9 @@ const output = process.env.QA_OUTPUT;
     await page.locator('[data-route="quick"]').click();
     assert.match(await page.locator('.standalone-chat').textContent(), /sky blue/);
     results.push('Dot navigation, immediate New chat, project option, and both one-off chats passed.');
-    for(let i=0;i<5;i++) await page.locator('#next-tip').click();
+    for(let i=0;i<4;i++) await page.locator('#next-tip').click();
+    assert.match(await page.locator('#tip-copy').textContent(),/ongoing work, conversations, knowledge, and tools/);
+    await page.locator('#next-tip').click();
     assert.equal(await page.locator('#screen-title').textContent(), 'Car Search');
     await page.locator('#hide-tip').click();
     assert.equal(await page.locator('#tour-bubble').isVisible(), false);
@@ -128,7 +154,7 @@ const output = process.env.QA_OUTPUT;
     assert.equal(await page.locator('#screen-title').textContent(), 'Brand Studio');
     await page.waitForFunction(()=>document.activeElement?.id==='expand-explorer');
     assert.equal(await page.locator('#expand-explorer').evaluate(el=>el===document.activeElement), true);
-    await page.locator('.project-card[data-card="0"]').click();
+    await page.locator('.wiki-open-page[data-card="0"]').click();
     await shot('desktop-inline-conversation');
     results.push('All tutorial stops, dismissal/reopening, expanded view, Escape, state retention and focus return passed.');
     for (const width of [1280,768,390,320]) {
@@ -137,8 +163,11 @@ const output = process.env.QA_OUTPUT;
       for(const project of projects) {
         await navigate(project.id);
         await noOverflow(`${width}: ${project.name}`);
-        await page.locator('.project-card[data-card="0"]').click();
-        await noOverflow(`${width}: ${project.name} page`);
+        for(let i=0;i<3;i++) {
+          await page.locator(`.wiki-open-page[data-card="${i}"]`).click();
+          await noOverflow(`${width}: ${project.name} page ${i+1}`);
+          await page.locator('.artifact-location [data-view="overview"]').click();
+        }
       }
       await navigate('car');
       await page.locator('#project-settings').click();
@@ -153,7 +182,7 @@ const output = process.env.QA_OUTPUT;
         assert.equal(await page.locator('.app-sidebar').isVisible(),false);
       }
     }
-    results.push('1280, 768, 390 and 320px: all project dashboards and featured pages have no page/app horizontal overflow; mobile navigation and Escape passed.');
+    results.push('1280, 768, 390 and 320px: all project notebooks and all 36 pages have no page/app horizontal overflow; mobile navigation and Escape passed.');
     await page.setViewportSize({width:1600,height:1100});
     await page.reload();
     await navigate('car');

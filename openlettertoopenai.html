@@ -23,7 +23,9 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/openletter/letter.css">
   <link rel="stylesheet" href="/assets/openletter/explorer.css">
+  <link rel="stylesheet" href="/assets/openletter/spaces.css">
   <script src="/assets/openletter/letter.js" defer></script>
+  <script src="/assets/openletter/project-spaces.js" defer></script>
   <script src="/assets/openletter/explorer.js" defer></script>
   <title>Give ongoing work one home. — An open letter to OpenAI · Scott Beeson</title>
 </head>
@@ -75,14 +77,14 @@
       <div class="wrap concept-intro"><div><p class="eyebrow">A more connected ChatGPT</p><h2 id="concept-title">One front door.<br><em>A home for every kind of work.</em></h2></div><p>Pick a project. Open a page. Follow a conversation.<br>Explore it all through one familiar interface.</p></div>
       <div class="explorer-wrap">
         <div class="concept-meta"><span class="concept-label">Explorable concept</span><span>Fictional examples · Navigation only · No live connections</span></div>
-        <noscript><div class="no-script"><strong>A visual home for every project.</strong><p>The concept brings personal and work folders, project dashboards, related conversations, sources, and optional file access into one app. Enable JavaScript to explore the twelve example projects.</p></div></noscript>
+        <noscript><div class="no-script"><strong>Ongoing work, knowledge, conversations, and tools—together.</strong><p>The concept brings personal and work folders, project dashboards, related conversations, sources, and optional file access into one app. Enable JavaScript to explore the twelve example projects.</p></div></noscript>
         <div id="explorer" class="explorer" hidden>
           <div class="app-toolbar"><div class="app-wordmark"><span aria-hidden="true">✳</span> ChatGPT <span class="proposed-label">Concept</span></div><div class="app-toolbar-actions"><button type="button" id="tips-toggle" aria-pressed="true">Tips on</button><button type="button" id="expand-explorer">Expand</button></div></div>
           <div class="tour-bubble" id="tour-bubble"><span class="tip-spark" aria-hidden="true">✦</span><div><strong id="tip-title">Your things, in your places.</strong><p id="tip-copy">Choose any project on the left. Personal, work, and everything between share the same front door.</p></div><button type="button" id="next-tip">Next tip</button><button type="button" id="hide-tip" aria-label="Hide tutorial tips">×</button></div>
           <div class="app-layout"><aside class="app-sidebar" aria-label="Example projects and chats"><div class="sidebar-primary"><button type="button" class="dot-nav" data-route="dot"><span class="dot-avatar" aria-hidden="true">✳</span><span>Your Dot<small>Right here with everything else</small></span></button><button type="button" class="new-nav" data-route="new"><span aria-hidden="true">＋</span> New</button></div><nav id="project-navigation" aria-label="Organized projects"></nav><div class="sidebar-caption">Your folders. Your arrangement.</div></aside><div class="app-main"><div class="app-location"><button type="button" id="mobile-projects" aria-expanded="false">Projects</button><div id="app-breadcrumb"></div><button type="button" id="project-settings" aria-label="Project context and settings">Context &amp; access</button></div><div id="app-content" tabindex="-1"></div></div></div>
           <div class="app-statusbar"><span id="location-status">Personal / Car Search</span><span>Illustrative content</span></div>
         </div>
-        <p class="explorer-caption">Twelve different projects. The same navigation. Click the cards, conversations, sources, and project settings.</p>
+        <p class="explorer-caption">Twelve different projects. The same navigation. Explore the notebooks, linked pages, conversations, sources, and project settings.</p>
         <p id="explorer-status" class="sr-only" role="status" aria-live="polite"></p>
       </div>
     </section>

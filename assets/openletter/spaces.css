@@ -1,0 +1,124 @@
+/* Project notebooks: readable pages, embedded work, and connected context. */
+#app-content.showing-space{padding-top:18px}
+.showing-space .project-hero{margin-bottom:10px;align-items:center}
+.showing-space .project-hero h3{font-size:20px;margin:0}
+.showing-space .project-hero p{display:none}
+.showing-space .large-project-icon{width:34px;height:34px;border-radius:8px}
+.showing-space .large-project-icon svg{width:21px;height:21px}
+.showing-space .project-tabs{margin-bottom:16px}
+.space-layout{display:grid;grid-template-columns:minmax(0,1fr) 235px;gap:26px;align-items:start}
+.space-document{background:#fff;border:1px solid var(--app-line);border-radius:8px;min-width:0;overflow:hidden}
+.space-introduction{padding:18px 24px 0;border-top:4px solid var(--theme-ink)}
+.space-document-meta{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#768074;letter-spacing:.04em}
+.space-document-meta>span:first-child{text-transform:uppercase;color:#55684d;font-weight:600}
+.space-introduction h4{font:600 25px/1.25 var(--sans);letter-spacing:-.04em;margin:10px 0 8px}
+.space-introduction>p{font-size:13px;line-height:1.7;color:#606c62;max-width:80ch}
+.space-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 0;padding:12px 0;border-top:1px solid #e6eae2;border-bottom:1px solid #e6eae2}
+.space-facts>div{min-width:0;padding-right:10px;border-right:1px solid #e6eae2}
+.space-facts>div:last-child{border:0;padding:0}
+.space-facts dt{font-size:11px;color:#7c8778;margin-bottom:4px}
+.space-facts dd{font-size:13px;font-weight:500;margin:0;line-height:1.5}
+.wiki-toc{margin:14px 24px 0;padding:8px 12px;background:#f7f8f4;border-radius:5px;display:flex;flex-wrap:wrap;gap:2px 13px}
+.wiki-toc>span{width:100%;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#7b8872;margin-bottom:2px}
+.wiki-toc button{display:flex;gap:7px;align-items:baseline;text-align:left;font-size:12px!important;min-height:30px;padding:3px 0!important;color:#4c6343}
+.wiki-toc button span{font:10px var(--mono);color:#95a18a}
+.wiki-toc button:hover{text-decoration:underline;background:transparent!important}
+.wiki-section{padding:20px 24px 0;scroll-margin-top:20px;outline-offset:-3px}
+.wiki-section:last-child{padding-bottom:28px}
+.wiki-section+.wiki-section{border-top:1px solid #e6eae2;margin-top:28px}
+.wiki-section-heading{display:flex;align-items:center;gap:9px;margin-bottom:13px}
+.wiki-section-number{font:11px var(--mono);color:var(--theme-ink);background:var(--theme-bg);padding:4px 6px;border-radius:4px}
+.wiki-section-heading h5{font:600 18px/1.4 var(--sans);letter-spacing:-.025em;margin:0;flex:1;min-width:0}
+.wiki-open-page{display:flex;flex-direction:row;align-items:center;gap:5px;flex:none;box-shadow:none!important;border:0!important;background:transparent!important;padding:5px 0 5px 8px!important;min-height:34px;font-size:11px!important;color:#526b43;border-radius:3px}
+.wiki-open-page:hover{text-decoration:underline}
+.wiki-prose{font-size:13px;line-height:1.8;color:#63705f}
+.wiki-preview{margin:19px 0 22px;min-width:0}
+.wiki-preview>figcaption{font-size:11px;color:#7f8878;margin-top:8px;padding-left:9px;border-left:2px solid #d9e1d0;line-height:1.6}
+.wiki-preview .dashboard-art{max-height:185px}
+.wiki-preview .car-showcase{padding:0}
+.wiki-preview .car-picture{padding:0;margin-bottom:8px}
+.wiki-preview .car-picture .dashboard-art{max-height:100px}
+.wiki-preview .car-showcase>div>span{display:none}
+.wiki-preview .car-showcase strong{font-size:12px}
+.wiki-preview .party-art,.wiki-preview .moodboard-art{min-height:180px}
+.wiki-preview .party-art strong{font-size:34px;margin:9px 0}
+.wiki-preview .party-flower{font-size:110px}
+.wiki-preview .brand-word{padding:16px 20px}
+.wiki-preview .brand-word>span{font-size:35px}
+.wiki-preview .brand-word strong{font-size:23px;margin-top:10px}
+.wiki-preview .brand-type{padding:20px}
+.wiki-preview .brand-type em{font-size:25px}
+.wiki-preview .swatches{height:24px;margin-top:15px}
+.wiki-preview .budget-summary{padding:10px 0 18px}
+.wiki-preview .budget-summary strong{font-size:23px}
+.wiki-preview .report-art{min-height:185px;padding:18px}
+.wiki-preview .report-chart{height:140px;width:110px}
+.wiki-preview .report-art strong{font-size:25px}
+.wiki-preview .website-art{min-height:185px}
+.wiki-preview .site-hero{padding:15px 18px}
+.wiki-preview .object-art{height:120px}
+.wiki-preview .site-hero strong{font-size:26px}
+.wiki-preview .site-masthead{padding:12px 18px}
+.wiki-preview .episode-art{min-height:160px;padding:4px 0}
+.wiki-preview .episode-cover{min-height:145px;width:120px}
+.wiki-preview .migration-map{padding-top:15px}
+.wiki-preview .migration-map:before{top:42px}
+.wiki-preview .file-visual{padding:14px}
+.wiki-table-wrap{min-width:0;margin:20px 0}
+.wiki-table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-size:12px;line-height:1.65}
+.wiki-table caption{text-align:left;font-size:14px;font-weight:600;color:#394d36;margin-bottom:10px;letter-spacing:-.015em}
+.wiki-table thead{background:#f4f6ef;color:#66745b}
+.wiki-table th,.wiki-table td{padding:10px 11px;border-bottom:1px solid #e5eade;vertical-align:top;overflow-wrap:anywhere}
+.wiki-table thead th{font-size:11px;font-weight:500}
+.wiki-table tbody th{font-weight:500;color:#40513c}
+.wiki-table td{color:#718067}
+.wiki-note{display:flex;gap:11px;border-left:3px solid var(--theme-ink);background:var(--theme-bg);padding:14px 16px;margin:20px 0 14px;border-radius:0 5px 5px 0}
+.wiki-note>span{font-size:19px;color:var(--theme-ink)}
+.wiki-note strong{font-size:12px;font-weight:600;color:#40533b}
+.wiki-note p{font-size:12px;line-height:1.8;color:#596750;margin-top:4px}
+.wiki-note button{font-size:11px!important;padding:6px 0!important;min-height:30px;color:#4b623e;text-decoration:underline;text-underline-offset:3px}
+.wiki-discussion{display:flex;gap:9px;align-items:center;width:100%;text-align:left;color:#637a52!important;font-size:11px!important;padding:9px 0!important;min-height:36px}
+.wiki-discussion svg{width:16px;height:16px}
+.wiki-discussion>span:last-child{margin-left:auto;color:#819274;font-size:10px}
+.space-rail{position:sticky;top:0;min-width:0;font-size:12px}
+.space-rail section{padding:17px 0;border-bottom:1px solid #e0e7da}
+.space-rail section:first-child{padding-top:2px}
+.space-rail .space-facts{display:block;margin:0;padding:0;border:0}
+.space-rail .space-facts>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:0;padding:7px 0}
+.space-rail .space-facts dt{margin:0;font-size:11px}
+.space-rail .space-facts dd{font-size:12px;text-align:right;max-width:65%}
+.space-rail .card-eyebrow{font-size:10px;font-weight:600;color:#7a886f;display:block;margin-bottom:10px;letter-spacing:.08em}
+.wiki-page-link{display:flex;gap:10px;align-items:start;width:100%;text-align:left;padding:11px 4px!important;border-radius:4px;min-width:0}
+.wiki-page-link>svg{width:16px;height:16px;margin-top:2px;color:var(--theme-ink)}
+.wiki-page-link>span:nth-child(2){flex:1;min-width:0}
+.wiki-page-link strong{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#4d6541}
+.wiki-page-link small{display:block;font-size:11px;line-height:1.6;color:#829074;margin-top:3px}
+.wiki-page-link>span:last-child{font-size:13px;color:#9aaa8e}
+.wiki-page-link[aria-current=page]{background:#f0f4e9}
+.wiki-context p{font-size:12px;line-height:1.8;color:#728165}
+.wiki-context>button{font-size:11px!important;text-align:left;padding:10px 0 0!important;color:#526c40;line-height:1.6;min-height:35px}
+.wiki-rail-chat,.wiki-rail-source{display:flex;gap:8px;width:100%;text-align:left;align-items:start;padding:8px 4px!important;font-size:12px!important;line-height:1.6!important;min-height:34px;overflow-wrap:anywhere}
+.wiki-rail-chat>svg,.wiki-rail-source>svg{width:15px;height:15px;color:#829870;margin-top:2px}
+.wiki-detail{border-top:4px solid var(--theme-ink)}
+.wiki-detail>h4{font-size:28px;margin-top:18px}
+.wiki-detail .artifact-intro{font-size:14px;line-height:1.85;margin-bottom:24px}
+.wiki-detail .wiki-preview{margin-top:24px}
+.wiki-detail .wiki-preview .dashboard-art{max-height:220px}
+.wiki-detail .wiki-preview .car-picture .dashboard-art{max-height:110px}
+.wiki-linked-material{border-top:1px solid #e0e7d7;padding-top:20px;margin-top:28px}
+.wiki-linked-material h5{font-size:14px;margin:0 0 10px;font-weight:600}
+.wiki-linked-material .wiki-page-link{border-bottom:1px solid #edf0e7;padding:12px 4px!important}
+.wiki-source-link{display:flex;align-items:center;gap:9px;text-align:left;font-size:12px!important;color:#627b4e!important;padding:15px 4px!important;line-height:1.6!important}
+.wiki-source-link>svg{width:18px;height:18px}
+.wiki-excerpt{padding:17px 20px;background:#faf9f3;border-left:2px solid #d8cfb3;margin:20px 0}
+.wiki-excerpt .visual-notes{font-size:13px}
+.page-discussion-context{display:flex;align-items:start;gap:9px;padding:12px 0;border-block:1px solid #dde6d3;font-size:12px;color:#667f51}
+.page-discussion-context svg{width:16px;height:16px;margin-top:2px}
+.page-discussion-context small{display:block;font-size:11px;line-height:1.6;color:#8a997c;margin-top:3px}
+.artifact-layout .page-conversation{position:sticky;top:0}
+@media(min-width:1300px){.wiki-evidence.has-visual{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.2fr);gap:20px;align-items:start}.wiki-evidence .wiki-table-wrap{margin-top:19px}.wiki-evidence .wiki-preview .car-showcase{grid-template-columns:1fr}.wiki-evidence .car-showcase>div{display:flex;align-items:center;gap:12px}.wiki-evidence .car-picture{width:90px;flex:none;margin:0}.wiki-evidence .car-showcase strong{font-size:11px}.wiki-evidence .report-art{display:block}.wiki-evidence .report-chart{height:100px;width:100%;justify-content:center;margin-top:15px}.wiki-evidence .site-hero{padding:15px 12px}.wiki-evidence .site-hero strong{font-size:22px}.wiki-evidence .site-hero small{font-size:9px}.wiki-evidence .site-masthead>span{font-size:10px}.wiki-evidence .brand-type{padding:17px 13px}.wiki-evidence .brand-type em{font-size:21px}.wiki-evidence .brand-word{padding:17px 13px}.wiki-evidence .brand-word strong{font-size:22px}.wiki-evidence .episode-cover{width:90px;min-height:130px;padding:13px 10px}.wiki-evidence .episode-cover>span{font-size:22px}.wiki-evidence .episode-art{gap:12px}.wiki-evidence .track-labels{font-size:9px}.wiki-evidence .episode-track>strong{font-size:11px}.wiki-evidence .budget-summary strong{font-size:21px}.wiki-evidence .budget-summary small{font-size:10px}.wiki-evidence .budget-legend{font-size:11px}.wiki-evidence .schedule-line{grid-template-columns:35px repeat(5,minmax(0,1fr));gap:3px}.wiki-evidence .schedule-line>span{font-size:9px;padding-inline:2px}.wiki-evidence .schedule-line>strong{font-size:10px}.wiki-evidence .migration-map{gap:5px}.wiki-evidence .phase-disc{width:44px;height:44px;font-size:22px}.wiki-evidence .migration-map:before{top:37px}.wiki-evidence .migration-map small{font-size:10px}.wiki-evidence .migration-map strong{font-size:11px}}
+@media(max-width:1200px){.space-layout{grid-template-columns:minmax(0,1fr) 195px;gap:18px}.space-introduction{padding:20px 21px 0}.space-introduction h4{font-size:24px}.wiki-section{padding:23px 21px 0}.wiki-toc{margin-inline:21px}.space-facts{gap:9px}.space-facts dd{font-size:12px}.wiki-section-heading h5{font-size:17px}.wiki-table th,.wiki-table td{padding:9px 8px}}
+@media(max-width:1050px){.space-layout{grid-template-columns:1fr}.space-rail{position:static;display:grid;grid-template-columns:1fr 1fr;gap:0 25px;padding:10px 16px}.space-rail section:first-child{padding-top:17px}.wiki-preview .car-picture .dashboard-art{max-height:110px}}
+@media(max-width:760px){.space-introduction{padding:18px 16px 0}.space-introduction h4{font-size:23px;margin-top:13px}.space-introduction>p{font-size:13px}.space-document-meta{font-size:10px;gap:6px}.space-facts{gap:9px;margin-top:17px;padding-block:13px}.space-facts dt{font-size:10px}.space-facts dd{font-size:11px}.space-facts>div{padding-right:5px}.wiki-toc{margin:17px 16px 0;padding:10px 12px;display:grid;gap:2px}.wiki-toc>span{font-size:10px}.wiki-toc button{font-size:12px!important;min-height:34px}.wiki-section{padding:22px 16px 0}.wiki-section:last-child{padding-bottom:18px}.wiki-section-heading{flex-wrap:wrap;gap:7px}.wiki-section-heading h5{font-size:17px}.wiki-open-page{font-size:11px!important;padding:4px 0 4px 7px!important;min-height:34px}.wiki-section-number{font-size:10px;padding:3px 4px}.wiki-prose{font-size:12px}.wiki-table{font-size:11px;line-height:1.7}.wiki-table caption{font-size:13px}.wiki-table th,.wiki-table td{padding:8px 6px}.wiki-table thead th{font-size:10px}.wiki-note{padding:12px 10px;gap:7px}.wiki-note p{font-size:12px}.wiki-note strong{font-size:12px}.wiki-discussion{font-size:11px!important;line-height:1.7!important}.wiki-discussion>span:last-child{font-size:0}.wiki-discussion>span:last-child:after{content:'↗';font-size:14px}.wiki-preview>figcaption{font-size:10px}.wiki-preview .car-showcase{gap:6px}.wiki-preview .car-showcase strong{font-size:10px}.wiki-preview .party-art{min-height:170px}.wiki-preview .party-art>div>span{font-size:10px}.wiki-preview .party-date{font-size:10px}.wiki-preview .party-art strong{font-size:32px}.wiki-preview .brand-type{padding:18px 12px}.wiki-preview .brand-type em{font-size:21px}.wiki-preview .brand-word{padding:18px 12px}.wiki-preview .brand-word strong{font-size:22px}.wiki-preview .budget-summary strong{font-size:20px}.wiki-preview .budget-summary small{font-size:10px}.wiki-preview .budget-legend{font-size:10px}.wiki-preview .episode-art{gap:10px}.wiki-preview .episode-cover{width:85px;min-height:125px;padding:14px 10px}.wiki-preview .episode-cover>span{font-size:21px}.wiki-preview .episode-track>strong{font-size:11px}.wiki-preview .track-labels{font-size:9px}.wiki-preview .report-art{padding:14px;gap:10px}.wiki-preview .report-art strong{font-size:22px}.wiki-preview .report-chart{width:85px;gap:8px}.wiki-preview .report-chart>div{width:23px}.wiki-preview .site-hero{padding:17px 12px}.wiki-preview .site-hero strong{font-size:23px}.wiki-preview .site-hero small{font-size:10px}.wiki-preview .site-masthead{padding:12px}.wiki-preview .migration-map{gap:4px}.wiki-preview .migration-map strong{font-size:11px}.wiki-preview .migration-map small{font-size:10px}.wiki-preview .phase-disc{width:40px;height:40px;font-size:20px}.wiki-preview .migration-map:before{top:35px}.wiki-preview .schedule-line{grid-template-columns:34px repeat(5,minmax(0,1fr));gap:2px}.wiki-preview .schedule-line>span{font-size:9px;padding:12px 2px}.wiki-preview .schedule-line>strong{font-size:10px}.wiki-preview .schedule-head>span{padding-block:4px}.space-rail{grid-template-columns:1fr;padding:3px 8px}.wiki-detail{padding:20px 16px}.wiki-detail>h4{font-size:24px}.wiki-detail .artifact-intro{font-size:13px}.wiki-excerpt{padding:13px}.artifact-layout .page-conversation{position:static}.wiki-linked-material .wiki-page-link small{font-size:11px}}
+@media(max-width:360px){.space-introduction{padding-inline:12px}.space-introduction h4{font-size:21px}.wiki-toc{margin-inline:12px}.wiki-section{padding-inline:12px}.wiki-section-heading h5{flex-basis:calc(100% - 30px)}.wiki-open-page{margin-left:25px;padding-left:0!important}.wiki-preview .report-art{flex-direction:column;align-items:stretch}.wiki-preview .report-chart{width:100%;height:100px;justify-content:center}.wiki-preview .activity-summary{flex-wrap:wrap}.wiki-preview .activity-summary>span{text-align:left}.wiki-preview .site-hero{grid-template-columns:1fr}.wiki-preview .object-art{height:100px}.wiki-preview .moodboard-art{grid-template-columns:1fr}.wiki-preview .brand-word{display:flex;gap:15px;align-items:center}.wiki-preview .brand-word strong{margin:0}.wiki-preview .brand-type em br{display:none}.wiki-preview .episode-art{flex-direction:column;align-items:stretch}.wiki-preview .episode-cover{width:100%;min-height:90px;flex-direction:row;align-items:end}.wiki-preview .budget-summary{gap:7px}.wiki-preview .budget-summary strong{font-size:17px}}
+@media print{.space-layout{display:block}.space-rail{display:none}.space-document{border:0}.wiki-section{break-inside:avoid}.wiki-toc,.wiki-open-page,.wiki-discussion,.wiki-note button{display:none!important}.artifact-layout .page-conversation{position:static}}

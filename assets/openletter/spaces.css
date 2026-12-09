@@ -1,4 +1,4 @@
-/* Project notebooks: readable pages, embedded work, and connected context. */
+/* Project overviews: readable pages, embedded work, and connected context. */
 #app-content.showing-space{padding-top:18px}
 .showing-space .project-hero{margin-bottom:10px;align-items:center}
 .showing-space .project-hero h3{font-size:20px;margin:0}
@@ -7,7 +7,17 @@
 .showing-space .large-project-icon svg{width:21px;height:21px}
 .showing-space .project-tabs{margin-bottom:16px}
 .space-layout{display:grid;grid-template-columns:minmax(0,1fr) 235px;gap:26px;align-items:start}
-.space-document{background:#fff;border:1px solid var(--app-line);border-radius:8px;min-width:0;overflow:hidden}
+.space-document{background:#fff;border:1px solid var(--app-line);border-top:4px solid var(--theme-ink);border-radius:8px;min-width:0;overflow:hidden}
+.wiki-index{border-bottom:1px solid var(--app-line)}
+.wiki-index summary{display:flex;align-items:center;gap:8px;min-height:42px;padding:10px 24px;font-size:12px;cursor:pointer;list-style:none}
+.wiki-index summary::-webkit-details-marker{display:none}
+.wiki-index summary:before{content:'+';font:16px var(--mono);color:var(--theme-ink)}
+.wiki-index[open] summary:before{content:'−'}
+.wiki-index summary>span{margin-left:auto;color:#7a8674;font-size:11px}
+.wiki-index .wiki-toc{margin-top:0;margin-bottom:12px}
+.wiki-section:first-of-type{padding-top:16px}
+.wiki-section:first-of-type .wiki-preview{margin-top:5px}
+.wiki-section:first-of-type .wiki-table-wrap{margin-top:5px}
 .space-introduction{padding:18px 24px 0;border-top:4px solid var(--theme-ink)}
 .space-document-meta{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#768074;letter-spacing:.04em}
 .space-document-meta>span:first-child{text-transform:uppercase;color:#55684d;font-weight:600}

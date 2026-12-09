@@ -1,13 +1,13 @@
 'use strict';
 
-// Fictional, read-only notebooks for the explorable proposal. Each page has
+// Fictional, project pages for the explorable proposal. Each page has
 // structured content, context and a discussion, rather than an image attachment.
 (() => {
   const page = (intro, heading, columns, rows, note) => ({ intro, heading, columns, rows, note });
   window.openLetterSpaceContent = {
     car: {
       title: 'Choosing our next family car',
-      intro: 'A shared notebook for the decision: what we need, what we have learned, and what still needs a test drive.',
+      intro: 'The decision in one place: what we need, what we have learned, and what still needs a test drive.',
       facts: [['Budget ceiling', '$32,000'], ['Shortlist', '3 possibilities'], ['Priority', 'Family space']],
       pages: [
         page('We have narrowed the search to three fictional models. The comparison keeps everyday needs beside the tradeoffs, so a promising listing does not become the whole decision.', 'Compare the tradeoffs', ['Option', 'Strength', 'Check in person'], [['Cedar Hatch', 'Lower running costs', 'Rear-seat space'], ['Vista Wagon', 'Room for people + luggage', 'Parking and visibility'], ['Atlas Compact', 'Easy city driving', 'Cargo with seats in use']], 'Keep Vista and Cedar on the shortlist until we have tried both car seats. A bigger vehicle is only useful if the space works for us.'),
@@ -22,22 +22,22 @@
       pages: [
         page('A warm, informal invitation sets the tone. The same colors and language carry through to the menu and table cards.', 'The creative direction', ['Element', 'Direction', 'Used in'], [['Palette', 'Sage, peach, marigold', 'Invitation + tables'], ['Words', 'Come as you are', 'Guest invitation'], ['Details', 'Backyard · casual · outdoors', 'Invitation footer']], 'Keep the invitation short. Put parking, weather, and food details on the practical notes page.'),
         page('The evening has a loose rhythm, with plenty of time between the main moments. These notes give everyone the same picture.', 'An easy rhythm', ['Time', 'What is happening', 'Useful note'], [['5:00', 'Drinks in the garden', 'Water and lemonade out first'], ['6:00', 'Dinner together', 'Family-style serving'], ['7:30', 'Cake + lawn games', 'Clear space near the patio'], ['9:00', 'Goodbyes', 'Pack leftovers for guests']], 'If rain moves us indoors, keep the same sequence and use the kitchen island for serving.'),
-        page('Favor food that can be made ahead and shared. The menu and shopping notes stay together, so changes do not get lost in a chat.', 'Menu notebook', ['Dish', 'Prepare', 'Serving note'], [['Summer flatbreads', 'Toppings the day before', 'Finish just before dinner'], ['Tomato + bean salad', 'Morning of the party', 'Keep dressing separate'], ['Fruit + cake', 'Cake the day before', 'Slice fruit that afternoon']], 'Confirm guest preferences before finalizing ingredients. Keep the final shopping list with the menu.')
+        page('Favor food that can be made ahead and shared. The menu and shopping notes stay together, so changes do not get lost in a chat.', 'Menu & preparation', ['Dish', 'Prepare', 'Serving note'], [['Summer flatbreads', 'Toppings the day before', 'Finish just before dinner'], ['Tomato + bean salad', 'Morning of the party', 'Keep dressing separate'], ['Fruit + cake', 'Cake the day before', 'Slice fruit that afternoon']], 'Confirm guest preferences before finalizing ingredients. Keep the final shopping list with the menu.')
       ]
     },
     trip: {
       title: 'Five days along the coast',
-      intro: 'A travel notebook with the route, a flexible daily plan, and the details we will want when we are away from home.',
+      intro: 'The route, a flexible daily plan, and the details we will want when we are away from home.',
       facts: [['Length', '5 days'], ['Route', '3 main stops'], ['Pace', 'Room to wander']],
       pages: [
         page('Begin in Portland, spend time around Cannon Beach, and continue south to Newport. The map is a guide to the shape of the trip; the daily notes hold the details.', 'Stops along the way', ['Stop', 'Stay', 'Why here'], [['Portland', 'First night', 'Arrive and settle in'], ['Cannon Beach', 'Two nights', 'Beach time and short outings'], ['Newport', 'Final night', 'A different stretch of coast']], 'Leave departure times flexible. Check the actual route and conditions before setting out.'),
-        page('One main idea per day leaves room for discoveries, weather changes, and a long lunch. Keep alternatives beside the original plan.', 'The day-by-day notebook', ['Day', 'Main idea', 'If plans change'], [['1', 'Arrival + a quiet dinner', 'Keep the evening open'], ['2', 'Beach morning', 'Café and a bookshop'], ['3', 'Explore nearby viewpoints', 'Stay close to town'], ['4–5', 'Newport + journey home', 'Shorten the final outing']], 'Save restaurant ideas as options, not obligations. The point is a good trip, not completing a list.'),
+        page('One main idea per day leaves room for discoveries, weather changes, and a long lunch. Keep alternatives beside the original plan.', 'Day by day', ['Day', 'Main idea', 'If plans change'], [['1', 'Arrival + a quiet dinner', 'Keep the evening open'], ['2', 'Beach morning', 'Café and a bookshop'], ['3', 'Explore nearby viewpoints', 'Stay close to town'], ['4–5', 'Newport + journey home', 'Shorten the final outing']], 'Save restaurant ideas as options, not obligations. The point is a good trip, not completing a list.'),
         page('The useful, easily forgotten details: lodging, packing, and what needs checking before we leave. Example entries below are placeholders, not reservations.', 'Before we go', ['Detail', 'Current note', 'Where it belongs'], [['Lodging', 'Compare two flexible options', 'Where to stay conversation'], ['Weather', 'Pack layers + a rain shell', 'Packing list'], ['Documents', 'Keep booking details together', 'Trip sources']], 'No bookings have been made in this example. The space shows where confirmations would live.')
       ]
     },
     fitness: {
       title: 'A rhythm that fits real life',
-      intro: 'Activity, personal observations, and everyday routines in one notebook. All entries are fictional examples of how a personal space could work.',
+      intro: 'Activity, personal observations, and everyday routines in one project. All entries are fictional examples of how a personal project could work.',
       facts: [['This week', '5 active days'], ['Focus', 'Consistency'], ['Notes', 'Private to this project']],
       pages: [
         page('The chart is one part of the story. Notes about time, energy, and what felt manageable give the numbers context.', 'The week, with context', ['Day', 'Activity', 'Personal note'], [['Monday', 'Lunch walk', 'Easy to fit between meetings'], ['Tuesday', 'Strength session', 'Prepared everything beforehand'], ['Thursday', 'Longer walk', 'Good chance to get outside'], ['Weekend', 'A quieter pace', 'Left room for other plans']], 'A missed day is useful context for the next plan. Keep observations beside the chart.'),
@@ -47,7 +47,7 @@
     },
     budget: {
       title: 'Understand the month',
-      intro: 'A readable financial notebook: the worksheet, a visual breakdown, and the assumptions behind the numbers. Every amount here is invented.',
+      intro: 'A readable view of the finances: the worksheet, a visual breakdown, and the assumptions behind the numbers. Every amount here is invented.',
       facts: [['Income', '$5,200'], ['Planned spending', '$4,350'], ['Remaining', '$850']],
       pages: [
         page('Start with the whole picture, then look at the categories. Notes explain why a number changed and which costs are recurring.', 'The planned breakdown', ['Category', 'Amount', 'Assumption'], [['Home', '$2,000', 'Includes a one-time repair'], ['Everyday', '$1,250', 'Groceries + regular spending'], ['Travel', '$600', 'Lower than last month'], ['Other', '$500', 'Memberships + miscellaneous']], 'The $850 remainder is income minus planned spending. It has not yet been assigned a purpose in this example.'),
@@ -60,7 +60,7 @@
       intro: 'Questions grow into connected notes. The idea map, reading shelf, examples, and conversations make a small personal wiki to return to.',
       facts: [['Main ideas', 'Practice · feedback · spacing'], ['Format', 'Connected notes'], ['Next question', 'Can I explain it?']],
       pages: [
-        page('The map groups three useful ideas. Each note connects an explanation with an example and a question to revisit.', 'Connect the ideas', ['Idea', 'In plain language', 'Example question'], [['Practice', 'Try recalling an idea', 'What can I explain without looking?'], ['Feedback', 'Check what I understood', 'Where did my explanation break down?'], ['Spacing', 'Return after some time', 'What stayed with me?']], 'Keep uncertainty visible. A useful notebook can contain questions as well as polished answers.'),
+        page('The map groups three useful ideas. Each note connects an explanation with an example and a question to revisit.', 'Connect the ideas', ['Idea', 'In plain language', 'Example question'], [['Practice', 'Try recalling an idea', 'What can I explain without looking?'], ['Feedback', 'Check what I understood', 'Where did my explanation break down?'], ['Spacing', 'Return after some time', 'What stayed with me?']], 'Keep uncertainty visible. A useful page can contain questions as well as polished answers.'),
         page('A reading shelf should include why something matters and the notes it connects to, not just a list of titles.', 'Reading and connections', ['Entry', 'Working note', 'Connects to'], [['Introduction to memory', 'Define the main terms', 'Practice'], ['Lecture notes', 'Capture the examples', 'Feedback'], ['Questions for next time', 'Keep the unclear parts', 'Spacing']], 'These are sample reading entries, not citations to published research.'),
         page('Use a short explanation to find gaps. Keep the first attempt so a later revision shows what changed.', 'An explanation in progress', ['Prompt', 'Example response', 'Follow-up'], [['What is the idea?', 'Return to a topic over time', 'Why might that help?'], ['An everyday example?', 'Revisit vocabulary on different days', 'What would I compare?'], ['What is unclear?', 'How far apart should sessions be?', 'Read and test an approach']], 'Link the next conversation back to this exercise so the question has a durable place.')
       ]
@@ -96,7 +96,7 @@
       ]
     },
     website: {
-      title: 'Morrow · website notebook',
+      title: 'Morrow · project overview',
       intro: 'The site preview sits alongside its structure, content, and design decisions. A project can hold the thing we are making and the thinking that shapes it.',
       facts: [['Direction', 'Warm + understated'], ['Structure', 'Collection · story · contact'], ['Files', 'Folder attached']],
       pages: [
@@ -116,12 +116,12 @@
       ]
     },
     podcast: {
-      title: 'Small Things · episode notebook',
+      title: 'Small Things · project overview',
       intro: 'An audio project can have a readable home too: the episode shape, transcript excerpts, show notes, cover direction, and related conversations.',
       facts: [['Episode', '01'], ['Theme', 'Noticing the everyday'], ['Format', 'Conversation + reflection']],
       pages: [
-        page('The episode map makes the conversation easier to navigate. The waveform is illustrative; the chapter notes explain the story.', 'Episode chapters', ['Chapter', 'Focus', 'Working note'], [['Opening', 'A small observation', 'Begin with a concrete scene'], ['Conversation', 'Why we miss familiar things', 'Leave room for an example'], ['Takeaway', 'Something to notice tomorrow', 'End with an open invitation']], 'This is a visual audio notebook. No recording or playback is attached to this public concept.'),
-        page('A transcript is a useful place to read closely, flag a passage, and connect a moment to the final show notes.', 'Excerpt notebook', ['Moment', 'Sample line', 'Editorial note'], [['Opening', '“I walked past it every day.”', 'Keep the scene specific'], ['Conversation', '“What changed was my attention.”', 'Connect to the central theme'], ['Closing', '“What might you notice tomorrow?”', 'A gentle closing question']], 'These lines are fictional draft excerpts, written for this example.'),
+        page('The episode map makes the conversation easier to navigate. The waveform is illustrative; the chapter notes explain the story.', 'Episode chapters', ['Chapter', 'Focus', 'Working note'], [['Opening', 'A small observation', 'Begin with a concrete scene'], ['Conversation', 'Why we miss familiar things', 'Leave room for an example'], ['Takeaway', 'Something to notice tomorrow', 'End with an open invitation']], 'The chapter markers link the episode structure to its transcript and show notes.'),
+        page('A transcript is a useful place to read closely, flag a passage, and connect a moment to the final show notes.', 'Transcript excerpts', ['Moment', 'Sample line', 'Editorial note'], [['Opening', '“I walked past it every day.”', 'Keep the scene specific'], ['Conversation', '“What changed was my attention.”', 'Connect to the central theme'], ['Closing', '“What might you notice tomorrow?”', 'A gentle closing question']], 'These lines are fictional draft excerpts, written for this example.'),
         page('The outline keeps the episode’s purpose visible while details evolve. Link each point to a chapter or useful excerpt.', 'Show-note outline', ['Part', 'Include', 'Connects to'], [['Introduction', 'The episode’s central question', 'Opening chapter'], ['Highlights', 'Two or three concrete moments', 'Transcript excerpts'], ['Reflection', 'A question for the listener', 'Closing chapter']], 'The cover, episode, and written notes should feel like parts of the same piece.')
       ]
     }

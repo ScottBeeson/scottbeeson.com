@@ -84,6 +84,7 @@ const output = process.env.QA_OUTPUT;
     }
     results.push(`All 12 dashboards: all 36 pages, inline conversations, conversation-to-page links, all ${sourceCount} source previews and project settings passed.`);
     await navigate('car');
+    await page.locator('.wiki-index summary').click();
     await page.locator('[data-section="2"]').click();
     assert.equal(await page.evaluate(()=>document.activeElement.id),'space-section-2');
     assert.equal(await page.evaluate(()=>{
@@ -127,6 +128,13 @@ const output = process.env.QA_OUTPUT;
     results.push('Folder naming/collapse, project memory selection, optional folder attachment/removal, and state retained between projects passed.');
     await page.locator('[data-route="dot"]').click();
     assert.equal(await page.locator('.dot-recent [data-project]').count(), 4);
+    assert.equal(await page.locator('.dot-answer .wiki-preview').count(), 1);
+    assert.match(await page.locator('.dot-context').textContent(), /Project-only memory/);
+    await page.locator('[data-dot-context="budget"]').click();
+    assert.match(await page.locator('.dot-answer').textContent(), /\$850/);
+    await page.locator('.dot-answer [data-concept-example]').click();
+    assert.equal(await page.locator('#screen-title').textContent(), 'Home Budget');
+    assert.equal(await page.locator('.wiki-detail>h4').textContent(), 'The month at a glance');
     await page.locator('[data-route="new"]').first().click();
     assert.equal(await page.locator('.large-composer').isVisible(), true);
     await page.locator('.new-type [data-route="new-project"]').click();
@@ -182,7 +190,7 @@ const output = process.env.QA_OUTPUT;
         assert.equal(await page.locator('.app-sidebar').isVisible(),false);
       }
     }
-    results.push('1280, 768, 390 and 320px: all project notebooks and all 36 pages have no page/app horizontal overflow; mobile navigation and Escape passed.');
+    results.push('1280, 768, 390 and 320px: all project overviews and all 36 pages have no page/app horizontal overflow; mobile navigation and Escape passed.');
     await page.setViewportSize({width:1600,height:1100});
     await page.reload();
     await navigate('car');

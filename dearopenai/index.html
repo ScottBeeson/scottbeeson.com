@@ -35,7 +35,7 @@
   <a class="skip-link" href="#letter">Skip to the letter</a>
   <header class="masthead wrap" id="top">
     <a class="byline" href="/" aria-label="Scott Beeson, home"><span class="monogram" aria-hidden="true">sb.</span><span>Scott Beeson</span></a>
-    <nav aria-label="Page navigation"><a href="#letter">The letter</a><a href="#disconnects">The problem</a><a href="#concept">The idea</a><button class="share-link" type="button" data-share hidden>Share</button></nav>
+    <nav aria-label="Page navigation"><a href="#letter">The letter</a><a href="#disconnects">The problem</a><a href="#concept">The idea</a><a href="#request">The request</a><button class="share-link" type="button" data-share hidden>Share</button></nav>
   </header>
   <main>
     <section class="hero wrap" aria-labelledby="page-title">
@@ -66,37 +66,37 @@
     </section>
 
     <section class="letter-section wrap" id="letter" aria-labelledby="letter-heading">
-      <div class="section-note"><span class="eyebrow">The experience I want</span><span class="note-rule" aria-hidden="true"></span></div>
+      <div class="section-note"><span class="eyebrow">The letter</span><span class="note-rule" aria-hidden="true"></span></div>
       <div class="letter-copy">
         <h2 id="letter-heading">Dear OpenAI,</h2>
-        <p>I use ChatGPT for work, personal projects, decisions, and creative ideas. I want one place to start, a clear way to organize it all, and a visual home for anything I’m working on.</p>
+        <p>I use ChatGPT for work, personal projects, decisions, and creative ideas. It has become part of how I think and build.</p>
         <p>Today I have to think about which product, mode, or surface to use before I can get on with the task. Conversations live in one place, visual work in another, and specialized tools somewhere else. I keep having to assemble the experience myself.</p>
         <p class="letter-emphasis">Let me choose what I’m doing.<br>The tools should follow.</p>
-        <p>Bring Projects’ conversations and scoped memory together with Spaces’ visual dashboards and inline discussion, plus hubs’ specialized capabilities. Let me organize projects and one-off chats in my own folders. Attach files, a working folder, or a connection when they’re useful. Keep it all in the same interface.</p>
-        <p>I’m not a UX designer, but I’ve been in technology and software development long enough to know when something is broken. The concept below isn’t perfect, but it’s an idea of where this app should go—and soon.</p>
+        <p>When a conversation turns into research, a plan, a design, or software, I want to keep going without rebuilding the context. Projects, Spaces, Dots, Codex, and hubs—the separate places for specialized tools—should feel like parts of the same product.</p>
+        <p>I’m not a UX designer, but I’ve been in technology and software development long enough to know when something is broken. The gaps below show what I mean. The concept that follows isn’t perfect, but it’s an idea of where this app should go—and soon.</p>
       </div>
     </section>
 
     <section class="disconnects-section wrap" id="disconnects" aria-labelledby="disconnects-title">
-      <div class="disconnects-intro"><p class="eyebrow">Where the experience breaks apart</p><h2 id="disconnects-title">Same app.<br><em>Different capabilities.</em></h2></div>
+      <div class="disconnects-intro"><p class="eyebrow">The problem</p><h2 id="disconnects-title">Same app.<br><em>Different capabilities.</em></h2></div>
       <div class="gap-board" id="gap-board">
         <nav class="gap-nav" id="gap-navigation" aria-label="Explore the capability gaps" tabindex="-1">
-          <a href="#gap-widgets" data-gap="widgets" aria-controls="gap-widgets"><span class="gap-nav-label"><span>01</span> Visuals</span><span class="gap-nav-route">Dots <span aria-hidden="true">↛</span> Widgets &amp; visualizations</span></a>
-          <a href="#gap-cloud" data-gap="cloud" aria-controls="gap-cloud"><span class="gap-nav-label"><span>02</span> Memory boundaries</span><span class="gap-nav-route">Project-only memory <span aria-hidden="true">↛</span> Cloud</span></a>
-          <a href="#gap-context" data-gap="context" aria-controls="gap-context"><span class="gap-nav-label"><span>03</span> Project context</span><span class="gap-nav-route">Dots <span aria-hidden="true">↛</span> Projects</span></a>
-          <a href="#gap-pages" data-gap="pages" aria-controls="gap-pages"><span class="gap-nav-label"><span>04</span> A place for the work</span><span class="gap-nav-route">Projects <span aria-hidden="true">↛</span> Spaces</span></a>
+          <a href="#gap-widgets" data-gap="widgets" aria-controls="gap-widgets"><span class="gap-nav-label"><span>01</span> Visuals</span><span class="gap-nav-route">Chat <span aria-hidden="true">↛</span> Dots</span></a>
+          <a href="#gap-cloud" data-gap="cloud" aria-controls="gap-cloud"><span class="gap-nav-label"><span>02</span> Cloud work</span><span class="gap-nav-route">Default-memory projects <span aria-hidden="true">↛</span> Project-only memory</span></a>
+          <a href="#gap-context" data-gap="context" aria-controls="gap-context"><span class="gap-nav-label"><span>03</span> Project context</span><span class="gap-nav-route">Projects <span aria-hidden="true">↛</span> Dots</span></a>
+          <a href="#gap-pages" data-gap="pages" aria-controls="gap-pages"><span class="gap-nav-label"><span>04</span> Visual pages</span><span class="gap-nav-route">Spaces <span aria-hidden="true">↛</span> Projects</span></a>
           <a href="#gap-history" data-gap="history" aria-controls="gap-history"><span class="gap-nav-label"><span>05</span> Conversation history</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Codex</span></a>
-          <a href="#gap-tools" data-gap="tools" aria-controls="gap-tools"><span class="gap-nav-label"><span>06</span> Finding the right tools</span><span class="gap-nav-route">My project <span aria-hidden="true">↛</span> Hubs</span></a>
-          <a href="#gap-audio" data-gap="audio" aria-controls="gap-audio"><span class="gap-nav-label"><span>07</span> Audio transcription</span><span class="gap-nav-route">Work &amp; Codex <span aria-hidden="true">↛</span> Audio transcription</span></a>
-          <a href="#gap-library" data-gap="library" aria-controls="gap-library"><span class="gap-nav-label"><span>08</span> Saved files</span><span class="gap-nav-route">Live voice <span aria-hidden="true">↛</span> Library files</span></a>
-          <a href="#gap-reservations" data-gap="reservations" aria-controls="gap-reservations"><span class="gap-nav-label"><span>09</span> Restaurant reservations</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Reservation search</span></a>
-          <a href="#gap-reviews" data-gap="reviews" aria-controls="gap-reviews"><span class="gap-nav-label"><span>10</span> Pull-request review</span><span class="gap-nav-route">Work <span aria-hidden="true">↛</span> Pull-request pane</span></a>
+          <a href="#gap-audio" data-gap="audio" aria-controls="gap-audio"><span class="gap-nav-label"><span>06</span> Audio transcription</span><span class="gap-nav-route">Chat <span aria-hidden="true">↛</span> Work &amp; Codex</span></a>
+          <a href="#gap-library" data-gap="library" aria-controls="gap-library"><span class="gap-nav-label"><span>07</span> Saved files</span><span class="gap-nav-route">Chat <span aria-hidden="true">↛</span> Live voice</span></a>
+          <a href="#gap-reservations" data-gap="reservations" aria-controls="gap-reservations"><span class="gap-nav-label"><span>08</span> Reservation search</span><span class="gap-nav-route">Chat <span aria-hidden="true">↛</span> Work</span></a>
+          <a href="#gap-reviews" data-gap="reviews" aria-controls="gap-reviews"><span class="gap-nav-label"><span>09</span> Pull-request review</span><span class="gap-nav-route">Codex <span aria-hidden="true">↛</span> Work</span></a>
         </nav>
         <div class="gap-panels">
           <article class="gap-panel" id="gap-widgets" aria-labelledby="gap-widgets-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Dots and widgets and visualizations"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">✳</span><strong>Dots</strong><small>The assistant I return to</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Visuals stop here</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">▦</span><strong>Widgets &amp; visualizations</strong><small>Interactive experiences in chat</small></div></div>
+            <div class="gap-route" aria-label="Visuals: available in Chat; missing from Dots"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Chat</strong><small>Interactive widgets &amp; visualizations</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Dots</strong><small>Missing in my Dot conversations</small></div></div>
             <div class="gap-story"><span class="gap-number">01 / Visuals</span><h3 id="gap-widgets-title">My Dot should be able<br>to show me.</h3><p>In my Dot conversations, I can’t get the widgets and interactive results I use elsewhere in ChatGPT. I have to leave the conversation to get the experience I want.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>The same rich results, right in the conversation with my Dot.</p></div></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>The same rich results, right in the conversation with my Dot.</p></div></div>
+            <div class="gap-concept"><p>A visual reply, using the project context I choose.</p><a href="#concept" data-concept-example="dot" data-example-view="dot" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
               <div class="gap-source-content">
@@ -112,9 +112,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-cloud" aria-labelledby="gap-cloud-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between project-only memory and cloud work"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⌑</span><strong>Project-only memory</strong><small>A clear context boundary</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Choice becomes a limit</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☁</span><strong>Cloud work</strong><small>Work beyond this computer</small></div></div>
-            <div class="gap-story"><span class="gap-number">02 / Memory boundaries</span><h3 id="gap-cloud-title">Keep the boundary.<br>Let the work continue.</h3><p>With project-only memory, I can’t use the cloud workflow I need. Choosing where context belongs shouldn’t decide where I can work.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Cloud capabilities that respect the project’s memory scope and permissions.</p></div></div>
+            <div class="gap-route" aria-label="Cloud work: available in Default-memory projects; missing from Project-only memory"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Default-memory projects</strong><small>The cloud workflow I use</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Project-only memory</strong><small>That workflow is unavailable to me</small></div></div>
+            <div class="gap-story"><span class="gap-number">02 / Cloud work</span><h3 id="gap-cloud-title">Keep the boundary.<br>Let the work continue.</h3><p>With project-only memory, I can’t use the cloud workflow I need. Choosing where context belongs shouldn’t decide where I can work.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Cloud capabilities that respect the project’s memory scope and permissions.</p></div></div>
+            <div class="gap-concept"><p>Cloud access and project-only memory, together.</p><a href="#concept" data-concept-example="schedule" data-example-view="settings" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
               <div class="gap-source-content">
@@ -130,9 +131,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-context" aria-labelledby="gap-context-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Dots and project context"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">✳</span><strong>Dots</strong><small>Help with the ongoing work</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Context needs a handoff</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☷</span><strong>Projects</strong><small>Instructions, chats + sources</small></div></div>
+            <div class="gap-route" aria-label="Project context: available in Projects; missing from Dots"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Projects</strong><small>Scoped instructions, chats &amp; sources</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Dots</strong><small>No shared project workspace</small></div></div>
             <div class="gap-story"><span class="gap-number">03 / Project context</span><h3 id="gap-context-title">The assistant and the work<br>belong together.</h3><p>My Dot doesn’t join the project as the same workspace, with its instructions, sources, and memory boundary. I’m left managing the handoff.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Let my Dot work inside the project context I choose, with its boundaries intact.</p></div></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Let my Dot work inside the project context I choose, with its boundaries intact.</p></div></div>
+            <div class="gap-concept"><p>Choose a project context for the same assistant.</p><a href="#concept" data-concept-example="dot" data-example-view="dot" data-example-item="1">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">6 links</span></summary>
               <div class="gap-source-content">
@@ -150,9 +152,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-pages" aria-labelledby="gap-pages-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Projects and Spaces"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">☷</span><strong>Projects</strong><small>Conversations + context</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Two places to maintain</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">▤</span><strong>Spaces</strong><small>Pages + living documents</small></div></div>
-            <div class="gap-story"><span class="gap-number">04 / A place for the work</span><h3 id="gap-pages-title">Why does one project<br>need two homes?</h3><p>I organize the conversations in a Project, then build the visual body of work in a Space. They still feel like separate places I have to keep connected.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Pages, visuals, conversations, and sources as parts of the same project.</p></div></div>
+            <div class="gap-route" aria-label="Visual pages: available in Spaces; missing from Projects"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Spaces</strong><small>Pages with visual work &amp; discussion</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Projects</strong><small>No integrated Space pages</small></div></div>
+            <div class="gap-story"><span class="gap-number">04 / Visual pages</span><h3 id="gap-pages-title">Why does one project<br>need two homes?</h3><p>I organize the conversations in a Project, then build the visual body of work in a Space. They still feel like separate places I have to keep connected.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Pages, visuals, conversations, and sources as parts of the same project.</p></div></div>
+            <div class="gap-concept"><p>A visual page and its conversation inside one project.</p><a href="#concept" data-concept-example="party" data-example-view="artifact" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">5 links</span></summary>
               <div class="gap-source-content">
@@ -169,9 +172,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-history" aria-labelledby="gap-history-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Work and Codex conversation history"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>Plans, research + deliverables</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>History splits here</small></div><div class="gap-endpoint"><span class="gap-node-icon code-symbol" aria-hidden="true">&lt;/&gt;</span><strong>Codex</strong><small>Build, test + refine</small></div></div>
+            <div class="gap-route" aria-label="Conversation history: available in Work; missing from Codex"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Work</strong><small>The conversation I started here</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Codex</strong><small>That history doesn’t carry over</small></div></div>
             <div class="gap-story"><span class="gap-number">05 / Conversation history</span><h3 id="gap-history-title">Changing tools shouldn’t<br>split the story.</h3><p>Work and Codex keep separate conversation histories. My project might move from research to a working app, but I still have to bridge the context between those experiences.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>One project’s story, with the tools needed for each part of the work.</p></div></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>One project’s story, with the tools needed for each part of the work.</p></div></div>
+            <div class="gap-concept"><p>Design and development in the same conversation list.</p><a href="#concept" data-concept-example="website" data-example-view="conversations" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">6 links</span></summary>
               <div class="gap-source-content">
@@ -188,27 +192,11 @@
             </details>
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
-          <article class="gap-panel" id="gap-tools" aria-labelledby="gap-tools-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between a project and specialized hubs"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⌂</span><strong>My project</strong><small>The thing I’m trying to do</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Another starting point</small></div><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">⊕</span><strong>Hubs</strong><small>Specialized capabilities</small></div></div>
-            <div class="gap-story"><span class="gap-number">06 / Finding the right tools</span><h3 id="gap-tools-title">Bring the capability<br>to the work.</h3><p>I still have to work out which hub or surface has the capability I need. The product map becomes another thing to learn before I can get on with the task.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Useful capabilities available from the project, with its context already there.</p></div></div>
-            <details class="gap-sources">
-              <summary><span>Reports &amp; documentation</span><span class="gap-source-count">3 links</span></summary>
-              <div class="gap-source-content">
-                <p class="gap-source-meta">Reviewed December 9, 2026 · Links open in a new tab.</p>
-                <ul>
-                <li><span class="gap-source-kind">GitHub · related product feedback</span><a href="https://github.com/openai/codex/issues/57695" target="_blank" rel="noopener noreferrer">Finding capabilities across Chat and Codex <span aria-hidden="true">↗</span></a></li>
-                <li><span class="gap-source-kind">Reddit · related discussion</span><a href="https://www.reddit.com/r/ChatGPT/comments/1yf5ucg/how_are_you_all_keeping_organized_dots_projects/" target="_blank" rel="noopener noreferrer">Which starting point belongs to which kind of work? <span aria-hidden="true">↗</span></a></li>
-                <li><span class="gap-source-kind">OpenAI documentation</span><a href="https://learn.chatgpt.com/docs/use-chatgpt" target="_blank" rel="noopener noreferrer">The different entry points and desktop capabilities <span aria-hidden="true">↗</span></a></li>
-                </ul>
-              </div>
-            </details>
-            <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
-          </article>
           <article class="gap-panel" id="gap-audio" aria-labelledby="gap-audio-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Work &amp; Codex and Audio transcription"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work &amp; Codex</strong><small>Research, plan + build</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>A different mode</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">♫</span><strong>Audio transcription</strong><small>Built into supported Chat models</small></div></div>
-            <div class="gap-story"><span class="gap-number">07 / Audio transcription</span><h3 id="gap-audio-title">The recording shouldn’t<br>need a different mode.</h3><p>Chat can transcribe uploaded recordings with GPT‑6 Instant on eligible accounts. Built-in uploaded-audio transcription isn’t available in Work or Codex—even when I can attach the file.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Transcribe the recording where I’m already doing the work.</p></div></div>
+            <div class="gap-route" aria-label="Audio transcription: available in Chat; missing from Work &amp; Codex"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Chat</strong><small>GPT‑6 Instant · eligible accounts</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Work &amp; Codex</strong><small>No built-in upload transcription</small></div></div>
+            <div class="gap-story"><span class="gap-number">06 / Audio transcription</span><h3 id="gap-audio-title">The recording shouldn’t<br>need a different mode.</h3><p>Chat can transcribe uploaded recordings with GPT‑6 Instant on eligible accounts. Built-in uploaded-audio transcription isn’t available in Work or Codex—even when I can attach the file.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Transcribe the recording where I’m already doing the work.</p></div></div>
+            <div class="gap-concept"><p>The recording, transcript, and discussion stay together.</p><a href="#concept" data-concept-example="podcast" data-example-view="artifact" data-example-item="1">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
               <div class="gap-source-content">
@@ -224,9 +212,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-library" aria-labelledby="gap-library-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Live voice and Library files"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Live voice</strong><small>The conversation, spoken</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Files out of reach</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">▤</span><strong>Library files</strong><small>Files already saved in ChatGPT</small></div></div>
-            <div class="gap-story"><span class="gap-number">08 / Saved files</span><h3 id="gap-library-title">Talking shouldn’t put<br>my files out of reach.</h3><p>I can add saved Library files to a regular chat, but Live voice can’t find or add them. Attaching a supported file manually is a workaround, not the same access.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Use the same saved files whether I type or speak.</p></div></div>
+            <div class="gap-route" aria-label="Saved files: available in Chat; missing from Live voice"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Chat</strong><small>Find and add saved Library files</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Live voice</strong><small>Cannot find or add Library files</small></div></div>
+            <div class="gap-story"><span class="gap-number">07 / Saved files</span><h3 id="gap-library-title">Talking shouldn’t put<br>my files out of reach.</h3><p>I can add saved Library files to a regular chat, but Live voice can’t find or add them. Attaching a supported file manually is a workaround, not the same access.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Use the same saved files whether I type or speak.</p></div></div>
+            <div class="gap-concept"><p>A spoken conversation with the same saved trip notes.</p><a href="#concept" data-concept-example="trip" data-example-view="voice" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">3 links</span></summary>
               <div class="gap-source-content">
@@ -241,9 +230,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-reservations" aria-labelledby="gap-reservations-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Work and Reservation search"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>Where the planning happens</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>Results change</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">◷</span><strong>Reservation search</strong><small>Built into supported Chat models</small></div></div>
-            <div class="gap-story"><span class="gap-number">09 / Restaurant reservations</span><h3 id="gap-reservations-title">Planning dinner shouldn’t<br>mean changing modes.</h3><p>Chat has built-in restaurant reservation search on supported consumer plans and models. Work doesn’t include those results; it needs another route, such as a browser.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Bring the same reservation results into the conversation where I’m making the plans.</p></div></div>
+            <div class="gap-route" aria-label="Reservation search: available in Chat; missing from Work"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Chat</strong><small>Supported consumer plans &amp; models</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Work</strong><small>No built-in reservation results</small></div></div>
+            <div class="gap-story"><span class="gap-number">08 / Reservation search</span><h3 id="gap-reservations-title">Planning dinner shouldn’t<br>mean changing modes.</h3><p>Chat has built-in restaurant reservation search on supported consumer plans and models. Work doesn’t include those results; it needs another route, such as a browser.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Bring the same reservation results into the conversation where I’m making the plans.</p></div></div>
+            <div class="gap-concept"><p>Reservation results beside the itinerary.</p><a href="#concept" data-concept-example="trip" data-example-view="reservations" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">4 links</span></summary>
               <div class="gap-source-content">
@@ -259,9 +249,10 @@
             <a class="gap-back" href="#gap-navigation">Choose another gap ↑</a>
           </article>
           <article class="gap-panel" id="gap-reviews" aria-labelledby="gap-reviews-title" tabindex="-1">
-            <div class="gap-route" aria-label="The disconnect between Work and Pull-request pane"><div class="gap-endpoint"><span class="gap-node-icon" aria-hidden="true">◇</span><strong>Work</strong><small>The work I’m already doing</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span><small>The pane disappears</small></div><div class="gap-endpoint"><span class="gap-node-icon widget-symbol" aria-hidden="true">⑂</span><strong>Pull-request pane</strong><small>Available in Codex when enabled</small></div></div>
-            <div class="gap-story"><span class="gap-number">10 / Pull-request review</span><h3 id="gap-reviews-title">The review tools shouldn’t<br>depend on the mode.</h3><p>Codex has a pull-request pane when enabled. Work doesn’t. Work can help review code, but the built-in place to inspect the pull request disappears when I change modes.</p></div>
-            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>What should connect</strong><p>Keep the relevant review interface available alongside the work.</p></div></div>
+            <div class="gap-route" aria-label="Pull-request review: available in Codex; missing from Work"><div class="gap-endpoint"><span class="gap-availability">Where it works</span><span class="gap-node-icon" aria-hidden="true">✓</span><strong>Codex</strong><small>Pull-request pane, when enabled</small></div><div class="gap-bridge" aria-hidden="true"><span>∕∕</span></div><div class="gap-endpoint"><span class="gap-availability">Where it’s missing</span><span class="gap-node-icon" aria-hidden="true">−</span><strong>Work</strong><small>No built-in pull-request pane</small></div></div>
+            <div class="gap-story"><span class="gap-number">09 / Pull-request review</span><h3 id="gap-reviews-title">The review tools shouldn’t<br>depend on the mode.</h3><p>Codex has a pull-request pane when enabled. Work doesn’t. Work can help review code, but the built-in place to inspect the pull request disappears when I change modes.</p></div>
+            <div class="gap-wanted"><span aria-hidden="true">↗</span><div><strong>The experience I want</strong><p>Keep the relevant review interface available alongside the work.</p></div></div>
+            <div class="gap-concept"><p>Inspect a change beside the site it belongs to.</p><a href="#concept" data-concept-example="website" data-example-view="review" data-example-item="0">Explore the concept <span aria-hidden="true">↓</span></a></div>
             <details class="gap-sources">
               <summary><span>Reports &amp; documentation</span><span class="gap-source-count">2 links</span></summary>
               <div class="gap-source-content">
@@ -276,44 +267,44 @@
           </article>
         </div>
       </div>
-      <div class="disconnects-bottom"><a href="#concept">Explore what that could look like <span aria-hidden="true">↓</span></a></div>
     </section>
 
     <section class="concept-section" id="concept" aria-labelledby="concept-title">
-      <div class="wrap concept-intro"><p class="eyebrow">A more connected ChatGPT</p><h2 id="concept-title">A unified design.<br><em>Not fragmented contexts and tools.</em></h2></div>
+      <div class="wrap concept-intro"><p class="eyebrow">The idea</p><h2 id="concept-title">A unified design.<br><em>Not fragmented contexts and tools.</em></h2></div>
       <div class="explorer-wrap">
-        <div class="concept-meta"><span class="concept-label">Explorable concept</span><span>Fictional examples · Navigation only · No live connections</span></div>
+        <p class="concept-meta">Explore twelve projects with sample data. Nothing is sent or saved, and no live tools are connected.</p>
         <noscript><div class="no-script"><strong>Ongoing work, knowledge, conversations, and tools—together.</strong><p>The concept brings personal and work folders, project dashboards, related conversations, sources, and optional file access into one app. Enable JavaScript to explore the twelve example projects.</p></div></noscript>
         <div id="explorer" class="explorer" hidden>
           <div class="app-toolbar"><div class="app-wordmark"><span aria-hidden="true">✳</span> ChatGPT <span class="proposed-label">Concept</span></div><div class="app-toolbar-actions"><button type="button" id="tips-toggle" aria-pressed="true">Tips on</button><button type="button" id="expand-explorer">Expand</button></div></div>
-          <div class="tour-bubble" id="tour-bubble"><span class="tip-spark" aria-hidden="true">✦</span><div><strong id="tip-title">Your things, in your places.</strong><p id="tip-copy">Choose any project on the left. Personal, work, and everything between share the same front door.</p></div><button type="button" id="next-tip">Next tip</button><button type="button" id="hide-tip" aria-label="Hide tutorial tips">×</button></div>
+          <div class="tour-bubble" id="tour-bubble"><span class="tip-spark" aria-hidden="true">✦</span><div><strong id="tip-title">Your things, in your places.</strong><p id="tip-copy">Choose a project to explore its overview, pages, conversations, and sources.</p></div><button type="button" id="next-tip">Next tip</button><button type="button" id="hide-tip" aria-label="Hide tutorial tips">×</button></div>
           <div class="app-layout"><aside class="app-sidebar" aria-label="Example projects and chats"><div class="sidebar-primary"><button type="button" class="dot-nav" data-route="dot"><span class="dot-avatar" aria-hidden="true">✳</span><span>Your Dot<small>Right here with everything else</small></span></button><button type="button" class="new-nav" data-route="new"><span aria-hidden="true">＋</span> New</button></div><nav id="project-navigation" aria-label="Organized projects"></nav><div class="sidebar-caption">Your folders. Your arrangement.</div></aside><div class="app-main"><div class="app-location"><button type="button" id="mobile-projects" aria-expanded="false">Projects</button><div id="app-breadcrumb"></div><button type="button" id="project-settings" aria-label="Project context and settings">Context &amp; access</button></div><div id="app-content" tabindex="-1"></div></div></div>
-          <div class="app-statusbar"><span id="location-status">Personal / Car Search</span><span>Illustrative content</span></div>
+          <div class="app-statusbar"><span id="location-status">Personal / Car Search</span></div>
         </div>
-        <p class="explorer-caption">Twelve different projects. The same navigation. Explore the notebooks, linked pages, conversations, sources, and project settings.</p>
+        <p class="explorer-caption">Twelve different projects. The same navigation. Folders hold projects and chats. Each project brings its overview, pages, conversations, and sources together.</p>
         <p id="explorer-status" class="sr-only" role="status" aria-live="polite"></p>
       </div>
     </section>
 
-    <section class="requests-section wrap" aria-labelledby="requests-title">
-      <div class="requests-intro"><p class="eyebrow">What would make the difference</p><h2 id="requests-title">Everything has a place.<br><em>I know where to look.</em></h2></div>
-      <div class="request-list">
-        <article><span class="request-icon" aria-hidden="true">⌂</span><div><h3>One place to start.</h3><p>New opens a chat immediately. Choose a project when the work needs a home. Capabilities follow the context and connections I add.</p></div></article>
-        <article><span class="request-icon" aria-hidden="true">▦</span><div><h3>Make the work visual.</h3><p>Give each project a useful dashboard: comparisons, plans, documents, charts, designs, or a working app, with conversations right beside them.</p></div></article>
-        <article><span class="request-icon" aria-hidden="true">☷</span><div><h3>Let me organize it my way.</h3><p>My folders can hold projects and individual chats. Keep project instructions, memory scope, and permissions clear wherever I go.</p></div></article>
+    <section class="request-section wrap" id="request" aria-labelledby="request-title">
+      <div class="requests-section">
+        <div class="requests-intro"><p class="eyebrow">The request</p><h2 id="request-title">Open the App.<br><em>Close the gaps.</em></h2></div>
+        <div class="request-list">
+          <article><span class="request-icon" aria-hidden="true">⌂</span><div><h3>One place to start.</h3><p>Let me start immediately and keep going as the work changes. Make capabilities available wherever the context and permissions allow.</p></div></article>
+          <article><span class="request-icon" aria-hidden="true">▦</span><div><h3>Make the work visual.</h3><p>Bring useful pages, charts, comparisons, and working previews into the project, with the conversations that explain them.</p></div></article>
+          <article><span class="request-icon" aria-hidden="true">☷</span><div><h3>Let me organize it my way.</h3><p>Let my folders hold projects and individual chats. Carry the project’s instructions, memory scope, sources, and permissions through every tool.</p></div></article>
+        </div>
       </div>
-    </section>
-
-    <section class="closing-section wrap" aria-labelledby="closing-title">
-      <div class="closing-mark" aria-hidden="true">sb.</div>
-      <div class="closing-copy"><p class="eyebrow">The opportunity</p><h2 id="closing-title">Open the App.<br> <em>Close the gaps.</em></h2><p>Please bring these pieces together around the way people actually work. A consistent entry point, flexible organization, and visual project homes would make the whole experience easier to understand and use. I’d welcome the chance to help test it.</p><p class="signature">Scott Beeson</p><p class="signature-caption">A user who wants to keep building.</p><div class="closing-actions"><button class="share-button" type="button" data-share hidden>Share this letter</button><a href="#concept">Explore the concept</a></div></div>
+      <div class="closing-section">
+        <div class="closing-mark" aria-hidden="true">sb.</div>
+        <div class="closing-copy"><p>Please make bringing these pieces together a priority—soon. I want to spend more time doing the work and less time figuring out where it belongs. I’d welcome the chance to help test this direction.</p><p class="signature">Scott Beeson</p><p class="signature-caption">A user who wants to keep building.</p><div class="closing-actions"><button class="share-button" type="button" data-share hidden>Share this letter</button><a href="#concept">Explore the concept</a></div></div>
+      </div>
     </section>
   </main>
   <footer class="footer wrap"><a href="/">scottbeeson.com</a><p>Independent proposal. Not affiliated with OpenAI.</p><a href="#top">Back to top</a></footer>
   <dialog id="explorer-expanded" aria-label="Expanded workspace concept"></dialog>
   <dialog id="share-dialog" aria-labelledby="share-title">
     <div class="dialog-top"><span class="eyebrow">Keep the conversation going</span><button type="button" id="close-share" aria-label="Close share dialog">×</button></div>
-    <h2 id="share-title">Share the idea.</h2><p>Bring the pieces together.</p>
+    <h2 id="share-title">Share this letter</h2><p>Bring the pieces together.</p>
     <nav class="share-destinations" aria-label="Share this letter">
       <a class="share-destination share-reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.scottbeeson.com%2Fdearopenai%2F&amp;title=Bring%20the%20pieces%20together.%20%E2%80%94%20An%20open%20letter%20to%20OpenAI" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit (opens in a new tab)"><span class="share-brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14.5" r="7.5"/><path d="m13 7 1-4 4 1M4.8 10.2C1.5 8.5.5 13.3 4.6 14M19.2 10.2c3.3-1.7 4.3 3.1.2 3.8M8.5 17c2.2 1.5 4.8 1.5 7 0"/><circle cx="19.5" cy="4.5" r="1.8"/><circle cx="9" cy="13.5" r=".8" fill="currentColor"/><circle cx="15" cy="13.5" r=".8" fill="currentColor"/></svg></span><span>Reddit</span></a>
       <a class="share-destination share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.scottbeeson.com%2Fdearopenai%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook (opens in a new tab)"><span class="share-brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M14.5 22v-9h3l.5-3.5h-3.5V7.2c0-1 .3-1.7 1.8-1.7H18V2.4A22 22 0 0 0 15.5 2C13 2 11 3.6 11 6.6v2.9H8V13h3v9z"/></svg></span><span>Facebook</span></a>

@@ -22,7 +22,7 @@ em{font-weight:400;color:var(--green)}
 .masthead{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
 .byline{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:.875rem;font-weight:600}
 .monogram{font:italic 2.2rem/1 var(--serif);letter-spacing:-.07em}
-.masthead nav{display:flex;align-items:center;gap:34px}
+.masthead nav{display:flex;align-items:center;gap:28px}
 .masthead nav a,.share-link{font-size:.875rem;text-decoration:none;padding:10px 0;min-height:44px}
 .masthead nav a:hover{text-decoration:underline}
 .share-link{background:transparent;border:0;border-bottom:1px solid var(--ink)}
@@ -120,7 +120,7 @@ dialog input{width:100%;padding:12px;border:1px solid #afbca4;background:#fff;co
 .masthead{padding-block:15px;flex-wrap:wrap;gap:8px}
 .byline{gap:10px}
 .byline>span:last-child{font-size:.8rem}
-.masthead nav{width:100%;justify-content:space-between;gap:20px}
+.masthead nav{width:100%;justify-content:space-between;gap:10px}
 .masthead nav a,.share-link{font-size:.8rem}
 .hero{grid-template-columns:1fr;gap:24px;padding-block:48px 38px}
 .edition{display:inline;margin-top:0}
@@ -159,7 +159,7 @@ dialog input{width:100%;padding:12px;border:1px solid #afbca4;background:#fff;co
 .hero h1{font-size:13.8vw;white-space:normal}
 .hero .eyebrow{font-size:.75rem}
 .edition{display:block}
-.masthead nav{gap:14px}
+.masthead nav{gap:7px}.masthead nav a,.share-link{font-size:.72rem}
 .private-label{display:none}
 .requests-intro h2{font-size:2.2rem}
 .closing-copy h2{font-size:2.1rem}

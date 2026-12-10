@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b2c5d">
+  <meta name="description" content="Download transparent CIS division logos in the five visual identity color treatments.">
+  <title>CIS logos</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { font-family: Calibri, "Segoe UI", Arial, sans-serif; color: #1b2c5d; background: #f6f7f9; }
+    body { margin: 0; }
+    main { width: min(1120px, 100%); margin: auto; padding: clamp(22px,4vw,54px) clamp(14px,3vw,40px) 56px; }
+    header, .controls, .group, .background { display: flex; align-items: center; }
+    header { justify-content: space-between; gap: 20px; }
+    h1 { margin: 0; font: normal clamp(2rem,5vw,3.4rem)/1.1 Georgia,serif; letter-spacing: -.045em; }
+    a { color: inherit; }
+    .bundle { display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px; border-radius: 5px; color: white; background: #1b2c5d; font-size: .95rem; font-weight: 600; text-decoration: none; }
+    .bundle:hover { background: #28417c; }
+    .down { width: 15px; height: 15px; display: inline-block; position: relative; flex: none; border-bottom: 2px solid currentColor; }
+    .down::before { content: ""; position: absolute; top: 0; left: 6px; height: 9px; border-left: 2px solid currentColor; }
+    .down::after { content: ""; position: absolute; top: 4px; left: 3px; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .controls { flex-wrap: wrap; gap: 14px 30px; margin: 24px 0 30px; padding: 15px 0; border-block: 1px solid #d6dce5; }
+    .group { flex-wrap: wrap; gap: 8px; }
+    .control-label { font-size: .92rem; color: #46536a; }
+    .select-wrap { position: relative; display: inline-flex; }
+    .select-wrap::after { content: ""; pointer-events: none; position: absolute; right: 13px; top: 45%; border: solid #28417c; border-width: 0 1.5px 1.5px 0; padding: 2.5px; transform: translateY(-50%) rotate(45deg); }
+    select { appearance: none; padding: 7px 34px 7px 10px; border: 1px solid #b5bfcd; border-radius: 4px; background: white; color: #1b2c5d; font: inherit; }
+    fieldset { border: 0; padding: 0; margin: 0; }
+    .background { gap: 3px; padding: 3px; background: #e4e8ee; border-radius: 5px; }
+    .background label { cursor: pointer; position: relative; }
+    .background input, .sr { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); position: absolute; white-space: nowrap; }
+    .background span { display: block; padding: 3px 11px; border-radius: 3px; font-weight: 600; font-size: .95rem; }
+    .background input:checked + span { background: white; box-shadow: 0 1px 3px #1b2c5d25; }
+    :focus-visible, .background input:focus-visible + span { outline: 3px solid #0083b5; outline-offset: 3px; }
+    section { margin-top: 24px; }
+    h2 { font-size: 1.05rem; line-height: 1.25; margin: 0 0 9px; font-weight: 650; }
+    .logos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); background: var(--paper); color: var(--icon); border-radius: 6px; box-shadow: inset 0 0 0 1px #15253c22; }
+    .logo { position: relative; display: grid; place-items: center; min-width: 0; min-height: 168px; padding: 16px 10px; }
+    .logo img { display: block; max-width: 100%; height: auto; }
+    .logo::after { content: ""; position: absolute; inset: 4px; border: 1px solid currentColor; opacity: 0; border-radius: 4px; pointer-events: none; }
+    .logo .down { position: absolute; right: 12px; top: 12px; opacity: 0; }
+    .logo:hover::after, .logo:focus-visible::after { opacity: .28; }
+    .logo:hover .down, .logo:focus-visible .down { opacity: .85; }
+    body:has(#light:checked) .logos { background: #fff; color: #1b2c5d; }
+    body:has(#dark:checked) .logos { background: #202124; color: #fff; }
+    main.filtered .logos { grid-template-columns: 1fr; }
+    [hidden] { display: none !important; }
+    @media(max-width: 700px) {
+      .logos { grid-template-columns: 1fr; }
+      .logo { min-height: 148px; }
+      .controls { margin: 19px 0 22px; }
+      .bundle { font-size: .89rem; padding: 8px 10px; }
+    }
+    @media(forced-colors:active) {
+      .logo img, .logos { forced-color-adjust: none; }
+      .background input:checked + span { outline: 1px solid Highlight; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header><h1>CIS logos</h1><a class="bundle" href="cis-logos.zip" download><i class="down" aria-hidden="true"></i>Download all PNGs</a></header>
+  <div class="controls">
+    <div class="group" id="division-control" hidden>
+      <label class="control-label" for="division">Division</label>
+      <div class="select-wrap"><select id="division">
+        <option value="all">All divisions</option>
+        <option value="data-services">Data Services</option>
+        <option value="building-intelligence">Building Intelligence</option>
+        <option value="technology-solutions">Technology Solutions</option>
+      </select></div>
+    </div>
+    <div class="group"><span class="control-label" aria-hidden="true">Background</span>
+      <fieldset class="background"><legend class="sr">Preview background</legend>
+        <label><input type="radio" name="bg" id="guide" checked><span>Guide</span></label>
+        <label><input type="radio" name="bg" id="light"><span>Light</span></label>
+        <label><input type="radio" name="bg" id="dark"><span>Dark</span></label>
+      </fieldset>
+    </div>
+  </div>
+  <section aria-labelledby="full-color-title"><h2 id="full-color-title">Full color</h2><div class="logos" style="--paper:#ffffff;--icon:#1b2c5d"><a class="logo" data-division="data-services" href="png/cis-data-services-full-color.png" download aria-label="Download Data Services – Full color PNG" title="Download Data Services – Full color PNG"><img src="png/cis-data-services-full-color.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-full-color.png" download aria-label="Download Building Intelligence – Full color PNG" title="Download Building Intelligence – Full color PNG"><img src="png/cis-building-intelligence-full-color.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-full-color.png" download aria-label="Download Technology Solutions – Full color PNG" title="Download Technology Solutions – Full color PNG"><img src="png/cis-technology-solutions-full-color.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
+<section aria-labelledby="cyan-title"><h2 id="cyan-title">Solid cyan</h2><div class="logos" style="--paper:#1b2c5d;--icon:#ffffff"><a class="logo" data-division="data-services" href="png/cis-data-services-cyan.png" download aria-label="Download Data Services – Solid cyan PNG" title="Download Data Services – Solid cyan PNG"><img src="png/cis-data-services-cyan.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-cyan.png" download aria-label="Download Building Intelligence – Solid cyan PNG" title="Download Building Intelligence – Solid cyan PNG"><img src="png/cis-building-intelligence-cyan.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-cyan.png" download aria-label="Download Technology Solutions – Solid cyan PNG" title="Download Technology Solutions – Solid cyan PNG"><img src="png/cis-technology-solutions-cyan.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
+<section aria-labelledby="cyan-arcs-title"><h2 id="cyan-arcs-title">Cyan arcs with light lettering</h2><div class="logos" style="--paper:#28417c;--icon:#ffffff"><a class="logo" data-division="data-services" href="png/cis-data-services-cyan-arcs.png" download aria-label="Download Data Services – Cyan arcs with light lettering PNG" title="Download Data Services – Cyan arcs with light lettering PNG"><img src="png/cis-data-services-cyan-arcs.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-cyan-arcs.png" download aria-label="Download Building Intelligence – Cyan arcs with light lettering PNG" title="Download Building Intelligence – Cyan arcs with light lettering PNG"><img src="png/cis-building-intelligence-cyan-arcs.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-cyan-arcs.png" download aria-label="Download Technology Solutions – Cyan arcs with light lettering PNG" title="Download Technology Solutions – Cyan arcs with light lettering PNG"><img src="png/cis-technology-solutions-cyan-arcs.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
+<section aria-labelledby="blue-arcs-title"><h2 id="blue-arcs-title">Blue arcs with light lettering</h2><div class="logos" style="--paper:#00a0db;--icon:#1b2c5d"><a class="logo" data-division="data-services" href="png/cis-data-services-blue-arcs.png" download aria-label="Download Data Services – Blue arcs with light lettering PNG" title="Download Data Services – Blue arcs with light lettering PNG"><img src="png/cis-data-services-blue-arcs.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-blue-arcs.png" download aria-label="Download Building Intelligence – Blue arcs with light lettering PNG" title="Download Building Intelligence – Blue arcs with light lettering PNG"><img src="png/cis-building-intelligence-blue-arcs.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-blue-arcs.png" download aria-label="Download Technology Solutions – Blue arcs with light lettering PNG" title="Download Technology Solutions – Blue arcs with light lettering PNG"><img src="png/cis-technology-solutions-blue-arcs.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
+<section aria-labelledby="white-title"><h2 id="white-title">Solid white</h2><div class="logos" style="--paper:#28417c;--icon:#ffffff"><a class="logo" data-division="data-services" href="png/cis-data-services-white.png" download aria-label="Download Data Services – Solid white PNG" title="Download Data Services – Solid white PNG"><img src="png/cis-data-services-white.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-white.png" download aria-label="Download Building Intelligence – Solid white PNG" title="Download Building Intelligence – Solid white PNG"><img src="png/cis-building-intelligence-white.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
+<a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-white.png" download aria-label="Download Technology Solutions – Solid white PNG" title="Download Technology Solutions – Solid white PNG"><img src="png/cis-technology-solutions-white.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
+</main>
+<script>
+const division = document.getElementById('division');
+const logos = document.querySelectorAll('.logo');
+function filterDivision() {
+  const showAll = division.value === 'all';
+  for (const logo of logos) {
+    logo.hidden = !showAll && logo.dataset.division !== division.value;
+  }
+  document.querySelector('main').classList.toggle('filtered', !showAll);
+}
+document.getElementById('division-control').hidden = false;
+division.addEventListener('change', filterDivision);
+window.addEventListener('pageshow', filterDivision);
+filterDivision();
+</script>
+</body>
+</html>

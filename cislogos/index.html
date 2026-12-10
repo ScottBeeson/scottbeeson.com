@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1b2c5d">
-  <meta name="description" content="Download transparent CIS division logos in the five visual identity color treatments.">
+  <meta name="description" content="Download transparent CIS and division logos in the five visual identity color treatments.">
   <title>CIS logos</title>
   <style>
     * { box-sizing: border-box; }
@@ -44,6 +44,8 @@
     section { margin-top: 24px; }
     h2 { font-size: 1.05rem; line-height: 1.25; margin: 0 0 9px; font-weight: 650; }
     .logos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); background: var(--paper); color: var(--icon); border-radius: 6px; box-shadow: inset 0 0 0 1px #15253c22; }
+    .standalone-logos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 6px; }
+    .standalone-logos > .logos { grid-template-columns: 1fr; }
     .logo { position: relative; display: grid; place-items: center; min-width: 0; min-height: 168px; padding: 16px 10px; }
     .logo img { display: block; max-width: 100%; height: auto; }
     .logo::after { content: ""; position: absolute; inset: 4px; border: 1px solid currentColor; opacity: 0; border-radius: 4px; pointer-events: none; }
@@ -75,7 +77,8 @@
       <div class="group" id="division-control" hidden>
         <label class="control-label" for="division">Division</label>
         <div class="select-wrap"><select id="division">
-          <option value="all">All divisions</option>
+          <option value="all">All logos</option>
+          <option value="cis-only">CIS only</option>
           <option value="data-services">Data Services</option>
           <option value="building-intelligence">Building Intelligence</option>
           <option value="technology-solutions">Technology Solutions</option>
@@ -90,6 +93,26 @@
       </div>
     </div>
   </header>
+  <section aria-labelledby="cis-only-title">
+    <h2 id="cis-only-title">CIS only</h2>
+    <div class="standalone-logos">
+      <div class="logos" style="--paper:#ffffff;--icon:#1b2c5d">
+        <a class="logo" data-division="cis-only" href="png/cis-only-full-color.png" download title="Download CIS only – Full color PNG" aria-label="Download CIS only – Full color PNG"><img src="png/cis-only-full-color.png" width="139" height="103" alt="CIS logo, full color"><i class="down" aria-hidden="true"></i></a>
+      </div>
+      <div class="logos" style="--paper:#1b2c5d;--icon:#ffffff">
+        <a class="logo" data-division="cis-only" href="png/cis-only-cyan.png" download title="Download CIS only – Solid cyan PNG" aria-label="Download CIS only – Solid cyan PNG"><img src="png/cis-only-cyan.png" width="139" height="103" alt="CIS logo, solid cyan"><i class="down" aria-hidden="true"></i></a>
+      </div>
+      <div class="logos" style="--paper:#28417c;--icon:#ffffff">
+        <a class="logo" data-division="cis-only" href="png/cis-only-cyan-arcs.png" download title="Download CIS only – Cyan arcs with light lettering PNG" aria-label="Download CIS only – Cyan arcs with light lettering PNG"><img src="png/cis-only-cyan-arcs.png" width="139" height="103" alt="CIS logo, cyan arcs with light lettering"><i class="down" aria-hidden="true"></i></a>
+      </div>
+      <div class="logos" style="--paper:#00a0db;--icon:#1b2c5d">
+        <a class="logo" data-division="cis-only" href="png/cis-only-blue-arcs.png" download title="Download CIS only – Blue arcs with light lettering PNG" aria-label="Download CIS only – Blue arcs with light lettering PNG"><img src="png/cis-only-blue-arcs.png" width="139" height="103" alt="CIS logo, blue arcs with light lettering"><i class="down" aria-hidden="true"></i></a>
+      </div>
+      <div class="logos" style="--paper:#28417c;--icon:#ffffff">
+        <a class="logo" data-division="cis-only" href="png/cis-only-white.png" download title="Download CIS only – Solid white PNG" aria-label="Download CIS only – Solid white PNG"><img src="png/cis-only-white.png" width="139" height="103" alt="CIS logo, solid white"><i class="down" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
   <section aria-labelledby="full-color-title"><h2 id="full-color-title">Full color</h2><div class="logos" style="--paper:#ffffff;--icon:#1b2c5d"><a class="logo" data-division="data-services" href="png/cis-data-services-full-color.png" download aria-label="Download Data Services – Full color PNG" title="Download Data Services – Full color PNG"><img src="png/cis-data-services-full-color.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
 <a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-full-color.png" download aria-label="Download Building Intelligence – Full color PNG" title="Download Building Intelligence – Full color PNG"><img src="png/cis-building-intelligence-full-color.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
 <a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-full-color.png" download aria-label="Download Technology Solutions – Full color PNG" title="Download Technology Solutions – Full color PNG"><img src="png/cis-technology-solutions-full-color.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
@@ -113,6 +136,9 @@ function filterDivision() {
   const showAll = division.value === 'all';
   for (const logo of logos) {
     logo.hidden = !showAll && logo.dataset.division !== division.value;
+  }
+  for (const section of document.querySelectorAll('main > section')) {
+    section.hidden = !section.querySelector('.logo:not([hidden])');
   }
   document.querySelector('main').classList.toggle('filtered', !showAll);
 }

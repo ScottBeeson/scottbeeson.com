@@ -11,8 +11,16 @@
     :root { font-family: Calibri, "Segoe UI", Arial, sans-serif; color: #1b2c5d; background: #f6f7f9; }
     body { margin: 0; }
     main { width: min(1120px, 100%); margin: auto; padding: clamp(22px,4vw,54px) clamp(14px,3vw,40px) 56px; }
-    header, .controls, .group, .background { display: flex; align-items: center; }
-    header { justify-content: space-between; gap: 20px; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      padding-top: max(8px, env(safe-area-inset-top));
+      background: #f6f7f9;
+    }
+    html { scroll-padding-top: 9rem; }
+    .title-row, .controls, .group, .background { display: flex; align-items: center; }
+    .title-row { justify-content: space-between; gap: 20px; }
     h1 { margin: 0; font: normal clamp(2rem,5vw,3.4rem)/1.1 Georgia,serif; letter-spacing: -.045em; }
     a { color: inherit; }
     .bundle { display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px; border-radius: 5px; color: white; background: #1b2c5d; font-size: .95rem; font-weight: 600; text-decoration: none; }
@@ -20,7 +28,7 @@
     .down { width: 15px; height: 15px; display: inline-block; position: relative; flex: none; border-bottom: 2px solid currentColor; }
     .down::before { content: ""; position: absolute; top: 0; left: 6px; height: 9px; border-left: 2px solid currentColor; }
     .down::after { content: ""; position: absolute; top: 4px; left: 3px; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
-    .controls { flex-wrap: wrap; gap: 14px 30px; margin: 24px 0 30px; padding: 15px 0; border-block: 1px solid #d6dce5; }
+    .controls { flex-wrap: wrap; gap: 14px 30px; margin: 12px 0 0; padding: 9px 0; border-block: 1px solid #d6dce5; }
     .group { flex-wrap: wrap; gap: 8px; }
     .control-label { font-size: .92rem; color: #46536a; }
     .select-wrap { position: relative; display: inline-flex; }
@@ -49,7 +57,8 @@
     @media(max-width: 700px) {
       .logos { grid-template-columns: 1fr; }
       .logo { min-height: 148px; }
-      .controls { margin: 19px 0 22px; }
+      html { scroll-padding-top: 12rem; }
+      .controls { gap: 6px 16px; margin-top: 8px; padding: 7px 0; }
       .bundle { font-size: .89rem; padding: 8px 10px; }
     }
     @media(forced-colors:active) {
@@ -60,25 +69,27 @@
 </head>
 <body>
 <main>
-  <header><h1>CIS logos</h1><a class="bundle" href="cis-logos.zip" download><i class="down" aria-hidden="true"></i>Download all PNGs</a></header>
-  <div class="controls">
-    <div class="group" id="division-control" hidden>
-      <label class="control-label" for="division">Division</label>
-      <div class="select-wrap"><select id="division">
-        <option value="all">All divisions</option>
-        <option value="data-services">Data Services</option>
-        <option value="building-intelligence">Building Intelligence</option>
-        <option value="technology-solutions">Technology Solutions</option>
-      </select></div>
+  <header>
+    <div class="title-row"><h1>CIS logos</h1><a class="bundle" href="cis-logos.zip" download><i class="down" aria-hidden="true"></i>Download all PNGs</a></div>
+    <div class="controls">
+      <div class="group" id="division-control" hidden>
+        <label class="control-label" for="division">Division</label>
+        <div class="select-wrap"><select id="division">
+          <option value="all">All divisions</option>
+          <option value="data-services">Data Services</option>
+          <option value="building-intelligence">Building Intelligence</option>
+          <option value="technology-solutions">Technology Solutions</option>
+        </select></div>
+      </div>
+      <div class="group"><span class="control-label" aria-hidden="true">Background</span>
+        <fieldset class="background"><legend class="sr">Preview background</legend>
+          <label><input type="radio" name="bg" id="guide" checked><span>Guide</span></label>
+          <label><input type="radio" name="bg" id="light"><span>Light</span></label>
+          <label><input type="radio" name="bg" id="dark"><span>Dark</span></label>
+        </fieldset>
+      </div>
     </div>
-    <div class="group"><span class="control-label" aria-hidden="true">Background</span>
-      <fieldset class="background"><legend class="sr">Preview background</legend>
-        <label><input type="radio" name="bg" id="guide" checked><span>Guide</span></label>
-        <label><input type="radio" name="bg" id="light"><span>Light</span></label>
-        <label><input type="radio" name="bg" id="dark"><span>Dark</span></label>
-      </fieldset>
-    </div>
-  </div>
+  </header>
   <section aria-labelledby="full-color-title"><h2 id="full-color-title">Full color</h2><div class="logos" style="--paper:#ffffff;--icon:#1b2c5d"><a class="logo" data-division="data-services" href="png/cis-data-services-full-color.png" download aria-label="Download Data Services – Full color PNG" title="Download Data Services – Full color PNG"><img src="png/cis-data-services-full-color.png" width="171" height="124" alt="CIS Data Services"><i class="down" aria-hidden="true"></i></a>
 <a class="logo" data-division="building-intelligence" href="png/cis-building-intelligence-full-color.png" download aria-label="Download Building Intelligence – Full color PNG" title="Download Building Intelligence – Full color PNG"><img src="png/cis-building-intelligence-full-color.png" width="257" height="124" alt="CIS Building Intelligence"><i class="down" aria-hidden="true"></i></a>
 <a class="logo" data-division="technology-solutions" href="png/cis-technology-solutions-full-color.png" download aria-label="Download Technology Solutions – Full color PNG" title="Download Technology Solutions – Full color PNG"><img src="png/cis-technology-solutions-full-color.png" width="262" height="124" alt="CIS Technology Solutions"><i class="down" aria-hidden="true"></i></a></div></section>
